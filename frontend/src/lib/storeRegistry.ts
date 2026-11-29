@@ -98,7 +98,7 @@ export const STORE_REGISTRY: RegistryStore[] = [  {
     slug: "sungoldpower",
     aliases: ["sun-gold-power", "sungold-power", "sungoldpower-com", "sun-gold-power-us"],
     website: "https://sungoldpower.com/",
-    affiliate_url: "https://connectadtrack.com/?s=cpa&u=ceisna8bjodc5606cmdomnp2q8bf1f346w9t9racuvlvn48j4jw&url=https%3A%2F%2Fsungoldpower.com",
+    affiliate_url: "https://app.linkscircle.com/track?linkmid=95188867&linkaffid=96610225",
     logo: "/logos/sungoldpower.png",
     country: "US",
     description: "Official SunGoldPower verified promotional deals and discounts. Shop premium hybrid solar inverters, server rack LiFePO4 lithium batteries, off-grid solar kits, and bifacial solar panels with up to 35% off and fast free US shipping.",
@@ -112,7 +112,7 @@ export const STORE_REGISTRY: RegistryStore[] = [  {
         description: "Save up to 35% on complete off-grid solar kits.",
         is_verified: true,
         expiry_date: "Dec 31, 2026",
-        affiliate_url: "https://connectadtrack.com/?s=cpa&u=ceisna8bjodc5606cmdomnp2q8bf1f346w9t9racuvlvn48j4jw&url=https%3A%2F%2Fsungoldpower.com%2Fpages%2Fsale"
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=95188867&linkaffid=96610225"
       },
       {
         id: "sgp-reg-2",
@@ -123,7 +123,7 @@ export const STORE_REGISTRY: RegistryStore[] = [  {
         description: "30% off hybrid inverters and LiFePO4 batteries.",
         is_verified: true,
         expiry_date: "Dec 31, 2026",
-        affiliate_url: "https://connectadtrack.com/?s=cpa&u=ceisna8bjodc5606cmdomnp2q8bf1f346w9t9racuvlvn48j4jw&url=https%3A%2F%2Fsungoldpower.com%2Fpages%2Fsale"
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=95188867&linkaffid=96610225"
       },
       {
         id: "sgp-reg-3",
@@ -134,7 +134,7 @@ export const STORE_REGISTRY: RegistryStore[] = [  {
         description: "3% off your first purchase with newsletter sign-up.",
         is_verified: true,
         expiry_date: "Dec 31, 2026",
-        affiliate_url: "https://connectadtrack.com/?s=cpa&u=ceisna8bjodc5606cmdomnp2q8bf1f346w9t9racuvlvn48j4jw&url=https%3A%2F%2Fsungoldpower.com"
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=95188867&linkaffid=96610225"
       },
       {
         id: "sgp-reg-4",
@@ -145,7 +145,7 @@ export const STORE_REGISTRY: RegistryStore[] = [  {
         description: "Free shipping across continental USA on all orders.",
         is_verified: true,
         expiry_date: "Dec 31, 2026",
-        affiliate_url: "https://connectadtrack.com/?s=cpa&u=ceisna8bjodc5606cmdomnp2q8bf1f346w9t9racuvlvn48j4jw&url=https%3A%2F%2Fsungoldpower.com"
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=95188867&linkaffid=96610225"
       }
     ]
   },
