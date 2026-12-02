@@ -8842,9 +8842,9 @@ export const STORE_REGISTRY: RegistryStore[] = [
         id: "berkey-deal-271-1",
         code: "USA20",
         is_auto_applied: true,
-        discount: "20% OFF",
-        title: "20% off exclusive coupon code sitewide",
-        description: "Apply verified promo code USA20 at checkout to save 20% on authentic Berkey water filtration systems and bundles.",
+        discount: "35% OFF",
+        title: "Up to 35% Off USA Berkey Filters Systems & Bundles",
+        description: "Save up to 35% on authentic USA Berkey water filtration systems and bundles.",
         affiliate_url: "https://www.usaberkeyfilters.com/aff/271/",
         is_verified: true,
         expiry_date: "2026-12-31"
