@@ -1486,9 +1486,9 @@ export const STORE_REGISTRY: RegistryStore[] = [
         id: "im8-deal-perk",
         code: "PERK",
         is_auto_applied: true,
-        discount: "20% OFF",
-        title: "20% off exclusive promo code sitewide (code: PERK)",
-        description: "Apply verified promo code PERK at checkout to save an instant 20% on Daily Ultimate Essentials and Longevity nutrition packs.",
+        discount: "45% OFF",
+        title: "Up to 45% Off Daily Longevity Drinks & Core Bundles",
+        description: "Save up to 45% on Daily Ultimate Essentials and Longevity nutrition packs.",
         affiliate_url: "https://www.im8health.com/PERK",
         is_verified: true,
         expiry_date: "2026-12-31"
