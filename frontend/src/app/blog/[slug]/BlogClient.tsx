@@ -294,7 +294,7 @@ export default function BlogClient({ post }: BlogClientProps) {
       )}
 
       {/* Floating FOMO Sales Proof Notification */}
-      {showFomo && (
+      {showFomo && !post.hideFomo && (
         <div className={styles.fomoPopup}>
           <div className={styles.fomoPulse} />
           <div className={styles.fomoContent}>
@@ -318,18 +318,18 @@ export default function BlogClient({ post }: BlogClientProps) {
         {/* Editorial Author Bio */}
         <div className={styles.authorCard}>
           <img
-            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&h=100&q=80"
-            alt="Editorial Writer"
+            src={post.authorAvatar || "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&h=100&q=80"}
+            alt={post.authorName || "Editorial Writer"}
             className={styles.authorAvatar}
           />
           <div className={styles.authorInfo}>
-            <span className={styles.authorName}>Written by Sarah Jenkins</span>
+            <span className={styles.authorName}>Written by {post.authorName || "Sarah Jenkins"}</span>
             <div className={styles.metaInfo}>
               <span>{post.publishDate}</span>
               <span>•</span>
               <span>{post.readTime}</span>
               <span>•</span>
-              <span style={{ color: "#0ea5e9", fontWeight: 600 }}>Verified Editor</span>
+              <span style={{ color: "#0ea5e9", fontWeight: 600 }}>{post.authorRole || "Verified Editor"}</span>
             </div>
           </div>
         </div>

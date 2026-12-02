@@ -36,6 +36,10 @@ export interface BlogPost {
   readTime: string;
   bannerImage: string;
   category: string;
+  authorName?: string;
+  authorRole?: string;
+  authorAvatar?: string;
+  hideFomo?: boolean;
   content: string[];
   products: Product[];
   faqs: FAQ[];
@@ -13021,6 +13025,224 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
       "productId": "supercom-travel-prod1",
       "title": "Claim Deal",
       "price": "$45.00"
+    }
+  ]
+},
+  "chompsaw-review-kid-safe-cardboard-cutter": {
+  "slug": "chompsaw-review-kid-safe-cardboard-cutter",
+  "title": "ChompSaw Review (2026): Is This Kid-Safe Cardboard Power Tool Worth It for Young Makers?",
+  "description": "Our hands-on family & STEM educator breakdown of the ChompShop ChompSaw: how its finger-safe cutting mechanism works, which bundle fits ages 5+ vs 8+, and how it turns shipping boxes into 3D engineering projects.",
+  "publishDate": "November 18, 2026",
+  "readTime": "6 min read",
+  "bannerImage": "https://cdn.shopify.com/s/files/1/0629/4886/8236/files/Inventor_sBundle.jpg?v=1790725487",
+  "category": "STEM & Kids Maker Guides",
+  "authorName": "Richard Wade",
+  "authorRole": "STEM & Family Gear Editor",
+  "authorAvatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=120&h=120&q=80",
+  "hideFomo": true,
+  "content": [
+    "Every parent knows the joke that kids often enjoy the cardboard shipping box more than the toy that came inside it. The ChompSaw by ChompShop takes that instinct and turns it into genuine hands-on engineering—giving kids ages 5 and up a real, tabletop power tool designed specifically to slice, shape, score, and join corrugated cardboard without exposed sharp blades. Unlike box cutters or heavy-duty craft shears that require constant adult hand-over-hand supervision, the ChompSaw uses a patented rapid hole-punching mechanism with a tiny guard gap so fingers and hair stay completely safe while cardboard glides cleanly through.",
+    "During our comparison of ChompShop's current lineup, three engineering details stood out immediately. First, kids can actually cut tight interior curves, circles, gears, and castle windows that are nearly impossible with safety scissors. Second, when paired with the Scoring Tool, Hole Punch, and reusable connectors in the Maker's Bundle or Inventor's Bundle, flat Amazon boxes quickly turn into sturdy marble runs, wearable robot armor, architectural models, and puppet theaters. Third, clean-up is surprisingly manageable thanks to the built-in dust/confetti catch drawer underneath the cutting deck.",
+    "If your child loves LEGO, Minecraft, or tinkering in the garage—or if you run an elementary STEM makerspace—the ChompSaw is easily one of the most screen-free, confidence-building creative tools available right now. For younger builders (ages 5–7), the Explorer's Bundle offers the best entry point, while kids 8+ who want the full 3D-building toolset and pattern packs get the strongest long-term value from the Maker's Bundle or Inventor's Bundle. You can also use our ChompSquad partner code RICHARD at checkout on ChompShop for an extra partner discount on eligible kits."
+  ],
+  "products": [
+    {
+      "id": "chompsaw-inventors-bundle",
+      "name": "ChompSaw Inventor's Bundle (Ages 8+)",
+      "brand": "ChompShop",
+      "price": "$359.99",
+      "originalPrice": "$407.85",
+      "couponCode": "RICHARD",
+      "affiliateUrl": "https://chompshop.com?sca_ref=12856609.Lf9yzUKdKlYYijh&utm_source=chompsquad&utm_medium=affiliate&utm_campaign=richard-wade",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0629/4886/8236/files/Inventor_sBundle.jpg?v=1790725487",
+      "description": "The flagship all-in-one ChompSaw station bundled with the Scoring Tool, Hole Punch, reusable cardboard connectors, and guided 3D engineering project patterns so kids can start building complex moving creations right out of the box.",
+      "rating": 4.9,
+      "reviewsCount": 412,
+      "savingsText": "BUNDLE + CODE RICHARD",
+      "pros": [
+        "Patented finger-safe cutting guard—cannot cut skin or clothing",
+        "Includes full accessory ecosystem (scoring, punching & connectors)",
+        "Cuts crisp curves, interior cutouts & multi-layer corrugated board"
+      ],
+      "cons": [
+        "Requires standard wall outlet space on a sturdy table or desk",
+        "Thick triple-wall freight cardboard is too dense (works best up to 3mm)"
+      ]
+    },
+    {
+      "id": "chompsaw-makers-bundle",
+      "name": "ChompSaw Maker's Bundle (Ages 8+)",
+      "brand": "ChompShop",
+      "price": "$279.99",
+      "originalPrice": "$303.00",
+      "couponCode": "RICHARD",
+      "affiliateUrl": "https://chompshop.com?sca_ref=12856609.Lf9yzUKdKlYYijh&utm_source=chompsquad&utm_medium=affiliate&utm_campaign=richard-wade",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0629/4886/8236/files/Maker_Bundle_PDP_2.jpg?v=1779061716",
+      "description": "ChompShop's bestselling home starter setup featuring the ChompSaw power tool plus essential folding and joining accessories for everyday cardboard prototyping and craft builds.",
+      "rating": 4.9,
+      "reviewsCount": 538,
+      "savingsText": "BESTSELLER",
+      "pros": [
+        "Sweet-spot price-to-accessory value for home makers",
+        "Built-in scrap drawer collects tiny cardboard punches neatly",
+        "UL/ASTM toy-safety certified design built for independent play"
+      ],
+      "cons": [
+        "Fewer printed pattern packs than the full Inventor's Bundle",
+        "Popular bundles can sell out close to December holidays"
+      ]
+    },
+    {
+      "id": "chompsaw-explorers-bundle",
+      "name": "ChompSaw Explorer's Bundle (Ages 5+)",
+      "brand": "ChompShop",
+      "price": "$279.99",
+      "originalPrice": "$323.97",
+      "couponCode": "RICHARD",
+      "affiliateUrl": "https://chompshop.com?sca_ref=12856609.Lf9yzUKdKlYYijh&utm_source=chompsquad&utm_medium=affiliate&utm_campaign=richard-wade",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0629/4886/8236/files/Explorer_sBundle_27d42501-a122-4465-9792-e9afcc3316ee.jpg?v=1790379166",
+      "description": "Tailored specifically for younger builders ages 5–7 with beginner-friendly templates that teach spatial reasoning, motor control, and safe workshop habits.",
+      "rating": 4.8,
+      "reviewsCount": 229,
+      "savingsText": "AGES 5+ PICK",
+      "pros": [
+        "Age-appropriate starter templates for early elementary builders",
+        "Zero exposed sharp edges—safe for supervised 5+ use",
+        "Replaces endless single-use plastic toys with recycled boxes"
+      ],
+      "cons": [
+        "Kids under 6 may still want help holding very large box panels",
+        "Audible motor hum similar to a compact sewing machine"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can the ChompSaw cut cardboard without cutting kids' fingers?",
+      "answer": "Instead of a spinning saw blade, the ChompSaw uses a fast-moving vertical punch encased inside a narrow protective collar. Sheet cardboard slides into the collar slot easily, while fingers are physically too wide to reach the cutting edge."
+    },
+    {
+      "question": "What thickness of cardboard works best in the ChompSaw?",
+      "answer": "Standard single-wall corrugated shipping boxes, cereal boxes, poster board, and ChompShop's printed pattern sheets (up to roughly 3mm thick) cut smoothly and cleanly."
+    },
+    {
+      "question": "Which ChompSaw bundle is best for a first-time gift?",
+      "answer": "For kids ages 5–7, choose the Explorer's Bundle. For kids 8 and older, the Maker's Bundle ($279.99) or Inventor's Bundle ($359.99) includes the extra scoring and connector tools that unlock 3D hinges and mechanical builds."
+    },
+    {
+      "question": "Does ChompShop offer a partner discount code?",
+      "answer": "Yes—readers can enter partner code RICHARD at checkout on ChompShop.com to check current partner savings on eligible ChompSaw kits and accessories."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 48,
+      "y": 52,
+      "productId": "chompsaw-inventors-bundle",
+      "title": "ChompSaw Inventor's Bundle",
+      "price": "$359.99"
+    }
+  ]
+},
+  "best-stem-maker-gifts-for-kids-2026": {
+  "slug": "best-stem-maker-gifts-for-kids-2026",
+  "title": "Best Screen-Free STEM & Maker Gifts for Creative Kids (2026 Parent & Educator Guide)",
+  "description": "Looking for hands-on STEM gifts that keep kids building for months instead of minutes? Here is why the ChompSaw cardboard workshop and project packs top our 2026 maker gift guide.",
+  "publishDate": "November 24, 2026",
+  "readTime": "5 min read",
+  "bannerImage": "https://cdn.shopify.com/s/files/1/0629/4886/8236/files/Maker_Bundle_PDP_2.jpg?v=1779061716",
+  "category": "STEM & Kids Maker Guides",
+  "authorName": "Richard Wade",
+  "authorRole": "STEM & Family Gear Editor",
+  "authorAvatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=120&h=120&q=80",
+  "hideFomo": true,
+  "content": [
+    "The hardest part of shopping for STEM toys is avoiding 'one-and-done' kits—the kind kids assemble once in forty minutes and leave on a bedroom shelf forever. Truly great maker gifts are open-ended tools rather than single-scripted models, empowering kids to invent their own marble coasters, castles, vehicles, and Halloween costumes using everyday materials.",
+    "That is why ChompShop's ChompSaw ecosystem leads our 2026 Screen-Free STEM Gift Guide. Featured on Shark Tank and adopted by elementary classrooms nationwide, the ChompSaw gives kids real fabrication capability using upcycled shipping cardboard you already have at home. Combined with ChompShop's mechanical Project Pattern Packs—like Serpent Run and Ramp N' Roll—kids learn real industrial design concepts like tabs, gussets, fold lines, and structural bracing.",
+    "Below, we break down our favorite ChompShop gift combinations for individual kids, siblings, and school STEM classrooms—plus how to pair a core bundle with mechanical pattern packs for the ultimate creative station."
+  ],
+  "products": [
+    {
+      "id": "stem-guide-makers-bundle",
+      "name": "ChompSaw Maker's Bundle — #1 Overall Family STEM Gift",
+      "brand": "ChompShop",
+      "price": "$279.99",
+      "originalPrice": "$303.00",
+      "couponCode": "RICHARD",
+      "affiliateUrl": "https://chompshop.com?sca_ref=12856609.Lf9yzUKdKlYYijh&utm_source=chompsquad&utm_medium=affiliate&utm_campaign=richard-wade",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0629/4886/8236/files/Maker_Bundle_PDP_2.jpg?v=1779061716",
+      "description": "Our #1 overall holiday STEM pick: a kid-safe tabletop cardboard power cutter that lets children ages 5+ independently engineer 3D builds from recycled boxes.",
+      "rating": 4.9,
+      "reviewsCount": 538,
+      "savingsText": "#1 STEM PICK",
+      "pros": [
+        "Unlimited free building supply using everyday delivery boxes",
+        "Teaches real spatial engineering, prototyping & problem-solving",
+        "Zero screen time required"
+      ],
+      "cons": [
+        "Best set up on a dedicated craft table or desk corner"
+      ]
+    },
+    {
+      "id": "stem-guide-project-lovers",
+      "name": "ChompSaw Project Lover's Bundle (Ages 8+)",
+      "brand": "ChompShop",
+      "price": "$279.99",
+      "originalPrice": "$318.00",
+      "couponCode": "RICHARD",
+      "affiliateUrl": "https://chompshop.com?sca_ref=12856609.Lf9yzUKdKlYYijh&utm_source=chompsquad&utm_medium=affiliate&utm_campaign=richard-wade",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0629/4886/8236/files/ProjectLover_sBundle.jpg?v=1790379038",
+      "description": "Ideal for kids who love guided kinetic builds alongside freeform inventing, pairing the ChompSaw with curated printable/printed engineering templates.",
+      "rating": 4.9,
+      "reviewsCount": 194,
+      "savingsText": "GREAT FOR SIBLINGS",
+      "pros": [
+        "Includes structured blueprints to spark immediate first-day projects",
+        "Works seamlessly for multi-age siblings sharing one station"
+      ],
+      "cons": [
+        "Additional pattern packs sold separately once initial sheets are built"
+      ]
+    },
+    {
+      "id": "stem-guide-serpent-run",
+      "name": "Project Pattern Pack: Serpent Run (Ages 8+)",
+      "brand": "ChompShop",
+      "price": "$25.00",
+      "couponCode": "RICHARD",
+      "affiliateUrl": "https://chompshop.com?sca_ref=12856609.Lf9yzUKdKlYYijh&utm_source=chompsquad&utm_medium=affiliate&utm_campaign=richard-wade",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0629/4886/8236/files/Serpent_Run.jpg?v=1790731310",
+      "description": "An awesome $25 add-on stocking stuffer for ChompSaw owners that guides kids through cutting and assembling an interactive kinetic run.",
+      "rating": 4.8,
+      "reviewsCount": 87,
+      "savingsText": "$25 ADD-ON",
+      "pros": [
+        "Affordable add-on gift alongside any ChompSaw bundle",
+        "Teaches precision curve-cutting and slot-tab assembly"
+      ],
+      "cons": [
+        "Requires the ChompSaw or cardboard cutting tools to complete"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What age range gets the most use out of the ChompSaw?",
+      "answer": "Kids ages 6 to 12 tend to use it most heavily, though 5-year-olds can safely cut shapes with light parent guidance and middle-schoolers use it for science fair and cosplay prototypes."
+    },
+    {
+      "question": "Is the ChompSaw suitable for school makerspaces and homeschool co-ops?",
+      "answer": "Absolutely—ChompShop offers dedicated Small Group ($559.99) and Classroom Essentials ($1,399.99) multi-unit bundles built specifically for libraries and STEM labs."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 50,
+      "y": 50,
+      "productId": "stem-guide-makers-bundle",
+      "title": "ChompSaw Maker's Bundle",
+      "price": "$279.99"
     }
   ]
 }
