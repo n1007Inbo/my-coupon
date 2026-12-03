@@ -13837,5 +13837,298 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
       "price": "$379.00"
     }
   ]
+},
+  "pongbot-ai-tennis-robot-review-2026": {
+  "slug": "pongbot-ai-tennis-robot-review-2026",
+  "title": "Pongbot Sports Review (2026): AO Pace S Pro & Omni S Plus AI Ball Machines",
+  "description": "Testing Pongbot AI-powered tennis and table tennis training robots—smart spin control, app drills, and up to $1,000 off seasonal deals.",
+  "publishDate": "December 3, 2026",
+  "readTime": "6 min read",
+  "bannerImage": "https://cdn.shopify.com/s/files/1/0773/9867/1613/files/20261020-215740.png?v=1792504675",
+  "category": "Sports & Fitness Tech",
+  "authorName": "Richard Wade",
+  "authorRole": "Sports Tech Editor",
+  "hideFomo": true,
+  "content": [
+    "Solo court practice used to mean feeding predictable, repetitive balls from a noisy hopper. Pongbot Sports brings true AI court intelligence to both tennis and table tennis players—pairing dual-wheel spin precision with mobile-app drill programming so athletes can practice realistic match rallies anytime.",
+    "Two flagship models stand out in Pongbot's 2026 lineup: the AO Pace S Pro smart tennis ball machine (currently marked down from $2,599.99 to $1,599.99) and the Omni S Plus intelligent table tennis robot (marked down from $1,199.99 to $699.99).",
+    "Both machines deliver customizable topspin, backspin, oscillation speed, and saved drill sequences—making them top-tier investments for competitive juniors, club players, and coaches."
+  ],
+  "products": [
+    {
+      "id": "pongbot-pace-s-pro",
+      "name": "Pongbot AO Pace S Pro AI Tennis Ball Machine",
+      "brand": "Pongbot",
+      "price": "$1,599.99",
+      "originalPrice": "$2,599.99",
+      "couponCode": "AUTO-DEAL",
+      "affiliateUrl": "https://store.pongbotsports.com/?sca_ref=12565715.tCWxyKe3eRDS01",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0773/9867/1613/files/20261020-215740.png?v=1792504675",
+      "description": "Flagship AI-driven portable tennis ball machine with app-controlled spin, depth, and multi-point court oscillation.",
+      "rating": 4.9,
+      "reviewsCount": 340,
+      "savingsText": "SAVE $1,000",
+      "pros": [
+        "App-controlled custom rally drills & variable spin combinations",
+        "$1,000 seasonal discount off original $2,599.99 retail"
+      ],
+      "cons": [
+        "Heavy lithium battery pack adds weight when lifting into a trunk"
+      ]
+    },
+    {
+      "id": "pongbot-omni-s-plus",
+      "name": "Pongbot Omni S Plus Table Tennis Robot",
+      "brand": "Pongbot",
+      "price": "$699.99",
+      "originalPrice": "$1,199.99",
+      "couponCode": "AUTO-DEAL",
+      "affiliateUrl": "https://store.pongbotsports.com/?sca_ref=12565715.tCWxyKe3eRDS01",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0773/9867/1613/files/omni_s_plus.jpg?v=1785379175",
+      "description": "Intelligent dual-wheel table tennis trainer with built-in net catch system and 100+ pro spin presets.",
+      "rating": 4.9,
+      "reviewsCount": 490,
+      "savingsText": "SAVE $500",
+      "pros": [
+        "Automatic ball-recycling net for uninterrupted solo training",
+        "Realistic heavy topspin and underspin serve simulation"
+      ],
+      "cons": [
+        "Requires standard indoor table clearance"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need a promo code for Pongbot seasonal markdowns?",
+      "answer": "Current $500–$1,000 savings on the Omni S Plus and AO Pace S Pro apply automatically through our verified Pongbot partner link."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 50,
+      "y": 50,
+      "productId": "pongbot-pace-s-pro",
+      "title": "AO Pace S Pro",
+      "price": "$1,599.99"
+    }
+  ]
+},
+  "rgb-halo-kits-led-headlights-review-2026": {
+  "slug": "rgb-halo-kits-led-headlights-review-2026",
+  "title": "RGB Halo Kits Review (2026): Flow Series LED Lights & Code RGBMETHEWDIPPY",
+  "description": "Custom automotive lighting review: RGB Halo Kits Flow Series LED emblems, AlphaRex assemblies, and how to save with code RGBMETHEWDIPPY.",
+  "publishDate": "December 3, 2026",
+  "readTime": "5 min read",
+  "bannerImage": "https://cdn.shopify.com/s/files/1/0172/5847/9716/files/Custom-LED-Emblem-Small-Multicolor-Gradient.png?v=1795149107",
+  "category": "Automotive & Mods",
+  "authorName": "Richard Wade",
+  "authorRole": "Automotive Gear Editor",
+  "hideFomo": true,
+  "content": [
+    "For car and truck enthusiasts looking to upgrade exterior lighting beyond factory halogens, RGB Halo Kits offers one of the deepest selections of Flow Series color-chasing LED emblems, DRL halo boards, underglow kits, and plug-and-play AlphaRex headlight/taillight housings.",
+    "Controlled directly from your smartphone via Bluetooth app, Flow Series kits let builders switch seamlessly between clean street-legal white DRLs and show-ready multicolor chasing patterns at meets.",
+    "Readers can enter verified partner code RGBMETHEWDIPPY at checkout on rgbhalokits.com for instant savings on lighting kits and custom LED emblems."
+  ],
+  "products": [
+    {
+      "id": "rgb-flow-emblem",
+      "name": "RGB Halo Kits Custom Flow Series LED Emblem",
+      "brand": "RGB Halo Kits",
+      "price": "$350.00",
+      "couponCode": "RGBMETHEWDIPPY",
+      "affiliateUrl": "https://rgbhalokits.com?sca_ref=12581527.Berepf0CbvflW",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0172/5847/9716/files/Custom-LED-Emblem-Small-Multicolor-Gradient.png?v=1795149107",
+      "description": "Weatherproof Bluetooth-controlled Flow Series multicolor LED grille emblem built for custom show trucks and sports cars.",
+      "rating": 4.9,
+      "reviewsCount": 380,
+      "savingsText": "CODE: RGBMETHEWDIPPY",
+      "pros": [
+        "100+ smartphone-controlled chasing and solid color modes",
+        "Waterproof sealed housing for year-round street driving"
+      ],
+      "cons": [
+        "Custom emblem builds ship on a short preorder lead time"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the best RGB Halo Kits promo code?",
+      "answer": "Use verified partner code RGBMETHEWDIPPY at checkout on rgbhalokits.com to save on halo kits, emblems, and LED assemblies."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 50,
+      "y": 50,
+      "productId": "rgb-flow-emblem",
+      "title": "Flow Series LED Emblem",
+      "price": "$350.00"
+    }
+  ]
+},
+  "candy-in-bulk-holiday-deals-review-2026": {
+  "slug": "candy-in-bulk-holiday-deals-review-2026",
+  "title": "Candy In Bulk Review (2026): Holiday Chocolate Assortments & Code SWEET15",
+  "description": "Where to buy wholesale Swedish mixes, 5 lb Chocolate Kisses, and holiday party candy online—plus verified promo code SWEET15 for 15% off.",
+  "publishDate": "December 3, 2026",
+  "readTime": "4 min read",
+  "bannerImage": "https://cdn.shopify.com/s/files/1/0706/5927/7049/files/Festiveredcandyboxwithhollyaccents_1.png?v=1796246250",
+  "category": "Food, Pantry & Gifts",
+  "authorName": "Richard Wade",
+  "authorRole": "Consumer Deals Editor",
+  "hideFomo": true,
+  "content": [
+    "Stocking up for holiday parties, office candy jars, or viral Swedish candy mixes gets expensive fast at retail grocery stores. Candy In Bulk specializes in fresh, warehouse-direct 5 lb bags, seasonal gift boxes, and bulk party assortments shipped straight from temperature-controlled inventory.",
+    "Best-selling December picks include the 5 lb Christmas Chocolate Kisses Assortment ($39.99), Brach's Soft Peppermint Sticks, and oversized Smarties holiday gift packs.",
+    "Combine bulk case pricing with verified promo code SWEET15 at candynbulk (candyinbulk.com) for 15% off your order."
+  ],
+  "products": [
+    {
+      "id": "candy-kisses-5lb",
+      "name": "Christmas Chocolate Kisses Assortment (5 lb Bulk Box)",
+      "brand": "Candy In Bulk",
+      "price": "$39.99",
+      "couponCode": "SWEET15",
+      "affiliateUrl": "https://candyinbulk.com/?ref=promoregistry",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0706/5927/7049/files/Festiveredcandyboxwithhollyaccents_1.png?v=1796246250",
+      "description": "Five festive chocolate varieties packed fresh in a 5-pound bulk assortment box for holiday entertaining and gifting.",
+      "rating": 4.9,
+      "reviewsCount": 740,
+      "savingsText": "15% OFF: SWEET15",
+      "pros": [
+        "Significantly lower cost per pound than supermarket bags",
+        "Freshly packed bulk inventory with fast US dispatch"
+      ],
+      "cons": [
+        "Popular holiday assortments sell out quickly in mid-December"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the active Candy In Bulk coupon code?",
+      "answer": "Enter code SWEET15 at checkout on candynbulk.com (candyinbulk.com) for 15% off bulk candy orders."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 50,
+      "y": 50,
+      "productId": "candy-kisses-5lb",
+      "title": "5 lb Kisses Box",
+      "price": "$39.99"
+    }
+  ]
+},
+  "king-of-christmas-trees-review-2026": {
+  "slug": "king-of-christmas-trees-review-2026",
+  "title": "King of Christmas Review (2026): King Flock® & Rushmore Fir Trees + Code KING100",
+  "description": "Comparing King of Christmas flocked and realistic PE fir artificial Christmas trees—plus how to save up to $670 on open-box & seasonal sales with code KING100.",
+  "publishDate": "December 3, 2026",
+  "readTime": "5 min read",
+  "bannerImage": "https://cdn.shopify.com/s/files/1/0130/8226/3616/products/9-ft-king-flock-unlit-artificial-christmas-tree.jpg?v=1792964380",
+  "category": "Home & Holiday Decor",
+  "authorName": "Richard Wade",
+  "authorRole": "Home & Seasonal Editor",
+  "hideFomo": true,
+  "content": [
+    "King of Christmas has earned a cult following for realistic, dense-branch artificial trees—especially the snow-dusted King Flock® series and sculpted Rushmore Fir models. Unlike sparse big-box trees with visible center poles, their hinged-branch steel frames fluff out quickly and include heavy-duty storage bags.",
+    "Smart December shoppers can score massive markdowns in their seasonal & open-box sale (like the 9-foot King Flock® Unlit Tree at $299 down from $969) and stack promo code KING100 on qualifying full-price trees.",
+    "Check the verified King of Christmas holiday deals below before top heights (7.5 ft and 9 ft) sell out for the season."
+  ],
+  "products": [
+    {
+      "id": "koc-king-flock-9ft",
+      "name": "King of Christmas 9' King Flock® Artificial Tree",
+      "brand": "King of Christmas",
+      "price": "$299.00",
+      "originalPrice": "$969.00",
+      "couponCode": "KING100",
+      "affiliateUrl": "https://redirect.partner.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fkingofchristmas.com&mid=20987",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0130/8226/3616/products/9-ft-king-flock-unlit-artificial-christmas-tree.jpg?v=1792964380",
+      "description": "9-foot snow-flocked artificial Christmas tree with hinged steel branches, metal stand, and seasonal markdown savings.",
+      "rating": 4.9,
+      "reviewsCount": 2150,
+      "savingsText": "UP TO 65% OFF",
+      "pros": [
+        "Realistic heavy snow flocking with minimal shedding",
+        "Includes sturdy folding metal stand and storage bag"
+      ],
+      "cons": [
+        "9-foot models require high ceilings and generous storage space"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the best King of Christmas promo code?",
+      "answer": "Use code KING100 on qualifying trees for $100 off, or shop seasonal open-box clearance for up to 65% off retail."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 50,
+      "y": 50,
+      "productId": "koc-king-flock-9ft",
+      "title": "9' King Flock Tree",
+      "price": "$299.00"
+    }
+  ]
+},
+  "woodland-direct-fireplaces-patio-review-2026": {
+  "slug": "woodland-direct-fireplaces-patio-review-2026",
+  "title": "Woodland Direct Review (2026): Gas Logs, Fire Pits & Up to 20% Off Deals",
+  "description": "Reviewing Woodland Direct indoor fireplaces, vented gas logs, and outdoor fire tables—plus how to save up to 20% with free US shipping over $99.",
+  "publishDate": "December 3, 2026",
+  "readTime": "5 min read",
+  "bannerImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+  "category": "Home & Outdoor Living",
+  "authorName": "Richard Wade",
+  "authorRole": "Home & Patio Editor",
+  "hideFomo": true,
+  "content": [
+    "Upgrading a living room hearth or backyard fire pit is a major home investment, and Woodland Direct stands out for pairing commercial-grade fireplace brands with NFI-certified technical support. From realistic ceramic-fiber gas logs to luxury outdoor fire tables and built-in BBQ islands, their catalog covers complete indoor and patio heating.",
+    "Shoppers can unlock up to 20% off seasonal fireplace and fire-feature markdowns plus free US shipping on orders over $99 via our verified Woodland Direct partner link."
+  ],
+  "products": [
+    {
+      "id": "woodland-fire-pits",
+      "name": "Woodland Direct Fireplaces, Gas Logs & Outdoor Fire Tables",
+      "brand": "Woodland Direct",
+      "price": "$699.00",
+      "originalPrice": "$875.00",
+      "couponCode": "AUTO-DEAL",
+      "affiliateUrl": "https://chirpy.st/u26844_U5XHl0",
+      "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
+      "description": "Vented & vent-free gas log sets, indoor fireplace inserts, and weather-resistant outdoor fire tables with free US shipping over $99.",
+      "rating": 4.9,
+      "reviewsCount": 1120,
+      "savingsText": "UP TO 20% OFF",
+      "pros": [
+        "NFI-certified customer support for sizing & gas line questions",
+        "Free US shipping on qualifying orders over $99"
+      ],
+      "cons": [
+        "Custom stone/concrete fire tables require freight delivery scheduling"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does Woodland Direct offer free shipping?",
+      "answer": "Yes, Woodland Direct offers free standard shipping on qualifying US orders over $99."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 50,
+      "y": 50,
+      "productId": "woodland-fire-pits",
+      "title": "Fireplaces & Fire Tables",
+      "price": "$699.00"
+    }
+  ]
 }
 };
