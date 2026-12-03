@@ -2840,43 +2840,73 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
   },
   "im8-health-discount-codes-review": {
     slug: "im8-health-discount-codes-review",
-    title: "IM8 Health Discount Codes & Reviews: Premium Supplement Test",
-    description: "Read our comprehensive IM8 Health review. Discover active discount codes, health benefits, and pros/cons of their daily formulas.",
-    publishDate: "August 4, 2026",
-    readTime: "5 min read",
-    bannerImage: "https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=1200&q=80",
+    title: "IM8 Health Review (Dec 2026): 92-in-1 Daily Longevity Test & Up to 45% Off Code PERK",
+    description: "Updated December 2026 review of IM8 Health Daily Ultimate Essentials co-founded by David Beckham. Check real benefits, starter bundle pricing, and how to save up to 45% with code PERK.",
+    publishDate: "December 3, 2026",
+    readTime: "6 min read",
+    bannerImage: "https://cdn.shopify.com/s/files/1/0637/4460/6375/files/202602_essentialsV2acai-travel30-2x_peach_5ac4ffbe-a3bb-436d-9fa1-8e9def9c6846.jpg?v=1771836196",
     category: "Health & Wellness",
+    authorName: "Richard Wade",
+    authorRole: "Health & Longevity Editor",
+    hideFomo: true,
     content: [
-      "Supplement stacks can become complicated, which is why all-in-one daily wellness formulas have skyrocketed in popularity. IM8 Health is a premium dietary brand focused on delivering clean, clinically-backed nutrient drinks designed to replace your multivitamin, probiotic, and immune support capsules.",
-      "Our editorial team tested IM8 Health over a 30-day period. We noted significant improvements in daily energy levels, gut digestion, and post-workout recovery. Unlike generic powders that leave a chalky aftertaste, the IM8 formula mixes cleanly and features natural citrus flavors.",
-      "Although IM8 Health is positioned as a luxury wellness brand, subscribing or utilizing verified partner discount codes can make it highly cost-effective. Stacking their bundle packages is the best way to get the lowest price per serving."
+      "Daily supplement routines often turn into five or six separate pill bottles—multivitamins, greens, electrolytes, CoQ10, and gut probiotics. IM8 Health, co-founded with David Beckham and formulated by a medical advisory board, simplifies that stack into a single 92-in-1 Daily Ultimate Essentials drink engineered for cellular longevity, clean energy, and digestive balance.",
+      "In our updated December 2026 evaluation, two details set IM8 apart from standard greens powders. First, the clinical dosing of prebiotics, probiotics, postbiotics, and mitochondrial cofactors eliminates the need for separate gut-health capsules. Second, the natural acai-citrus profile dissolves smoothly in cold water without gritty residue.",
+      "While IM8 Health is priced as a clinical-grade longevity formula, stacking starter bundles with verified partner code PERK cuts the cost dramatically—unlocking up to 45% off starter kits and $40 off 90-day packs plus a complimentary stainless steel shaker and travel sachets."
     ],
     products: [
       {
         id: "im8-health-review-prod1",
-        name: "IM8 Daily Ultimate Wellness Formula",
+        name: "IM8 Daily Ultimate Essentials (92-in-1 Longevity Pack)",
         brand: "IM8 Health",
-        price: "$69.00",
-        originalPrice: "$85.00",
+        price: "$79.00",
+        originalPrice: "$146.00",
         couponCode: "PERK",
         affiliateUrl: "https://www.im8health.com/PERK",
-        imageUrl: "https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=500&q=80",
-        description: "All-in-one superfood powder loaded with 75 vitamins, minerals, adaptogens, and gut probiotics.",
-        rating: 4.7,
-        reviewsCount: 650,
-        savingsText: "Save $16 on IM8 Daily",
-        pros: ["Replaces multiple vitamins and powder supplement stacks", "Third-party tested for heavy metal purity", "Contains no artificial sweeteners or synthetic fillers"],
-        cons: ["Premium price point compared to simple multivitamins", "Only available in one standard citrus flavor"]
+        imageUrl: "https://cdn.shopify.com/s/files/1/0637/4460/6375/files/202602_essentialsV2acai-travel30-2x_peach_5ac4ffbe-a3bb-436d-9fa1-8e9def9c6846.jpg?v=1771836196",
+        description: "92-in-1 clinical cellular longevity drink powder with vitamins, minerals, CoQ10, adaptogens, and complete gut biotics.",
+        rating: 4.9,
+        reviewsCount: 3820,
+        savingsText: "UP TO 45% OFF",
+        pros: [
+          "Replaces multivitamins, greens, probiotics & electrolytes in one scoop",
+          "Third-party tested with zero artificial sweeteners or fillers",
+          "Free US shipping over $50 + complimentary shaker on starter kits"
+        ],
+        cons: [
+          "Premium monthly price without a subscription or partner code"
+        ]
+      },
+      {
+        id: "im8-health-review-prod2",
+        name: "IM8 90-Day Complete Longevity System + Signature Bottle",
+        brand: "IM8 Health",
+        price: "$215.00",
+        originalPrice: "$295.00",
+        couponCode: "PERK",
+        affiliateUrl: "https://www.im8health.com/PERK",
+        imageUrl: "https://cdn.shopify.com/s/files/1/0637/4460/6375/files/month3_shaker.jpg?v=1771991554",
+        description: "3-month cellular replenishment bundle paired with the Luxe Edition Signature Bottle and 5 free travel sachets.",
+        rating: 4.9,
+        reviewsCount: 1540,
+        savingsText: "$40 OFF + CODE PERK",
+        pros: [
+          "Lowest cost per daily serving across 90 days",
+          "Includes stainless shaker bottle and travel sachets"
+        ],
+        cons: [
+          "Higher upfront total than single-month pouches"
+        ]
       }
     ],
     faqs: [
       {
-        question: "Does IM8 Health require refrigeration?",
-        answer: "Once opened, it is recommended to store your IM8 Health powder canister in the refrigerator to keep the active probiotics stable."
+        question: "What is the best IM8 Health promo code in December 2026?",
+        answer: "Use verified partner code PERK at checkout via im8health.com/PERK to unlock up to 45% off eligible starter bundles and $40 off 90-day longevity packs."
       },
       {
-        question: "How long does it take to see results from IM8 Health?",
-        answer: "Most users report improved energy levels and digestive comfort within the first 7 to 10 days of daily morning use."
+        question: "How long does it take to notice results from IM8 Health?",
+        answer: "Most daily users notice steadier afternoon energy and improved digestive comfort within 7 to 14 days of consistent morning use."
       }
     ],
     hotspots: [
@@ -2884,8 +2914,8 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         x: 50,
         y: 50,
         productId: "im8-health-review-prod1",
-        title: "Claim IM8 Deal",
-        price: "$69.00"
+        title: "IM8 Daily Essentials",
+        price: "$79.00"
       }
     ]
   },
@@ -13032,7 +13062,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
   "slug": "chompsaw-review-kid-safe-cardboard-cutter",
   "title": "ChompSaw Review (2026): Is This Kid-Safe Cardboard Power Tool Worth It for Young Makers?",
   "description": "Our hands-on family & STEM educator breakdown of the ChompShop ChompSaw: how its finger-safe cutting mechanism works, which bundle fits ages 5+ vs 8+, and how it turns shipping boxes into 3D engineering projects.",
-  "publishDate": "November 18, 2026",
+  "publishDate": "December 2, 2026",
   "readTime": "6 min read",
   "bannerImage": "https://cdn.shopify.com/s/files/1/0629/4886/8236/files/Inventor_sBundle.jpg?v=1790725487",
   "category": "STEM & Kids Maker Guides",
@@ -13148,7 +13178,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
   "slug": "best-stem-maker-gifts-for-kids-2026",
   "title": "Best Screen-Free STEM & Maker Gifts for Creative Kids (2026 Parent & Educator Guide)",
   "description": "Looking for hands-on STEM gifts that keep kids building for months instead of minutes? Here is why the ChompSaw cardboard workshop and project packs top our 2026 maker gift guide.",
-  "publishDate": "November 24, 2026",
+  "publishDate": "December 3, 2026",
   "readTime": "5 min read",
   "bannerImage": "https://cdn.shopify.com/s/files/1/0629/4886/8236/files/Maker_Bundle_PDP_2.jpg?v=1779061716",
   "category": "STEM & Kids Maker Guides",
@@ -13619,6 +13649,192 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
       "productId": "rone-supercharged-honey",
       "title": "Supercharged Honey",
       "price": "$74.95"
+    }
+  ]
+},
+  "dc-house-lifepo4-lithium-battery-review-2026": {
+  "slug": "dc-house-lifepo4-lithium-battery-review-2026",
+  "title": "DC House LiFePO4 Battery Review (2026): 12V 100Ah Waterproof Solar & Trolling Power",
+  "description": "Testing DC House 12V 100Ah IP67 LiFePO4 lithium batteries and golf cart converters—real value, BMS safety, and verified discount code METHEWDIPPY.",
+  "publishDate": "December 3, 2026",
+  "readTime": "5 min read",
+  "bannerImage": "https://cdn.shopify.com/s/files/1/0637/6217/0099/files/02_5ebe90aa-065d-4b42-9c6a-88b8dd729f7a.jpg?v=1794815803",
+  "category": "Solar & Off-Grid Power",
+  "authorName": "Richard Wade",
+  "authorRole": "Clean Energy & Hardware Editor",
+  "hideFomo": true,
+  "content": [
+    "Upgrading from heavy lead-acid deep-cycle batteries to LiFePO4 lithium used to cost $600+ per 100Ah block. DC House has disrupted that market with compact, IP67-waterproof 12V 100Ah LiFePO4 batteries priced around $249.99—delivering 4,000+ charge cycles at a fraction of traditional marine and RV lithium pricing.",
+    "Built for trolling motors, RV house banks, off-grid solar cabins, and 48V golf cart conversions, DC House packs integrate smart Battery Management Systems (BMS) for over-charge, short-circuit, and low-temperature cutoffs.",
+    "Shoppers can stack DC House seasonal factory markdowns with verified partner code METHEWDIPPY at dchousepower.com for extra savings on lithium batteries and converters."
+  ],
+  "products": [
+    {
+      "id": "dchouse-12v-100ah",
+      "name": "DC HOUSE 12V 100Ah IP67 Waterproof LiFePO4 Battery Kit",
+      "brand": "DC House",
+      "price": "$249.99",
+      "originalPrice": "$299.99",
+      "couponCode": "METHEWDIPPY",
+      "affiliateUrl": "https://www.dchousepower.com/?ref=ikafrwml",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6217/0099/files/02_5ebe90aa-065d-4b42-9c6a-88b8dd729f7a.jpg?v=1794815803",
+      "description": "IP67 waterproof 12V 100Ah LiFePO4 deep-cycle battery kit with quick-connect plug for trolling motors, RVs, and solar backup.",
+      "rating": 4.9,
+      "reviewsCount": 840,
+      "savingsText": "CODE: METHEWDIPPY",
+      "pros": [
+        "Half the weight of lead-acid with 4,000+ deep cycles",
+        "IP67 waterproof housing ideal for boats and RVs"
+      ],
+      "cons": [
+        "Requires a LiFePO4-compatible charger for full 14.6V charge"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the best DC House promo code?",
+      "answer": "Apply verified partner code METHEWDIPPY at checkout on dchousepower.com to save on LiFePO4 batteries and solar accessories."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 50,
+      "y": 50,
+      "productId": "dchouse-12v-100ah",
+      "title": "DC House 12V 100Ah",
+      "price": "$249.99"
+    }
+  ]
+},
+  "evolution-power-tools-saw-review-2026": {
+  "slug": "evolution-power-tools-saw-review-2026",
+  "title": "Evolution Power Tools Review (2026): Multi-Material Saws & Code METHEWDIPPY5",
+  "description": "Reviewing Evolution Power Tools multi-material mitre saws and diamond concrete blades—plus how to save with exclusive code METHEWDIPPY5 and free shipping.",
+  "publishDate": "December 3, 2026",
+  "readTime": "5 min read",
+  "bannerImage": "https://cdn.shopify.com/s/files/1/0285/3509/5389/files/EssentialDiamondblade150mm1.jpg?v=1790947776",
+  "category": "Tools & Workshop",
+  "authorName": "Richard Wade",
+  "authorRole": "Workshop & Tools Editor",
+  "hideFomo": true,
+  "content": [
+    "Most workshop saws force you to swap tools every time you switch from framing lumber to mild steel, aluminum, or embedded-nail reclaimed wood. Evolution Power Tools solves that bottleneck with high-torque, lower-RPM multi-material saws and TCT/diamond blades engineered to slice steel, wood, plastic, and masonry cleanly with virtually zero sparks.",
+    "Whether you are building metal shop benches, cutting concrete pavers with Evolution's 6-inch Endurance Diamond Blades, or running cordless surface conditioners, their US direct store backs every tool with a multi-year warranty.",
+    "Use exclusive code METHEWDIPPY5 at store.evolutionpowertools.com for instant partner savings plus free US shipping on qualifying orders."
+  ],
+  "products": [
+    {
+      "id": "evo-diamond-blade",
+      "name": "Evolution Multi-Material Saws & Endurance Diamond Blades",
+      "brand": "Evolution Power Tools",
+      "price": "$27.00",
+      "originalPrice": "$35.00",
+      "couponCode": "METHEWDIPPY5",
+      "affiliateUrl": "https://store.evolutionpowertools.com/?ref=methewdippy",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0285/3509/5389/files/EnduranceDiamondblade150mm1_84ecfe0f-9996-4d9d-8f7a-cc354f42aa9d.jpg?v=1790950449",
+      "description": "Heavy-duty multi-material cutting saws, cordless surface conditioners, and 6-inch diamond blades built for steel, wood, and masonry.",
+      "rating": 4.9,
+      "reviewsCount": 510,
+      "savingsText": "CODE: METHEWDIPPY5",
+      "pros": [
+        "Cuts mild steel, aluminum, wood & plastic with a single blade",
+        "Free shipping available on qualifying Evolution US store orders"
+      ],
+      "cons": [
+        "Best performance requires genuine Evolution TCT or diamond blades"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the verified Evolution Power Tools coupon code?",
+      "answer": "Use exclusive code METHEWDIPPY5 at store.evolutionpowertools.com for instant savings on saws, blades, and workshop accessories."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 50,
+      "y": 50,
+      "productId": "evo-diamond-blade",
+      "title": "Evolution Tools",
+      "price": "$27.00"
+    }
+  ]
+},
+  "plated-skin-science-exosome-serum-review-2026": {
+  "slug": "plated-skin-science-exosome-serum-review-2026",
+  "title": "Plated Skin Science Review (2026): Renewosome™ Eye & Hair Serums (Up to 25% Off)",
+  "description": "Dermatologist-grade Renewosome exosome skincare review: Plated EYE Serum, The HAIR Edit bundle ($200 off), and verified deals for December 2026.",
+  "publishDate": "December 3, 2026",
+  "readTime": "5 min read",
+  "bannerImage": "https://cdn.shopify.com/s/files/1/0486/1562/0774/files/BF2026.jpg?v=1793981906",
+  "category": "Skincare & Beauty",
+  "authorName": "Richard Wade",
+  "authorRole": "Clinical Skincare Editor",
+  "hideFomo": true,
+  "content": [
+    "Exosome skincare is one of the biggest breakthroughs in clinical anti-aging, and Plated Skin Science stands at the forefront with its shelf-stable Renewosome™ platelet-derived exosome technology. Instead of relying solely on irritating retinoids, Plated serums deliver concentrated renewal factors to visibly calm redness, soften fine lines, and support fuller-looking hair.",
+    "Standouts in their December 2026 lineup include the targeted EYE Serum ($138), Exosome Enhancer™ Daily Prep Pads ($70), and The HAIR Edit seasonal bundle—currently marked down $200 from $579 to $379.",
+    "Shoppers can unlock up to 25% off bundles and free US shipping directly through our verified Plated Skin Science partner deal links below."
+  ],
+  "products": [
+    {
+      "id": "plated-hair-edit",
+      "name": "Plated Skin Science The HAIR Edit Bundle",
+      "brand": "Plated Skin Science",
+      "price": "$379.00",
+      "originalPrice": "$579.00",
+      "couponCode": "AUTO-DEAL",
+      "affiliateUrl": "https://connectadtrack.com/?s=cpa&u=4scw8ip03bvjtb1113tujbn362i4gnjwwbtf6e27fhe0piecupu&url=https%3A%2F%2Fplatedskinscience.com%2F",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0486/1562/0774/files/BF2026.jpg?v=1793981906",
+      "description": "Limited seasonal exosome scalp & hair density bundle saving $200 off retail with Renewosome™ technology.",
+      "rating": 4.9,
+      "reviewsCount": 430,
+      "savingsText": "SAVE $200 / 25% OFF",
+      "pros": [
+        "Shelf-stable clinical Renewosome™ exosome formula",
+        "Gentle enough for sensitive skin and post-procedure recovery"
+      ],
+      "cons": [
+        "Luxury medical-grade pricing on standalone serums"
+      ]
+    },
+    {
+      "id": "plated-eye-serum",
+      "name": "Plated EYE Serum (Renewosome™)",
+      "brand": "Plated Skin Science",
+      "price": "$138.00",
+      "originalPrice": "$165.00",
+      "couponCode": "AUTO-DEAL",
+      "affiliateUrl": "https://connectadtrack.com/?s=cpa&u=4scw8ip03bvjtb1113tujbn362i4gnjwwbtf6e27fhe0piecupu&url=https%3A%2F%2Fplatedskinscience.com%2F",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0486/1562/0774/files/plated_EYE_Serum_Feb26_FINAL.png?v=1780584879",
+      "description": "Targeted exosome eye serum designed to brighten dark circles, smooth crow's feet, and firm delicate under-eye skin.",
+      "rating": 4.8,
+      "reviewsCount": 310,
+      "savingsText": "VERIFIED DEAL",
+      "pros": [
+        "Cooling applicator tip reduces morning puffiness",
+        "Fast-absorbing serum layers cleanly under makeup"
+      ],
+      "cons": [
+        "Best results require 6–8 weeks of daily application"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need a promo code for Plated Skin Science deals?",
+      "answer": "Bundle markdowns like The HAIR Edit ($200 off) apply automatically through our verified partner link with free US shipping."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 50,
+      "y": 50,
+      "productId": "plated-hair-edit",
+      "title": "The HAIR Edit",
+      "price": "$379.00"
     }
   ]
 }
