@@ -153,6 +153,45 @@ export default function BlogIndexClient({ posts }: BlogIndexClientProps) {
       </div>
 
       {renderPagination()}
+
+      <section style={{ marginTop: "48px", paddingTop: "24px", borderTop: "1px solid #e2e8f0" }}>
+        <h2 style={{ fontSize: "1.1rem", fontWeight: 700, marginBottom: "12px", color: "#0f172a" }}>
+          Dedicated Brand Review Portals
+        </h2>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
+          {[
+            ["ChompSaw Reviews", "https://chompsaw.promoregistry.com"],
+            ["USA Berkey Reviews", "https://berkey.promoregistry.com"],
+            ["SunGoldPower Reviews", "https://sungoldpower.promoregistry.com"],
+            ["Desktronic PL Reviews", "https://desktronic.promoregistry.com"],
+            ["BOROUX Reviews", "https://boroux.promoregistry.com"],
+            ["RONE Nutrition Reviews", "https://rone.promoregistry.com"],
+            ["DC House Reviews", "https://dchouse.promoregistry.com"],
+            ["Evolution Tools Reviews", "https://evolution.promoregistry.com"],
+            ["Plated Skin Reviews", "https://plated.promoregistry.com"],
+            ["Pongbot Sports Reviews", "https://pongbot.promoregistry.com"],
+            ["RGB Halo Kits Reviews", "https://rgbhalokits.promoregistry.com"],
+            ["Candy In Bulk Reviews", "https://candyinbulk.promoregistry.com"],
+            ["King of Christmas Reviews", "https://kingofchristmas.promoregistry.com"],
+            ["Woodland Direct Reviews", "https://woodlanddirect.promoregistry.com"],
+          ].map(([label, href]) => (
+            <a
+              key={href}
+              href={href}
+              style={{
+                fontSize: "0.85rem",
+                color: "#0284c7",
+                background: "#f1f5f9",
+                padding: "6px 12px",
+                borderRadius: "999px",
+                textDecoration: "none",
+              }}
+            >
+              {label}
+            </a>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }
