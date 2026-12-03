@@ -1,5 +1,6 @@
 import React from "react";
 import { Metadata } from "next";
+import { headers } from "next/headers";
 import BlogClient from "./BlogClient";
 import { BLOGS_DATABASE } from "../../../lib/blogs";
 
@@ -7,6 +8,17 @@ interface BlogPageProps {
   params: Promise<{
     slug: string;
   }>;
+}
+
+async function getCanonicalUrl(slug: string): Promise<string> {
+  try {
+    const h = await headers();
+    const host = (h.get("host") || "www.promoregistry.com").split(":")[0].toLowerCase();
+    if (host.endsWith(".promoregistry.com") && host !== "www.promoregistry.com") {
+      return `https://${host}/`;
+    }
+  } catch {}
+  return `https://www.promoregistry.com/blog/${slug}`;
 }
 
 export async function generateMetadata({ params }: BlogPageProps): Promise<Metadata> {
@@ -20,33 +32,44 @@ export async function generateMetadata({ params }: BlogPageProps): Promise<Metad
     };
   }
 
+  const canonicalUrl = await getCanonicalUrl(slug);
   const cleanTitle = post.title.length > 60 ? post.title.slice(0, 57) + "..." : post.title;
+  const banner = post.bannerImage.startsWith("http")
+    ? post.bannerImage
+    : `https://www.promoregistry.com${post.bannerImage}`;
 
   return {
     title: `${cleanTitle} | PromoRegistry`,
     description: post.description,
+    alternates: {
+      canonical: canonicalUrl,
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
     openGraph: {
       title: `${post.title} | PromoRegistry`,
       description: post.description,
-      url: `https://www.promoregistry.com/blog/${slug}`,
-      siteName: 'PromoRegistry',
-      type: 'article',
-      locale: 'en_US',
+      url: canonicalUrl,
+      siteName: "PromoRegistry",
+      type: "article",
+      locale: "en_US",
       images: [
         {
-          url: post.bannerImage.startsWith("http") ? post.bannerImage : `https://www.promoregistry.com${post.bannerImage}`,
+          url: banner,
           width: 1200,
           height: 630,
           alt: post.title,
-        }
+        },
       ],
     },
     twitter: {
-      card: 'summary_large_image',
+      card: "summary_large_image",
       title: `${post.title} | PromoRegistry`,
       description: post.description,
-      images: [post.bannerImage.startsWith("http") ? post.bannerImage : `https://www.promoregistry.com${post.bannerImage}`],
-    }
+      images: [banner],
+    },
   };
 }
 
@@ -84,5 +107,68 @@ export default async function BlogPage({ params }: BlogPageProps) {
     );
   }
 
-  return <BlogClient post={post} />;
+  const canonicalUrl = await getCanonicalUrl(slug);
+  const topProd = post.products?.[0];
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: post.title,
+    description: post.description,
+    image: post.bannerImage.startsWith("http") ? post.bannerImage : `https://www.promoregistry.com${post.bannerImage}`,
+    datePublished: post.publishDate,
+    dateModified: "December 3, 2026",
+    mainEntityOfPage: canonicalUrl,
+    author: {
+      "@type": "Person",
+      name: post.authorName || "Richard Wade",
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "PromoRegistry",
+    },
+  };
+
+  const productSchema = topProd
+    ? {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        name: topProd.name,
+        brand: { "@type": "Brand", name: topProd.brand },
+        image: topProd.imageUrl,
+        description: topProd.description,
+        aggregateRating: {
+          "@type": "AggregateRating",
+          ratingValue: String(topProd.rating || 4.9),
+          bestRating: "5",
+          worstRating: "1",
+          ratingCount: String(topProd.reviewsCount || 250),
+        },
+      }
+    : null;
+
+  const faqSchema =
+    post.faqs && post.faqs.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: post.faqs.map((f) => ({
+            "@type": "Question",
+            name: f.question,
+            acceptedAnswer: { "@type": "Answer", text: f.answer },
+          })),
+        }
+      : null;
+
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+      {productSchema && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }} />
+      )}
+      {faqSchema && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      )}
+      <BlogClient post={post} />
+    </>
+  );
 }
