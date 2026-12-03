@@ -1,10 +1,11 @@
 import { MetadataRoute } from "next";
 import { HOMEPAGE_NEUTRAL_BRANDS } from "../lib/neutralBrands";
 import { FALLBACK_POSTS } from "../lib/fallbackData";
+import { BLOGS_DATABASE } from "../lib/blogs";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = "https://www.promoregistry.com";
-  const staticDate = new Date("2026-08-15T00:00:00Z");
+  const staticDate = new Date("2026-12-03T00:00:00Z");
 
   // Core static pages
   const staticPages = [
@@ -72,9 +73,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.8,
   }));
 
-  // All blog guide pages
-  const blogPages = (FALLBACK_POSTS || []).map((p) => ({
-    url: `${baseUrl}/blog/${p.slug}`,
+  // All blog guide pages (deduplicated across FALLBACK_POSTS & BLOGS_DATABASE)
+  const blogSlugs = new Set<string>([
+    ...(FALLBACK_POSTS || []).map((p) => p.slug),
+    ...Object.keys(BLOGS_DATABASE || {}),
+  ]);
+  const blogPages = Array.from(blogSlugs).map((slug) => ({
+    url: `${baseUrl}/blog/${slug}`,
     lastModified: staticDate,
     changeFrequency: "weekly" as const,
     priority: 0.8,
