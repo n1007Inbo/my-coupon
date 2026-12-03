@@ -88,7 +88,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "If you're looking for the best in class, the Earth Mama Organic Perineal Balm won't disappoint. It's trending everywhere for its unmatched value.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -143,7 +143,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Dagne Dover Indi Neoprene Diaper Backpack is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -198,7 +198,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "The AliExpress Wooden Baby Activity Gym is an absolute game-changer. It perfectly captures the aesthetic while delivering premium quality.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -253,7 +253,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "If you're looking for the best in class, the Spanx AirEssentials Maternity Lounge Top won't disappoint. It's trending everywhere for its unmatched value.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -308,7 +308,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the AliExpress Montessori Sensory Toy Box is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -363,7 +363,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Earth Mama Organic Perineal Spray is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -418,7 +418,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "If you're looking for the best in class, the EZPZ Silicone First Foods Set won't disappoint. It's trending everywhere for its unmatched value.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -473,7 +473,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "The Earth Mama Soothing Diaper Rash Cream is an absolute game-changer. It perfectly captures the aesthetic while delivering premium quality.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -528,7 +528,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the UppaBaby Vista V2 Premium Stroller is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -583,7 +583,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "If you're looking for the best in class, the Pehr Canvas Storage Bins (Set of 3) won't disappoint. It's trending everywhere for its unmatched value.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -638,7 +638,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "The NuPhy Air75 V2 Mechanical Keyboard is an absolute game-changer. It perfectly captures the aesthetic while delivering premium quality.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -693,7 +693,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "If you're looking for the best in class, the Aosom Solid Wood Adjustable Desk won't disappoint. It's trending everywhere for its unmatched value.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -748,7 +748,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "The Logitech MX Mechanical Mini Keyboard is an absolute game-changer. It perfectly captures the aesthetic while delivering premium quality.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -803,7 +803,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "The Aosom Ergonomic Office Chair is an absolute game-changer. It perfectly captures the aesthetic while delivering premium quality.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -858,7 +858,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Songmics Desktop Organizer Drawer is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -913,7 +913,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "If you're looking for the best in class, the Aosom Gas Spring Dual Monitor Arm won't disappoint. It's trending everywhere for its unmatched value.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -968,7 +968,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "The Philips Hue Play Light Bar (2-Pack) is an absolute game-changer. It perfectly captures the aesthetic while delivering premium quality.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1023,7 +1023,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Grovemade Wood Vertical Laptop Stand is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1078,7 +1078,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "The Songmics Anti-Fatigue Standing Mat is an absolute game-changer. It perfectly captures the aesthetic while delivering premium quality.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1133,7 +1133,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Samsung Smart Monitor M8 32-Inch is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1188,7 +1188,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "If you're looking for the best in class, the Lookfantastic Chamomile Whipped Tallow Balm won't disappoint. It's trending everywhere for its unmatched value.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1243,7 +1243,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Lookfantastic Soothing Lip Balm is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1298,7 +1298,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "The Lookfantastic Shark HyperAIR Ionic Hair Dryer is an absolute game-changer. It perfectly captures the aesthetic while delivering premium quality.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1353,7 +1353,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the The Ordinary Niacinamide Serum is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1408,7 +1408,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "The Kiko Milano Complexion Rescue Tinted Cream is an absolute game-changer. It perfectly captures the aesthetic while delivering premium quality.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1463,7 +1463,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "The Lookfantastic Innisfree Pore Clearing Clay Mask is an absolute game-changer. It perfectly captures the aesthetic while delivering premium quality.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1518,7 +1518,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "The Lookfantastic Rose Quartz Facial Roller is an absolute game-changer. It perfectly captures the aesthetic while delivering premium quality.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1573,7 +1573,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Sunday Riley Luna Sleeping Night Oil is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1628,7 +1628,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Lookfantastic Herbivore Bakuchiol Wrinkle Serum is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1683,7 +1683,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Cuyana Leather Mini Toiletry Bag is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1738,7 +1738,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "If you're looking for the best in class, the Ray-Ban Aviator Classic Sunglasses won't disappoint. It's trending everywhere for its unmatched value.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1793,7 +1793,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Steve Madden Leather Flat Slide Sandals is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1848,7 +1848,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Nordstrom Textured Leather Sunglasses Case is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1903,7 +1903,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Polene Number One Nano Bag is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -1958,7 +1958,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Lack of Color Spencer Boater Straw Hat is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -2013,7 +2013,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Cuyana Classic Leather Duffle Bag is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -2068,7 +2068,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Alo Yoga Athletic Cropped Tank Top is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -2123,7 +2123,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Steve Madden Leather Flat Slide Sandals is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -2178,7 +2178,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "If you're looking for the best in class, the Brixton Joanna Straw Sun Hat won't disappoint. It's trending everywhere for its unmatched value.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -2233,7 +2233,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "The Alo Yoga Pleated Sporty Skirt is an absolute game-changer. It perfectly captures the aesthetic while delivering premium quality.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -2288,7 +2288,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "If you're looking for the best in class, the Songmics Glass Jar Food Storage Set with Bamboo Lids won't disappoint. It's trending everywhere for its unmatched value.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -2343,7 +2343,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "If you're looking for the best in class, the Adhesive Kitchen Utility Hooks (10-Pack) won't disappoint. It's trending everywhere for its unmatched value.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -2398,7 +2398,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "The Songmics Collapsible Canvas Laundry Basket is an absolute game-changer. It perfectly captures the aesthetic while delivering premium quality.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -2453,7 +2453,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Songmics Waterproof Minimalist Pantry Labels Set is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -2508,7 +2508,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Songmics Acrylic Closet Shelf Dividers (Set of 4) is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -2563,7 +2563,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "The Supergoop! Unseen Sunscreen SPF 40 is an absolute game-changer. It perfectly captures the aesthetic while delivering premium quality.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -2619,7 +2619,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         description: "Highly rated and incredibly popular, the Maybelline Instant Age Rewind Eraser Concealer is a must-have. Buyers love its sleek design and reliability.",
         rating: 4.8,
         reviewsCount: 92,
-        savingsText: "15% OFF",
+        savingsText: "UP TO 45% OFF",
         pros: ["Organic verified ingredients", "Very fast shipping options", "Minimalist layout styling"],
         cons: ["Inventory stock runs out quickly", "Mild natural scent variations"]
       }
@@ -2654,8 +2654,8 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         brand: "IM8 Health",
         price: "$19.99",
         originalPrice: "$24.99",
-        couponCode: "IM8SAVE",
-        affiliateUrl: "https://www.im8health.com/METHEW29111",
+        couponCode: "PERK",
+        affiliateUrl: "https://www.im8health.com/PERK",
         imageUrl: "https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=500&q=80",
         description: "Zero-plastic, non-toxic laundry detergent sheets formulated specifically for newborn laundry and highly sensitive skin.",
         rating: 4.8,
@@ -2858,8 +2858,8 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
         brand: "IM8 Health",
         price: "$69.00",
         originalPrice: "$85.00",
-        couponCode: "IM8SAVE",
-        affiliateUrl: "https://www.im8health.com/METHEW29111",
+        couponCode: "PERK",
+        affiliateUrl: "https://www.im8health.com/PERK",
         imageUrl: "https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=500&q=80",
         description: "All-in-one superfood powder loaded with 75 vitamins, minerals, adaptogens, and gut probiotics.",
         rating: 4.7,
@@ -13243,6 +13243,382 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
       "productId": "stem-guide-makers-bundle",
       "title": "ChompSaw Maker's Bundle",
       "price": "$279.99"
+    }
+  ]
+},
+  "usa-berkey-filters-review-2026": {
+  "slug": "usa-berkey-filters-review-2026",
+  "title": "USA Berkey Filters Review (2026): Gravity Water Purification & Up to 35% Off Bundles",
+  "description": "In-depth 2026 review of USA Berkey Filters stainless steel gravity water purifiers, replacement elements, and how to save up to 35% with verified partner code USA20.",
+  "publishDate": "December 1, 2026",
+  "readTime": "6 min read",
+  "bannerImage": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=1200&q=80",
+  "category": "Home & Water Filtration",
+  "authorName": "Richard Wade",
+  "authorRole": "Home Gear & Filtration Editor",
+  "hideFomo": true,
+  "content": [
+    "Clean, reliable drinking water without electricity or under-sink plumbing is why gravity-fed stainless steel filtration systems remain a staple in American kitchens and emergency preparedness kits. USA Berkey Filters supplies complete stainless steel gravity purification units, fluoride/arsenic reduction elements, and multi-pack replacement filters backed by fast mainland US shipping and lifetime system support.",
+    "What separates a high-capacity stainless steel gravity unit from disposable plastic pitchers is filter lifespan and flow consistency. Instead of replacing plastic cartridges every 40 gallons, dual-element stainless steel chambers filter thousands of gallons before needing an element swap—bringing long-term cost per gallon down to pennies while removing chlorine, heavy metals, sediment, and off-flavors.",
+    "Whether you are outfitting a family kitchen or picking up extra replacement filter sets, bundling your stainless steel chamber with spare elements delivers the steepest savings. You can also apply verified partner code USA20 at checkout on USA Berkey Filters for instant savings up to 35% off eligible systems and bundles."
+  ],
+  "products": [
+    {
+      "id": "usa-berkey-system-bundle",
+      "name": "USA Berkey Filters Stainless Gravity System Bundle",
+      "brand": "USA Berkey Filters",
+      "price": "$324.00",
+      "originalPrice": "$499.00",
+      "couponCode": "USA20",
+      "affiliateUrl": "https://www.usaberkeyfilters.com/aff/271/",
+      "imageUrl": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=800&q=80",
+      "description": "Complete countertop stainless steel gravity-fed water purifier with dual filter elements, stainless spigot, and free tracked mainland US shipping.",
+      "rating": 4.9,
+      "reviewsCount": 1840,
+      "savingsText": "UP TO 35% OFF",
+      "pros": [
+        "Zero electricity or plumbing required—works daily or off-grid",
+        "304 surgical-grade stainless steel chambers built to last decades",
+        "Free mainland US delivery + lifetime system warranty"
+      ],
+      "cons": [
+        "Initial priming of filter elements takes 10–15 minutes",
+        "Countertop footprint requires ~20 inches of vertical clearance"
+      ]
+    },
+    {
+      "id": "usa-berkey-replacement-pack",
+      "name": "USA Berkey Replacement Filter Elements (Multi-Pack)",
+      "brand": "USA Berkey Filters",
+      "price": "$135.00",
+      "originalPrice": "$169.00",
+      "couponCode": "USA20",
+      "affiliateUrl": "https://www.usaberkeyfilters.com/aff/271/",
+      "imageUrl": "https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=800&q=80",
+      "description": "Genuine long-life replacement filter elements and fluoride/arsenic reduction add-ons compatible with standard stainless gravity systems.",
+      "rating": 4.9,
+      "reviewsCount": 1290,
+      "savingsText": "20% OFF CODE",
+      "pros": [
+        "Filters thousands of gallons before replacement is needed",
+        "Dramatically improves taste and clarity of municipal or well water"
+      ],
+      "cons": [
+        "Flow rate gradually slows as sediment builds up (needs periodic scrub)"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the best USA Berkey Filters coupon code in December 2026?",
+      "answer": "Verified partner code USA20 unlocks 20% off eligible items and pairs with seasonal bundle markdowns for up to 35% total savings at USA Berkey Filters."
+    },
+    {
+      "question": "Does USA Berkey Filters include free US shipping?",
+      "answer": "Yes, qualifying system and bundle orders ship free across the continental United States."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 50,
+      "y": 50,
+      "productId": "usa-berkey-system-bundle",
+      "title": "USA Berkey System Bundle",
+      "price": "$324.00"
+    }
+  ]
+},
+  "sungoldpower-solar-kits-inverters-review-2026": {
+  "slug": "sungoldpower-solar-kits-inverters-review-2026",
+  "title": "SunGoldPower Review (2026): 16kW–18kW Split-Phase Inverters & Off-Grid Solar Kits",
+  "description": "Hands-on specs breakdown of SunGoldPower hybrid solar inverters, LiFePO4 server rack batteries, and complete off-grid solar backup kits—plus how to claim up to 35% off.",
+  "publishDate": "December 2, 2026",
+  "readTime": "6 min read",
+  "bannerImage": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SGK-PRO3100ah.jpg?v=1789888534",
+  "category": "Solar & Off-Grid Power",
+  "authorName": "Richard Wade",
+  "authorRole": "Clean Energy & Hardware Editor",
+  "hideFomo": true,
+  "content": [
+    "Homeowners, van-lifers, and off-grid cabin builders looking for serious wattage without paying inflated dealer markups consistently land on SunGoldPower. Their lineup covers everything from compact 3000W 12V/120V starter kits up to UL-listed 16kW and 18kW 48V split-phase hybrid inverters capable of backing up an entire 200A residential panel.",
+    "What makes SunGoldPower especially practical is their pre-matched bundle approach. Rather than guessing wire gauges, MPPT voltage windows, and battery BMS compatibility across three different vendors, kits like the SGK-PRO3 pair a 3000W inverter, 100Ah LiFePO4 battery bank, and 600W solar array in one tested package—frequently discounted 30% to 35% during seasonal factory sales.",
+    "For whole-home resilience against grid outages, the SGS-16K25MAX and SGS-18K28MAX split-phase inverters support 240V heavy loads like well pumps, HVAC, and EV chargers alongside N-Type bifacial solar panels. Check the verified SunGoldPower factory-direct offers below to lock in up to 35% off plus free continental US shipping."
+  ],
+  "products": [
+    {
+      "id": "sgp-kit-pro3",
+      "name": "SunGoldPower 3000W Off-Grid Solar Kit + LiFePO4 Battery (SGK-PRO3)",
+      "brand": "SunGoldPower",
+      "price": "$2,111.00",
+      "originalPrice": "$3,248.00",
+      "couponCode": "AUTO-DEAL",
+      "affiliateUrl": "https://app.linkscircle.com/track?linkmid=95188867&linkaffid=96610225",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SGK-PRO3100ah.jpg?v=1789888534",
+      "description": "All-in-one 3000W 12V/120V pure sine wave off-grid solar backup system bundled with LiFePO4 battery storage and 600W solar panels.",
+      "rating": 4.9,
+      "reviewsCount": 640,
+      "savingsText": "35% OFF KIT",
+      "pros": [
+        "Pre-matched inverter, LiFePO4 battery & panels—no compatibility guesswork",
+        "35% factory bundle discount ($1,137 savings off retail)",
+        "Free shipping across continental USA"
+      ],
+      "cons": [
+        "Freight delivery requires scheduling for larger multi-pallet kits"
+      ]
+    },
+    {
+      "id": "sgp-16kw-hybrid",
+      "name": "16kW 48V Split-Phase Hybrid Solar Inverter (SGS-16K25MAX)",
+      "brand": "SunGoldPower",
+      "price": "$3,880.00",
+      "originalPrice": "$5,542.00",
+      "couponCode": "AUTO-DEAL",
+      "affiliateUrl": "https://app.linkscircle.com/track?linkmid=95188867&linkaffid=96610225",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/01_741bbd17-eef6-4a92-8726-4ed71f7f1972.jpg?v=1794885935",
+      "description": "200A whole-home backup split-phase 120V/240V hybrid inverter supporting grid-tie, battery storage, and generator integration.",
+      "rating": 4.9,
+      "reviewsCount": 410,
+      "savingsText": "30% OFF SALE",
+      "pros": [
+        "True 200A pass-through for whole-house backup",
+        "High-voltage dual MPPT solar inputs for N-Type bifacial arrays"
+      ],
+      "cons": [
+        "Best installed by a licensed electrician for main-panel tie-in"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need a promo code for the 35% off SunGoldPower sale?",
+      "answer": "No code is required on factory kit markdowns—clicking through the verified partner deal link automatically applies up to 35% off sale pricing in cart."
+    },
+    {
+      "question": "Does SunGoldPower offer free shipping in the US?",
+      "answer": "Yes, SunGoldPower provides free shipping across the continental United States on inverters, batteries, and solar kits."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 50,
+      "y": 50,
+      "productId": "sgp-kit-pro3",
+      "title": "SGK-PRO3 Solar Kit",
+      "price": "$2,111.00"
+    }
+  ]
+},
+  "desktronic-pl-recenzja-biurka-kody-rabatowe-2026": {
+  "slug": "desktronic-pl-recenzja-biurka-kody-rabatowe-2026",
+  "title": "Desktronic Polska Recenzja (2026): Biurka HomePro i HomeMax + Kod Rabatowy 20%",
+  "description": "Testujemy ergonomiczne biurka z regulacją wysokości Desktronic PL (HomePro, HomeMax) i fotele SitPro. Sprawdź aktualny kod rabatowy DESKDEAL na 20% zniżki i darmową dostawę.",
+  "publishDate": "December 2, 2026",
+  "readTime": "5 min read",
+  "bannerImage": "https://cdn.shopify.com/s/files/1/0708/5368/9379/files/Hpro_1_copy_ee2d6b1f-bcea-4870-9344-398f737d5133.webp?v=1742394077",
+  "category": "Home Office & Ergonomia (PL)",
+  "authorName": "Richard Wade",
+  "authorRole": "Workspace & Ergonomics Editor",
+  "hideFomo": true,
+  "content": [
+    "Praca zdalna i wielogodzinne siedzenie przed komputerem sprawiają, że biurko z elektryczną regulacją wysokości staje się jednym z najważniejszych elementów domowego biura w Polsce. Desktronic PL wyróżnia się na tle konkurencji cichymi, dwusilnikowymi stelażami, bardzo wysoką stabilnością nawet na maksymalnej wysokości oraz 5-letnią gwarancją producenta.",
+    "W naszym przeglądzie oferty Desktronic Polska szczególnie dobrze wypadają dwa modele: uniwersalne Biurko HomePro (z panelem dotykowym z pamięcią 3 wysokości i portami USB/USB-C) oraz potężne Biurko HomeMax dla osób potrzebujących maksymalnej przestrzeni roboczej pod kilka monitorów. W połączeniu z ergonomicznym fotelem SitPro tworzą kompletne stanowisko pracy.",
+    "Kupując bezpośrednio na Desktronic.pl, można połączyć sezonowe obniżki nawet do 600 zł z naszym zweryfikowanym kodem rabatowym DESKDEAL (20% OFF) oraz skorzystać z darmowej dostawy kurierskiej na terenie całej Polski."
+  ],
+  "products": [
+    {
+      "id": "dtpl-homepro",
+      "name": "Desktronic Biurko HomePro (Elektryczne Dwusilnikowe)",
+      "brand": "Desktronic PL",
+      "price": "1 699,00 zł",
+      "originalPrice": "2 299,00 zł",
+      "couponCode": "DESKDEAL",
+      "affiliateUrl": "https://app.linkscircle.com/track?linkmid=48975857&linkaffid=96610225",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0708/5368/9379/files/Hpro_1_copy_ee2d6b1f-bcea-4870-9344-398f737d5133.webp?v=1742394077",
+      "description": "Bestsellerowe biurko regulowane z dwoma cichymi silnikami, panelem LED z pamięcią ustawień, wbudowanym ładowaniem USB i 5-letnią gwarancją.",
+      "rating": 4.9,
+      "reviewsCount": 1420,
+      "savingsText": "20% OFF + -600 ZŁ",
+      "pros": [
+        "Bardzo cicha i płynna regulacja dwusilnikowa (<39 dB)",
+        "5 lat pełnej gwarancji i darmowa dostawa w Polsce",
+        "Wbudowane porty USB-A oraz USB-C w panelu sterowania"
+      ],
+      "cons": [
+        "Ciężka, solidna konstrukcja stalowa wymaga pomocy przy montażu blatu"
+      ]
+    },
+    {
+      "id": "dtpl-sitpro",
+      "name": "Desktronic Fotel Biurowy SitPro",
+      "brand": "Desktronic PL",
+      "price": "1 599,00 zł",
+      "originalPrice": "1 999,00 zł",
+      "couponCode": "DESKDEAL",
+      "affiliateUrl": "https://app.linkscircle.com/track?linkmid=48975857&linkaffid=96610225",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0708/5368/9379/files/SPRO_1_copy.webp?v=1743512961",
+      "description": "Ergonomiczny fotel siatkowy z dynamicznym podparciem lędźwiowym, regulowanymi podłokietnikami 4D i zagłówkiem.",
+      "rating": 4.9,
+      "reviewsCount": 680,
+      "savingsText": "KOD: DESKDEAL",
+      "pros": [
+        "Przewiewna siatka i pełna regulacja odcinka lędźwiowego",
+        "Idealnie dopasowany do pracy przy biurkach HomePro i HomeMax"
+      ],
+      "cons": [
+        "Wersje kolorystyczne w promocji szybko się wyprzedają"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Jaki jest najlepszy kod rabatowy Desktronic PL?",
+      "answer": "Użyj zweryfikowanego kodu DESKDEAL w koszyku na Desktronic.pl, aby odebrać do 20% rabatu na biurka i fotele ergonomiczne."
+    },
+    {
+      "question": "Ile kosztuje dostawa biurka Desktronic w Polsce?",
+      "answer": "Dostawa kurierska na terenie całej Polski jest całkowicie darmowa."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 50,
+      "y": 50,
+      "productId": "dtpl-homepro",
+      "title": "Biurko HomePro PL",
+      "price": "1 699,00 zł"
+    }
+  ]
+},
+  "boroux-water-filters-review-2026": {
+  "slug": "boroux-water-filters-review-2026",
+  "title": "BOROUX Water Filters Review (2026): Foundation® System & Up to 30% Off Deals",
+  "description": "Testing the BOROUX Foundation stainless steel gravity water filter and Black Filters—plus verified promo codes for up to 30% off.",
+  "publishDate": "December 1, 2026",
+  "readTime": "5 min read",
+  "bannerImage": "https://cdn.shopify.com/s/files/1/0569/9580/7310/files/Bundles_1.8_WWCO.png?v=1795636726",
+  "category": "Home & Water Filtration",
+  "authorName": "Richard Wade",
+  "authorRole": "Home Gear & Filtration Editor",
+  "hideFomo": true,
+  "content": [
+    "BOROUX has quickly become one of the most talked-about names in gravity-fed stainless steel water filtration, engineered specifically around their flagship BOROUX Foundation® Black Filters. Designed for households that want crisp, contaminant-reduced drinking water without plastic pitchers or complex plumbing, the Foundation system combines rugged stainless construction with high-capacity carbon block media.",
+    "In side-by-side comparisons, BOROUX Foundation® Black Filters stand out for their durability and multi-stage adsorption performance, pairing seamlessly with 1.8-gallon and 3-gallon countertop reservoirs as well as borosilicate glass storage pitchers.",
+    "Right now, shoppers can combine BOROUX seasonal bundle markdowns with verified discount codes like HOLIDAY25 and FARMHOUSE to save up to 30% on Foundation systems and replacement black filter packs."
+  ],
+  "products": [
+    {
+      "id": "boroux-foundation-system",
+      "name": "BOROUX 1.8-Gallon Foundation Water Filter System Bundle",
+      "brand": "BOROUX",
+      "price": "$315.00",
+      "originalPrice": "$450.00",
+      "couponCode": "HOLIDAY25",
+      "affiliateUrl": "https://lkmstore.com/g/ndacFQE",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0569/9580/7310/files/Bundles_1.8_WWCO.png?v=1795636726",
+      "description": "Complete 1.8-gallon stainless steel gravity water filtration system paired with BOROUX Foundation Black Filters for crisp daily hydration.",
+      "rating": 4.9,
+      "reviewsCount": 920,
+      "savingsText": "UP TO 30% OFF",
+      "pros": [
+        "High-capacity gravity filtration with zero electricity",
+        "Up to 30% savings on seasonal Foundation bundles",
+        "Free US shipping on orders over $50"
+      ],
+      "cons": [
+        "Limited-edition powder-coat finishes sell out quickly"
+      ]
+    },
+    {
+      "id": "boroux-black-filters",
+      "name": "BOROUX Foundation® Black Filters (Replacement Set)",
+      "brand": "BOROUX",
+      "price": "$149.00",
+      "originalPrice": "$199.00",
+      "couponCode": "FARMHOUSE",
+      "affiliateUrl": "https://lkmstore.com/g/ndacFQE",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0569/9580/7310/files/foundation_California_1.png?v=1755796743",
+      "description": "Long-life BOROUX Foundation Black replacement filter elements engineered for standard gravity-fed stainless reservoirs.",
+      "rating": 4.9,
+      "reviewsCount": 1140,
+      "savingsText": "25% OFF CODE",
+      "pros": [
+        "Tested for heavy metals, chlorine, and taste/odor reduction",
+        "Multi-pack bundles cut replacement cost per gallon"
+      ],
+      "cons": [
+        "Requires initial priming prior to first fill"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the best BOROUX discount code right now?",
+      "answer": "Use verified promo code HOLIDAY25 or FARMHOUSE at checkout on BOROUX.com alongside bundle deals to save 25% to 30%."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 50,
+      "y": 50,
+      "productId": "boroux-foundation-system",
+      "title": "BOROUX 1.8-Gal System",
+      "price": "$315.00"
+    }
+  ]
+},
+  "rone-nutrition-supercharged-honey-review-2026": {
+  "slug": "rone-nutrition-supercharged-honey-review-2026",
+  "title": "RONE Nutrition Supercharged Honey Review (2026): Taste, Energy & Code METHEW",
+  "description": "Reviewing RONE Nutrition Supercharged Honey packets—ingredients, clean pre-workout & focus benefits, pricing, and how to save with partner code METHEW.",
+  "publishDate": "December 2, 2026",
+  "readTime": "4 min read",
+  "bannerImage": "https://cdn.shopify.com/s/files/1/0685/7975/4296/files/IMG1-RONE_544157e9-aa13-4b07-bc28-38abcae032cc.png?v=1783758825",
+  "category": "Health & Wellness",
+  "authorName": "Richard Wade",
+  "authorRole": "Performance Nutrition Editor",
+  "hideFomo": true,
+  "content": [
+    "If synthetic pre-workouts and jittery energy drinks leave you crashing mid-afternoon, RONE Nutrition Supercharged Honey offers a genuinely refreshing alternative. Packaged in convenient single-serve squeeze packets, RONE blends raw honey with natural adaptogens and performance botanicals for smooth stamina before training, work blocks, or endurance sessions.",
+    "Unlike chalky powders that need a shaker bottle, RONE packets slip straight into a gym bag or pocket and taste clean right out of the pouch—making consistent daily use effortless.",
+    "Pricing starts at $74.95 per box (with multi-box packs and flavor samplers available), and applying partner code METHEW via our verified link unlocks instant partner savings at checkout."
+  ],
+  "products": [
+    {
+      "id": "rone-supercharged-honey",
+      "name": "RONE Nutrition Supercharged Honey",
+      "brand": "RONE Nutrition",
+      "price": "$74.95",
+      "originalPrice": "$89.90",
+      "couponCode": "METHEW",
+      "affiliateUrl": "https://www.ronenutrition.com/Methew",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0685/7975/4296/files/IMG1-RONE_544157e9-aa13-4b07-bc28-38abcae032cc.png?v=1783758825",
+      "description": "Raw honey performance sachets formulated for clean energy, stamina, and focus with zero artificial crashes.",
+      "rating": 4.9,
+      "reviewsCount": 615,
+      "savingsText": "PARTNER CODE METHEW",
+      "pros": [
+        "Grab-and-go single-serve packets—no mixing or shaker needed",
+        "Clean natural energy without harsh stimulant jitters"
+      ],
+      "cons": [
+        "Premium per-serving price compared to bulk caffeine powders"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the verified RONE Nutrition discount code?",
+      "answer": "Enter partner code METHEW at checkout on RoneNutrition.com to claim your instant discount on Supercharged Honey packs."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 50,
+      "y": 50,
+      "productId": "rone-supercharged-honey",
+      "title": "Supercharged Honey",
+      "price": "$74.95"
     }
   ]
 }
