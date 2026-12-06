@@ -1810,60 +1810,70 @@ export const STORE_REGISTRY: RegistryStore[] = [
     ]
   },
 
-  // 17. PARC ASTÉRIX (France / EU - Parc d'Attractions & Hôtels Gaulois)
+  // 17. PARC ASTÉRIX (France / EU - Billets Parc d'Attractions via Tiqets Travelpayouts)
   {
     id: 617,
     name: "Parc Astérix",
     slug: "parc-asterix",
     aliases: ["parc-asterix-fr", "parcasterix"],
     logo: "/logos/parc-asterix-fr.png",
-    website: "https://www.parcasterix.fr/?ref=promoregistry",
-    affiliate_url: "https://www.parcasterix.fr/?ref=promoregistry",
+    website: "https://tiqets.tpx.li/3c3lghGC",
+    affiliate_url: "https://tiqets.tpx.li/3c3lghGC",
     country: "GLOBAL",
-    description: "Le célèbre parc d'attractions gaulois offrant plus de 50 attractions sensationnelles, des spectacles vivants uniques et des séjours immersifs dans ses hôtels thématiques.",
+    description: "Billets officiels Parc Astérix en ligne : Noël Gaulois, tarifs datés avantageux et entrée mobile directe avec offres vérifiées.",
     coupons: [
       {
         id: "pa-deal-1",
-        code: "ASTERIX25",
-        discount: "-25% SÉJOUR",
-        title: "Jusqu'à 25% de réduction sur les séjours Hôtel + Billets de Parc",
-        description: "Profitez de 25% de remise sur les séjours aux 3 hôtels du Parc Astérix (Les Quais de Lutèce, La Cité Suspendue, Les Trois Hiboux) avec accès au parc inclus.",
+        code: "",
+        is_auto_applied: true,
+        discount: "NOËL 2026",
+        title: "Offre Spéciale Noël Gaulois : Billets En Ligne à Tarif Réduit",
+        description: "Profitez des meilleurs tarifs en ligne pour Noël Gaulois au Parc Astérix.",
+        affiliate_url: "https://tiqets.tpx.li/3c3lghGC",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
       {
         id: "pa-deal-2",
-        code: "FUTE49",
-        discount: "DÈS 49€",
-        title: "Billet Futé dès 49€ en réservation anticipée en ligne",
-        description: "Économisez sur vos billets datés en réservant au moins 7 jours à l'avance en ligne. Tarif préférentiel garanti.",
+        code: "",
+        is_auto_applied: true,
+        discount: "JUSQU'À -25%",
+        title: "Billets Datés & Réservation Anticipée jusqu'à -25%",
+        description: "Économisez jusqu'à 25% sur vos billets datés en réservant en ligne à l'avance.",
+        affiliate_url: "https://tiqets.tpx.li/3c3lghGC",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
       {
         id: "pa-deal-3",
-        code: "TRIBU10",
-        discount: "-10% TRIBU",
-        title: "Tarif Tribu & Famille dès 5 billets achetés simultanément",
-        description: "Bénéficiez d'une réduction spéciale groupe et famille sur les entrées journée avec l'offre Billet Tribu.",
+        code: "",
+        is_auto_applied: true,
+        discount: "OFFRE TRIBU",
+        title: "Tarif Tribu & Famille sur les Billets Parc Astérix",
+        description: "Réduction appliquée automatiquement pour les sorties en famille ou en groupe.",
+        affiliate_url: "https://tiqets.tpx.li/3c3lghGC",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
       {
         id: "pa-deal-4",
-        code: "PASS2026",
-        discount: "PASS GAULOIS",
-        title: "Pass Saison Gaulois : accès illimité + parking offert toute l'année",
-        description: "Accès illimité toute la saison aux attractions, nocturnes Peur sur le Parc et -10% dans les boutiques et restaurants.",
+        code: "",
+        is_auto_applied: true,
+        discount: "MOBILE PASS",
+        title: "Billets Mobiles Instantanés – Coupe-File aux Caisses",
+        description: "Recevez vos billets sur smartphone sans impression et entrez directement au parc.",
+        affiliate_url: "https://tiqets.tpx.li/3c3lghGC",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
       {
         id: "pa-deal-5",
         code: "",
+        is_auto_applied: true,
         discount: "ENTRÉE GRATUITE",
         title: "Entrée 100% gratuite pour les enfants de moins de 3 ans",
-        description: "Tous les enfants de moins de 3 ans profitent d'un accès totalement gratuit à l'ensemble du parc et des spectacles.",
+        description: "Accès gratuit pour les enfants de moins de 3 ans sur présentation d'un justificatif.",
+        affiliate_url: "https://tiqets.tpx.li/3c3lghGC",
         is_verified: true,
         expiry_date: "2026-12-31"
       }
