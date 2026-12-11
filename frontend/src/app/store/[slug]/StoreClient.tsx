@@ -278,7 +278,11 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
                 <div className={storeStyles.ratingRow}>
                   <span className={storeStyles.ratingPill}>
                     <span className={storeStyles.starIcon}>★</span>
-                    {ratingValue.toFixed(1)} ({reviewCount.toLocaleString()} reviews)
+                    {ratingValue.toFixed(1)} ({reviewCount.toLocaleString()})
+                  </span>
+                  <span className={storeStyles.mobileOffersDot}>•</span>
+                  <span className={storeStyles.mobileOffersCount}>
+                    {coupons.length} {coupons.length === 1 ? "Offer" : "Offers"}
                   </span>
                 </div>
                 <h1 className={storeStyles.storeTitle}>{store.name} Promo Codes &amp; Coupons</h1>
@@ -307,7 +311,7 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
                 }
                 className={storeStyles.visitStoreBtn}
               >
-                Shop {store.name} ↗
+                Visit {store.name} ↗
               </a>
               <span className={storeStyles.offerCountNote}>
                 {coupons.length} {coupons.length === 1 ? "Active Offer" : "Active Offers"}

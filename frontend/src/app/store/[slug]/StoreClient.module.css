@@ -142,6 +142,11 @@
   margin-bottom: 4px;
 }
 
+.mobileOffersDot,
+.mobileOffersCount {
+  display: none;
+}
+
 .ratingPill {
   display: inline-flex;
   align-items: center;
@@ -764,7 +769,7 @@
     gap: 12px;
   }
   .logoFrame {
-    width: 60px;
+    width: 58px;
     height: 46px;
     padding: 5px;
     border-radius: 10px;
@@ -775,8 +780,28 @@
     font-size: 18px;
     border-radius: 10px;
   }
+  .ratingRow {
+    gap: 6px;
+    margin-bottom: 2px;
+  }
+  .ratingPill {
+    font-size: 0.74rem;
+  }
+  .mobileOffersDot {
+    display: inline;
+    color: #cbd5e1;
+    font-size: 0.75rem;
+  }
+  .mobileOffersCount {
+    display: inline;
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: #059669;
+  }
   .storeTitle {
-    font-size: 1.12rem;
+    font-size: 1.06rem;
+    font-weight: 750;
+    line-height: 1.25;
     margin-bottom: 0;
   }
   .storeSubtitle {
@@ -786,12 +811,19 @@
     width: 100%;
     flex-direction: row;
     align-items: center;
-    justify-content: space-between;
+  }
+  .offerCountNote {
+    display: none;
   }
   .visitStoreBtn {
-    padding: 7px 14px;
-    font-size: 0.79rem;
-    border-radius: 8px;
+    width: 100%;
+    padding: 8px 14px;
+    font-size: 0.8rem;
+    font-weight: 650;
+    border-radius: 9px;
+    background: #f8fafc;
+    color: #1e293b;
+    border: 1px solid #e2e8f0;
   }
   .mainContainer {
     padding: 0 12px;
