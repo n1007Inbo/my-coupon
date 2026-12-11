@@ -462,6 +462,10 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
               ))}
             </div>
           </section>
+
+          <div className={storeStyles.mobileDisclosure}>
+            PromoRegistry may earn an affiliate commission from purchases made through our links at zero extra cost to you.
+          </div>
         </main>
 
         {/* Right Sticky Sidebar */}
