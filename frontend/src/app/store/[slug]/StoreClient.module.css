@@ -2,20 +2,21 @@
   background: #f8fafc;
   min-height: 100vh;
   padding-bottom: 56px;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   color: #0f172a;
+  -webkit-font-smoothing: antialiased;
 }
 
 /* Full-width Clean Editorial Hero Band */
 .heroBand {
-  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  background: #ffffff;
   border-bottom: 1px solid #e2e8f0;
-  padding: 16px 24px 24px 24px;
-  margin-bottom: 24px;
+  padding: 18px 24px 26px 24px;
+  margin-bottom: 26px;
 }
 
 .heroInner {
-  max-width: 1140px;
+  max-width: 1120px;
   margin: 0 auto;
 }
 
@@ -24,7 +25,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 16px;
+  margin-bottom: 18px;
   flex-wrap: wrap;
 }
 
@@ -32,7 +33,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 0.82rem;
+  font-size: 0.81rem;
   color: #64748b;
   font-weight: 500;
 }
@@ -45,7 +46,7 @@
 }
 
 .backLink:hover {
-  color: #2563eb;
+  color: #1d4ed8;
 }
 
 .crumbSep {
@@ -57,26 +58,25 @@
   font-weight: 600;
 }
 
-.auditedPill {
+.updatedPill {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  background: #ecfdf5;
-  border: 1px solid #a7f3d0;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
   border-radius: 999px;
   padding: 4px 12px;
   font-size: 0.74rem;
   font-weight: 600;
-  color: #065f46;
+  color: #475569;
   white-space: nowrap;
 }
 
 .pulseDot {
-  width: 7px;
-  height: 7px;
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
   background: #10b981;
-  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
 }
 
 .heroMain {
@@ -95,8 +95,8 @@
 }
 
 .logoFrame {
-  width: 104px;
-  height: 74px;
+  width: 100px;
+  height: 72px;
   background: #ffffff;
   border: 1px solid #e2e8f0;
   border-radius: 14px;
@@ -105,7 +105,7 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
 }
 
 .storeLogo {
@@ -117,10 +117,10 @@
 }
 
 .fallbackLogo {
-  width: 74px;
-  height: 74px;
+  width: 72px;
+  height: 72px;
   border-radius: 14px;
-  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  background: #0f172a;
   color: #ffffff;
   font-weight: 800;
   font-size: 26px;
@@ -134,26 +134,12 @@
   min-width: 0;
 }
 
-.badgeRow {
+.ratingRow {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   flex-wrap: wrap;
-  margin-bottom: 5px;
-}
-
-.storeBadge {
-  display: inline-flex;
-  align-items: center;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  color: #1d4ed8;
-  background: #eff6ff;
-  border: 1px solid #bfdbfe;
-  padding: 2px 8px;
-  border-radius: 6px;
-  text-transform: uppercase;
+  margin-bottom: 4px;
 }
 
 .ratingPill {
@@ -167,24 +153,24 @@
 
 .starIcon {
   color: #f59e0b;
-  font-size: 0.86rem;
+  font-size: 0.85rem;
 }
 
 .storeTitle {
   font-size: 1.65rem;
   font-weight: 800;
   color: #0f172a;
-  margin: 0 0 4px 0;
+  margin: 0 0 5px 0;
   line-height: 1.22;
   letter-spacing: -0.02em;
 }
 
 .storeSubtitle {
   font-size: 0.9rem;
-  color: #475569;
+  color: #64748b;
   margin: 0;
-  line-height: 1.45;
-  max-width: 640px;
+  line-height: 1.48;
+  max-width: 620px;
 }
 
 .headerActions {
@@ -203,20 +189,19 @@
   padding: 10px 20px;
   border-radius: 10px;
   font-size: 0.86rem;
-  font-weight: 700;
-  color: #1e3a8a;
-  background: #ffffff;
-  border: 1.5px solid #cbd5e1;
+  font-weight: 650;
+  color: #ffffff;
+  background: #0f172a;
+  border: 1px solid #0f172a;
   text-decoration: none;
   cursor: pointer;
-  transition: all 0.15s ease;
+  transition: background 0.15s ease, transform 0.15s ease;
   white-space: nowrap;
 }
 
 .visitStoreBtn:hover {
-  border-color: #2563eb;
-  color: #2563eb;
-  background: #eff6ff;
+  background: #1e293b;
+  transform: translateY(-1px);
 }
 
 .offerCountNote {
@@ -227,11 +212,11 @@
 
 /* Main 2-Column Content Container */
 .mainContainer {
-  max-width: 1140px;
+  max-width: 1120px;
   margin: 0 auto;
   padding: 0 24px;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 310px;
+  grid-template-columns: minmax(0, 1fr) 308px;
   gap: 28px;
   align-items: start;
 }
@@ -264,7 +249,7 @@
   background: transparent;
   padding: 7px 14px;
   border-radius: 8px;
-  font-size: 0.82rem;
+  font-size: 0.81rem;
   font-weight: 600;
   color: #475569;
   cursor: pointer;
@@ -278,13 +263,7 @@
 .tabBtnActive {
   background: #ffffff;
   color: #0f172a;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.1);
-}
-
-.filterHint {
-  font-size: 0.78rem;
-  color: #64748b;
-  font-weight: 500;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
 }
 
 /* Coupon Cards */
@@ -299,31 +278,31 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 18px;
+  gap: 20px;
   background: #ffffff;
   border-radius: 14px;
-  padding: 18px 20px;
+  padding: 20px 22px;
   border: 1px solid #e2e8f0;
-  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);
   transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
   cursor: pointer;
 }
 
 .couponCard:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 24px -6px rgba(15, 23, 42, 0.08);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px -8px rgba(15, 23, 42, 0.1);
   border-color: #cbd5e1;
 }
 
 .couponCard.featuredCard {
-  border-color: #93c5fd;
-  box-shadow: 0 4px 16px -4px rgba(37, 99, 235, 0.14);
+  border-color: #bfdbfe;
+  box-shadow: 0 4px 14px -4px rgba(37, 99, 235, 0.12);
 }
 
 .cardLeft {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 18px;
   flex: 1;
   min-width: 0;
 }
@@ -331,8 +310,9 @@
 .discountBadge {
   width: 92px;
   min-height: 74px;
-  padding: 8px 6px;
-  background: linear-gradient(180deg, #eff6ff 0%, #dbeafe 100%);
+  padding: 10px 6px;
+  background: #f0f5ff;
+  border: 1px solid #dbeafe;
   border-radius: 12px;
   display: flex;
   flex-direction: column;
@@ -340,17 +320,20 @@
   justify-content: center;
   text-align: center;
   flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
 }
 
 .discountBadgeEmerald {
-  background: linear-gradient(180deg, #ecfdf5 0%, #d1fae5 100%);
+  background: #f0fdf4;
+  border: 1px solid #dcfce7;
 }
 
 .discountVal {
-  font-size: 1.28rem;
-  font-weight: 850;
+  font-size: 1.32rem;
+  font-weight: 800;
   color: #1d4ed8;
   line-height: 1.1;
+  letter-spacing: -0.02em;
   word-break: break-word;
 }
 
@@ -359,16 +342,16 @@
 }
 
 .discountTag {
-  font-size: 0.64rem;
-  font-weight: 800;
+  font-size: 0.65rem;
+  font-weight: 750;
   letter-spacing: 0.06em;
-  color: #2563eb;
+  color: #3b82f6;
   text-transform: uppercase;
   margin-top: 3px;
 }
 
 .discountBadgeEmerald .discountTag {
-  color: #059669;
+  color: #10b981;
 }
 
 .cardDetails {
@@ -385,21 +368,22 @@
   flex-wrap: wrap;
 }
 
-.topPickPill {
-  font-size: 0.64rem;
-  font-weight: 800;
-  letter-spacing: 0.05em;
+.bestOfferPill {
+  font-size: 0.66rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: #ffffff;
-  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
-  padding: 2px 8px;
+  color: #92400e;
+  background: #fef3c7;
+  border: 1px solid #fde68a;
+  padding: 1px 8px;
   border-radius: 5px;
 }
 
-.cardStatusPill {
+.cardTypeLabel {
   font-size: 0.72rem;
-  font-weight: 700;
-  color: #059669;
+  font-weight: 600;
+  color: #64748b;
   display: inline-flex;
   align-items: center;
   gap: 5px;
@@ -412,135 +396,116 @@
   background: #10b981;
 }
 
-.cardTypeTag {
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: #64748b;
-}
-
 .cardTitle {
-  font-size: 1.04rem;
-  font-weight: 750;
+  font-size: 1.03rem;
+  font-weight: 700;
   color: #0f172a;
   margin: 0;
-  line-height: 1.32;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
 }
 
 .cardDesc {
   font-size: 0.84rem;
   color: #475569;
   margin: 0;
-  line-height: 1.44;
+  line-height: 1.48;
 }
 
-/* Right side Action */
+/* Unified Sleek Coupon Reveal Control */
 .cardRight {
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 7px;
   flex-shrink: 0;
-  width: 162px;
+  width: 196px;
 }
 
-.codePillMasked {
-  display: inline-flex;
+.splitCodeBtn {
+  display: flex;
+  align-items: stretch;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1.5px solid #2563eb;
+  background: #ffffff;
+  cursor: pointer;
+  padding: 0;
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+  height: 44px;
+}
+
+.splitCodeBtn:hover {
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.22);
+  transform: translateY(-1px);
+}
+
+.splitCodeBtnRevealed {
+  border-color: #10b981;
+}
+
+.splitCodeBtnRevealed:hover {
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.22);
+}
+
+.splitActionText {
+  flex: 1;
+  display: flex;
   align-items: center;
   justify-content: center;
-  gap: 6px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 0.84rem;
+  font-weight: 700;
+  padding: 0 12px;
+  white-space: nowrap;
+}
+
+.splitCodeBtnRevealed .splitActionText {
+  background: #059669;
+}
+
+.splitCodePeek {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   background: #f8fafc;
-  border: 1.5px dashed #94a3b8;
-  padding: 6px 10px;
-  border-radius: 8px;
+  color: #334155;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 700;
-  color: #475569;
-  letter-spacing: 1.4px;
-  transition: all 0.15s ease;
-  user-select: none;
+  padding: 0 11px;
+  border-left: 1.5px dashed #94a3b8;
+  letter-spacing: 0.6px;
+  white-space: nowrap;
 }
 
-.couponCard:hover .codePillMasked {
-  border-color: #2563eb;
-  color: #1d4ed8;
-  background: #eff6ff;
-}
-
-.codePillRevealed {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
+.splitCodeBtnRevealed .splitCodePeek {
   background: #ecfdf5;
-  border: 1.5px solid #10b981;
-  padding: 6px 10px;
-  border-radius: 8px;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.85rem;
-  font-weight: 800;
   color: #065f46;
-  letter-spacing: 0.8px;
+  border-left: 1.5px solid #a7f3d0;
 }
 
-.scissorsIcon {
-  font-size: 0.86rem;
-  color: #94a3b8;
-}
-
-.checkIcon {
-  font-size: 0.88rem;
-  color: #10b981;
-  font-weight: 800;
-}
-
-.dealPill {
-  text-align: center;
-  font-size: 0.72rem;
-  font-weight: 700;
-  color: #047857;
-  background: #ecfdf5;
-  border: 1px solid #a7f3d0;
-  padding: 4px 10px;
-  border-radius: 999px;
-}
-
-.ctaBtn {
+.dealCtaBtn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
-  padding: 11px 16px;
+  height: 44px;
+  padding: 0 18px;
   border-radius: 10px;
   font-size: 0.86rem;
   font-weight: 700;
-  text-decoration: none;
   border: none;
   cursor: pointer;
-  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  background: #059669;
   color: #ffffff;
-  box-shadow: 0 3px 10px rgba(37, 99, 235, 0.22);
-  transition: all 0.15s ease;
+  transition: background 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
 
-.ctaBtn:hover {
-  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
-  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.3);
-}
-
-.ctaBtnEmerald {
-  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
-  box-shadow: 0 3px 10px rgba(5, 150, 105, 0.22);
-}
-
-.ctaBtnEmerald:hover {
-  background: linear-gradient(135deg, #059669 0%, #047857 100%);
-  box-shadow: 0 6px 14px rgba(5, 150, 105, 0.3);
-}
-
-.arrowIcon {
-  font-size: 1rem;
-  line-height: 1;
+.dealCtaBtn:hover {
+  background: #047857;
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.24);
+  transform: translateY(-1px);
 }
 
 /* How to Apply 3-Step Strip */
@@ -554,7 +519,7 @@
 
 .howToTitle {
   font-size: 0.96rem;
-  font-weight: 750;
+  font-weight: 700;
   color: #0f172a;
   margin: 0 0 14px 0;
 }
@@ -598,7 +563,7 @@
   font-size: 0.78rem;
   color: #64748b;
   margin: 0;
-  line-height: 1.42;
+  line-height: 1.44;
 }
 
 /* FAQ Section */
@@ -612,7 +577,7 @@
 
 .faqHeading {
   font-size: 0.96rem;
-  font-weight: 750;
+  font-weight: 700;
   color: #0f172a;
   margin: 0 0 12px 0;
 }
@@ -632,25 +597,36 @@
 
 .faqQuestion {
   font-size: 0.86rem;
-  font-weight: 700;
+  font-weight: 650;
   color: #0f172a;
   cursor: pointer;
   list-style: none;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 12px;
 }
 
 .faqQuestion::-webkit-details-marker {
   display: none;
 }
 
+.faqChevron {
+  font-size: 1rem;
+  color: #64748b;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.faqItem[open] .faqChevron {
+  transform: rotate(45deg);
+}
+
 .faqAnswer {
   font-size: 0.82rem;
   color: #475569;
   margin: 8px 0 0 0;
-  line-height: 1.48;
+  line-height: 1.5;
 }
 
 /* Right Sticky Sidebar */
@@ -667,12 +643,12 @@
   border: 1px solid #e2e8f0;
   border-radius: 14px;
   padding: 18px 20px;
-  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);
 }
 
 .sideCardTitle {
   font-size: 0.9rem;
-  font-weight: 750;
+  font-weight: 700;
   color: #0f172a;
   margin: 0 0 12px 0;
 }
@@ -714,7 +690,7 @@
 .sideDesc {
   font-size: 0.82rem;
   color: #475569;
-  line-height: 1.5;
+  line-height: 1.52;
   margin: 0 0 12px 0;
 }
 
@@ -730,27 +706,6 @@
 
 .sideVisitLink:hover {
   text-decoration: underline;
-}
-
-.guaranteeCard {
-  background: #eff6ff;
-  border: 1px solid #bfdbfe;
-  border-radius: 14px;
-  padding: 16px 18px;
-}
-
-.guaranteeTitle {
-  font-size: 0.84rem;
-  font-weight: 750;
-  color: #1e40af;
-  margin: 0 0 5px 0;
-}
-
-.guaranteeText {
-  font-size: 0.78rem;
-  color: #1e3a8a;
-  margin: 0;
-  line-height: 1.48;
 }
 
 .disclosure {
@@ -791,7 +746,7 @@
 /* Mobile-First Clean & Simple View */
 @media (max-width: 640px) {
   .heroBand {
-    padding: 14px 14px 16px 14px;
+    padding: 12px 14px 14px 14px;
     margin-bottom: 14px;
   }
   .topBar {
@@ -800,29 +755,26 @@
   .heroMain {
     flex-direction: column;
     align-items: stretch;
-    gap: 12px;
+    gap: 10px;
   }
   .brandInfo {
     gap: 12px;
   }
   .logoFrame {
-    width: 68px;
-    height: 52px;
-    padding: 6px;
+    width: 64px;
+    height: 48px;
+    padding: 5px;
     border-radius: 10px;
   }
   .fallbackLogo {
-    width: 52px;
-    height: 52px;
-    font-size: 20px;
+    width: 48px;
+    height: 48px;
+    font-size: 18px;
     border-radius: 10px;
   }
-  .storeBadge {
-    display: none;
-  }
   .storeTitle {
-    font-size: 1.18rem;
-    margin-bottom: 2px;
+    font-size: 1.15rem;
+    margin-bottom: 0;
   }
   .storeSubtitle {
     display: none;
@@ -854,9 +806,6 @@
     font-size: 0.76rem;
     text-align: center;
   }
-  .filterHint {
-    display: none;
-  }
   .couponCard {
     flex-direction: column;
     align-items: stretch;
@@ -880,9 +829,6 @@
   .discountTag {
     font-size: 0.6rem;
   }
-  .cardTypeTag {
-    display: none;
-  }
   .cardTitle {
     font-size: 0.95rem;
   }
@@ -893,26 +839,8 @@
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
-  /* Sleek side-by-side code + CTA bar on mobile */
   .cardRight {
     width: 100%;
-    flex-direction: row;
-    align-items: center;
-    gap: 8px;
-  }
-  .codePillMasked,
-  .codePillRevealed {
-    flex: 0 0 auto;
-    padding: 9px 12px;
-    font-size: 0.8rem;
-  }
-  .dealPill {
-    display: none;
-  }
-  .ctaBtn {
-    flex: 1;
-    padding: 10px 14px;
-    font-size: 0.84rem;
   }
   .howToSection,
   .faqSection {

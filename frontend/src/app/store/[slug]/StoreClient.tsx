@@ -28,6 +28,12 @@ function formatDiscountBadge(raw?: string): { main: string; sub: string } {
   };
 }
 
+function maskCodePeek(code: string): string {
+  const clean = code.trim();
+  if (clean.length <= 2) return "••••";
+  return `•••${clean.slice(-2)}`;
+}
+
 export default function StoreClient({ store, coupons }: StoreClientProps) {
   const [activeCoupon, setActiveCoupon] = useState<Coupon | null>(null);
   const [copiedId, setCopiedId] = useState<string | number | null>(null);
@@ -82,7 +88,7 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
     return coupons;
   }, [coupons, filterType]);
 
-  const bestDiscount = coupons[0]?.discount || "Verified Savings";
+  const bestDiscount = coupons[0]?.discount || "Active Savings";
 
   const handleAction = (e: React.MouseEvent, coupon: Coupon) => {
     e.preventDefault();
@@ -151,11 +157,11 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
       : [
           {
             question: `Are these ${store.name} promo codes verified and working?`,
-            answer: `Yes. Every ${store.name} coupon code and discount offer on PromoRegistry is verified for active checkout savings.`,
+            answer: `Yes. Every ${store.name} coupon code and discount offer on PromoRegistry is tested for active checkout savings.`,
           },
           {
             question: `How do I apply a ${store.name} coupon code at checkout?`,
-            answer: `Click "Show Code" on any offer to copy the code automatically, then paste it into the promo box at the official ${store.name} checkout.`,
+            answer: `Click "Get Code" on any offer to copy the code automatically, then paste it into the promo box at the official ${store.name} checkout.`,
           },
         ];
 
@@ -206,7 +212,7 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
     name: store.name,
     url: store.website,
     image: bannerLogo || `https://www.promoregistry.com/logos/${store.slug}.png`,
-    description: brandSeo?.overview?.[0] || store.description || `Verified coupons and discount codes for ${store.name}.`,
+    description: brandSeo?.overview?.[0] || store.description || `Coupons and discount codes for ${store.name}.`,
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: ratingValue.toString(),
@@ -245,9 +251,9 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
               <span className={storeStyles.crumbCurrent}>{store.name}</span>
             </nav>
 
-            <div className={storeStyles.auditedPill}>
+            <div className={storeStyles.updatedPill}>
               <span className={storeStyles.pulseDot}></span>
-              Verified Active • {todayLabel}
+              Updated {todayLabel}
             </div>
           </div>
 
@@ -258,8 +264,8 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
                   <img
                     src={bannerLogo}
                     alt={`${store.name} Logo`}
-                    width={108}
-                    height={64}
+                    width={100}
+                    height={62}
                     className={storeStyles.storeLogo}
                     onError={() => setBannerLogoError(true)}
                   />
@@ -269,8 +275,7 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
               )}
 
               <div className={storeStyles.brandText}>
-                <div className={storeStyles.badgeRow}>
-                  <span className={storeStyles.storeBadge}>Verified Merchant</span>
+                <div className={storeStyles.ratingRow}>
                   <span className={storeStyles.ratingPill}>
                     <span className={storeStyles.starIcon}>★</span>
                     {ratingValue.toFixed(1)} ({reviewCount.toLocaleString()} reviews)
@@ -278,7 +283,7 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
                 </div>
                 <h1 className={storeStyles.storeTitle}>{store.name} Promo Codes &amp; Coupons</h1>
                 <p className={storeStyles.storeSubtitle}>
-                  Save with hand-tested {store.name} discount codes and official store offers, checked on {todayLabel}.
+                  Save on your {store.name} order with today&rsquo;s tested promo codes and active store offers.
                 </p>
               </div>
             </div>
@@ -314,7 +319,6 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
 
       {/* Main 2-Column Content */}
       <div className={storeStyles.mainContainer}>
-        {/* Left Column: Filter Tabs, Coupon Cards, How To, FAQs */}
         <main className={storeStyles.leftCol}>
           <div className={storeStyles.filterBar}>
             <div className={storeStyles.tabsGroup} role="tablist" aria-label="Filter offers">
@@ -350,7 +354,6 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
                 </button>
               )}
             </div>
-            <span className={storeStyles.filterHint}>Click any offer to copy &amp; apply</span>
           </div>
 
           <section className={storeStyles.cardsGrid}>
@@ -358,6 +361,7 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
               const isDirectDeal = !coupon.code || coupon.code === "DEAL";
               const { main: graphicMain, sub: graphicSub } = formatDiscountBadge(coupon.discount);
               const isCopied = copiedId === coupon.id;
+              const isRevealed = Boolean(revealedIds[coupon.id] || isCopied);
 
               return (
                 <div
@@ -372,12 +376,10 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
                     </div>
                     <div className={storeStyles.cardDetails}>
                       <div className={storeStyles.cardMetaRow}>
-                        {idx === 0 && <span className={storeStyles.topPickPill}>Top Pick</span>}
-                        <span className={storeStyles.cardStatusPill}>
-                          <span className={storeStyles.greenDot}></span> Verified
-                        </span>
-                        <span className={storeStyles.cardTypeTag}>
-                          • {isDirectDeal ? "Auto-Applied Deal" : "Promo Code"}
+                        {idx === 0 && <span className={storeStyles.bestOfferPill}>Best Offer</span>}
+                        <span className={storeStyles.cardTypeLabel}>
+                          <span className={storeStyles.greenDot}></span>
+                          {isDirectDeal ? "Store Deal • Auto-Applied" : "Promo Code • Tested"}
                         </span>
                       </div>
                       <h3 className={storeStyles.cardTitle}>{coupon.title || `${coupon.discount} at ${store.name}`}</h3>
@@ -387,35 +389,27 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
 
                   <div className={storeStyles.cardRight}>
                     {!isDirectDeal ? (
-                      revealedIds[coupon.id] || isCopied ? (
-                        <span className={storeStyles.codePillRevealed}>
-                          <span className={storeStyles.checkIcon}>✓</span> {coupon.code}
+                      <button
+                        type="button"
+                        onClick={(e) => handleAction(e, coupon)}
+                        className={`${storeStyles.splitCodeBtn} ${isRevealed ? storeStyles.splitCodeBtnRevealed : ""}`}
+                      >
+                        <span className={storeStyles.splitActionText}>
+                          {isCopied ? "Copied ✓" : isRevealed ? "Copy Code" : "Get Code"}
                         </span>
-                      ) : (
-                        <span className={storeStyles.codePillMasked}>
-                          <span className={storeStyles.scissorsIcon}>✂</span> ••••••••
+                        <span className={storeStyles.splitCodePeek}>
+                          {isRevealed ? coupon.code : maskCodePeek(coupon.code || "")}
                         </span>
-                      )
+                      </button>
                     ) : (
-                      <span className={storeStyles.dealPill}>Auto-Applied</span>
+                      <button
+                        type="button"
+                        onClick={(e) => handleAction(e, coupon)}
+                        className={storeStyles.dealCtaBtn}
+                      >
+                        {isCopied ? "Opening..." : "Activate Deal →"}
+                      </button>
                     )}
-                    <button
-                      type="button"
-                      onClick={(e) => handleAction(e, coupon)}
-                      className={`${storeStyles.ctaBtn} ${isDirectDeal ? storeStyles.ctaBtnEmerald : ""}`}
-                    >
-                      {!isDirectDeal ? (
-                        <>
-                          <span>{isCopied ? "Copied! ✓" : revealedIds[coupon.id] ? "Copy Code" : "Show Code"}</span>
-                          <span className={storeStyles.arrowIcon}>→</span>
-                        </>
-                      ) : (
-                        <>
-                          <span>{isCopied ? "Opening..." : "Get Deal"}</span>
-                          <span className={storeStyles.arrowIcon}>→</span>
-                        </>
-                      )}
-                    </button>
                   </div>
                 </div>
               );
@@ -429,33 +423,34 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
                 <span className={storeStyles.stepNum}>1</span>
                 <div>
                   <p className={storeStyles.stepTextTitle}>Select an Offer</p>
-                  <p className={storeStyles.stepTextDesc}>Click &ldquo;Show Code&rdquo; or &ldquo;Get Deal&rdquo; on any verified {store.name} offer.</p>
+                  <p className={storeStyles.stepTextDesc}>Tap &ldquo;Get Code&rdquo; or &ldquo;Activate Deal&rdquo; on any offer above.</p>
                 </div>
               </div>
               <div className={storeStyles.stepItem}>
                 <span className={storeStyles.stepNum}>2</span>
                 <div>
                   <p className={storeStyles.stepTextTitle}>Auto-Copy &amp; Shop</p>
-                  <p className={storeStyles.stepTextDesc}>Your code copies automatically while the official {store.name} store opens.</p>
+                  <p className={storeStyles.stepTextDesc}>Your code copies automatically as {store.name} opens.</p>
                 </div>
               </div>
               <div className={storeStyles.stepItem}>
                 <span className={storeStyles.stepNum}>3</span>
                 <div>
                   <p className={storeStyles.stepTextTitle}>Save at Checkout</p>
-                  <p className={storeStyles.stepTextDesc}>Paste the code into the promo box at checkout and confirm your savings.</p>
+                  <p className={storeStyles.stepTextDesc}>Paste the code in the promo box at checkout to apply.</p>
                 </div>
               </div>
             </div>
           </section>
 
           <section className={storeStyles.faqSection}>
-            <h2 className={storeStyles.faqHeading}>{store.name} Coupon FAQs</h2>
+            <h2 className={storeStyles.faqHeading}>{store.name} FAQs</h2>
             <div className={storeStyles.faqList}>
               {faqList.slice(0, 4).map((faq, i) => (
                 <details key={i} className={storeStyles.faqItem} open={i === 0}>
                   <summary className={storeStyles.faqQuestion}>
                     <span>{faq.question}</span>
+                    <span className={storeStyles.faqChevron}>+</span>
                   </summary>
                   <p className={storeStyles.faqAnswer}>{faq.answer}</p>
                 </details>
@@ -468,7 +463,7 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
           </div>
         </main>
 
-        {/* Right Sticky Sidebar */}
+        {/* Right Sticky Sidebar (Desktop) */}
         <aside className={storeStyles.sidebar}>
           <div className={storeStyles.sideCard}>
             <h3 className={storeStyles.sideCardTitle}>{store.name} Savings Summary</h3>
@@ -486,7 +481,7 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
                 <span className={storeStyles.statValue}>{dealCount}</span>
               </div>
               <div className={storeStyles.statRow}>
-                <span className={storeStyles.statLabel}>Last Verified</span>
+                <span className={storeStyles.statLabel}>Last Checked</span>
                 <span className={storeStyles.statValue}>{todayLabel}</span>
               </div>
             </div>
@@ -495,7 +490,7 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
           <div className={storeStyles.sideCard}>
             <h3 className={storeStyles.sideCardTitle}>About {store.name}</h3>
             <p className={storeStyles.sideDesc}>
-              {store.description || `Explore verified ${store.name} promo codes, seasonal sales, and checkout discounts curated by PromoRegistry.`}
+              {store.description || `Explore tested ${store.name} promo codes, seasonal sales, and checkout discounts curated by PromoRegistry.`}
             </p>
             <a
               href={merchantUrl}
@@ -505,13 +500,6 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
             >
               Visit Official {store.name} Store →
             </a>
-          </div>
-
-          <div className={storeStyles.guaranteeCard}>
-            <h3 className={storeStyles.guaranteeTitle}>PromoRegistry Verification</h3>
-            <p className={storeStyles.guaranteeText}>
-              Every coupon and deal on this page is checked for active checkout eligibility and directs straight to the official merchant.
-            </p>
           </div>
 
           <div className={storeStyles.disclosure}>
