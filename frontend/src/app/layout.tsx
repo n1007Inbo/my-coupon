@@ -80,6 +80,7 @@ export default function RootLayout({
           {`
             window.$crisp=[];
             window.CRISP_WEBSITE_ID="c7db60dc-54a5-4cb2-ab98-3f52994e91b3";
+            window.$crisp.push(["config", "color:theme", ["black"]]);
             (function(){
               d=document;
               s=d.createElement("script");

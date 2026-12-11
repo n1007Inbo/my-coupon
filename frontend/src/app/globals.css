@@ -398,3 +398,22 @@ a {
     gap: 40px;
   }
 }
+
+/* Sleek Executive Crisp Chat Bubble */
+.crisp-client .cc-tlyw .cc-kxkl {
+  transform: scale(0.86);
+  transform-origin: bottom right;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.22) !important;
+}
+
+@media (max-width: 640px) {
+  .crisp-client .cc-tlyw {
+    bottom: 12px !important;
+    right: 12px !important;
+  }
+  .crisp-client .cc-tlyw .cc-kxkl {
+    transform: scale(0.74);
+    transform-origin: bottom right;
+    opacity: 0.92;
+  }
+}
