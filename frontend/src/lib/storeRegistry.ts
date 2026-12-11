@@ -1887,8 +1887,8 @@ export const STORE_REGISTRY: RegistryStore[] = [
     slug: "young-electric-bikes",
     aliases: ["young-electric", "young-electric-us", "youngelectricbikes"],
     logo: "/logos/young-electric-bikes.png",
-    website: "https://youngelectricbikes.com/?ref=promoregistry",
-    affiliate_url: "https://youngelectricbikes.com/?ref=promoregistry",
+    website: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+    affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
     country: "US",
     description: "High-performance electric mountain bikes, fat-tire all-terrain e-bikes, and urban commuters built with powerful motors, long-range batteries, and rugged frames.",
     coupons: [
@@ -1898,6 +1898,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "$100 OFF",
         title: "$100 off any adult electric bike model sitewide",
         description: "Save $100 on all-terrain fat tire, hunting, and folding e-bikes with verified code YOUNG100.",
+        affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
@@ -1907,6 +1908,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "20% OFF",
         title: "20% off sitewide on e-bikes & replacement battery packs",
         description: "Get 20% instant discount across all electric bicycles, extra batteries, and chargers with code EBIKE20.",
+        affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
@@ -1916,6 +1918,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "15% OFF",
         title: "15% off bike racks, waterproof panniers & headlights",
         description: "Save 15% on essential riding accessories, helmets, bike covers, and cargo racks with code ACCESSORY15.",
+        affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
@@ -1925,6 +1928,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "$50 OFF",
         title: "$50 welcome voucher on your first order",
         description: "Claim $50 instant discount on your first Young Electric bike order at checkout with code WELCOME50.",
+        affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
@@ -1934,6 +1938,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "FREE SHIPPING",
         title: "Free US doorstep delivery & 2-year manufacturer warranty",
         description: "Enjoy 100% free freight shipping across the United States plus a 2-year warranty and 14-day return trial.",
+        affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
         is_verified: true,
         expiry_date: "2026-12-31"
       }
