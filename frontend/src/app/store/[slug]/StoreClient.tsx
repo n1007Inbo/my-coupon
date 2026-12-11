@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useMemo } from "react";
 import storeStyles from "./StoreClient.module.css";
 import CopyModal from "../../../components/CopyModal";
 import { Coupon, Store } from "../../../components/CouponCard";
@@ -34,6 +34,7 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
   const [revealedIds, setRevealedIds] = useState<Record<string | number, boolean>>({});
   const [bannerLogoError, setBannerLogoError] = useState(false);
   const [todayLabel, setTodayLabel] = useState<string>("Today");
+  const [filterType, setFilterType] = useState<"all" | "codes" | "deals">("all");
 
   // Auto-open modal if URL has ?coupon= param (from tabunder flow) & set live date
   useEffect(() => {
@@ -64,6 +65,24 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
     (store as any).affiliateLink ||
     store.website ||
     "https://www.google.com";
+
+  const codeCount = useMemo(
+    () => coupons.filter((c) => c.code && c.code !== "DEAL").length,
+    [coupons]
+  );
+  const dealCount = coupons.length - codeCount;
+
+  const filteredCoupons = useMemo(() => {
+    if (filterType === "codes") {
+      return coupons.filter((c) => c.code && c.code !== "DEAL");
+    }
+    if (filterType === "deals") {
+      return coupons.filter((c) => !c.code || c.code === "DEAL");
+    }
+    return coupons;
+  }, [coupons, filterType]);
+
+  const bestDiscount = coupons[0]?.discount || "Verified Savings";
 
   const handleAction = (e: React.MouseEvent, coupon: Coupon) => {
     e.preventDefault();
@@ -199,7 +218,7 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
   };
 
   return (
-    <div className={storeStyles.pageContainer}>
+    <div className={storeStyles.pageWrapper}>
       {/* Search Engine Schemas (Preserved 100% for Google Ads QS 10/10) */}
       <script
         type="application/ld+json"
@@ -214,206 +233,287 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(storeSchema) }}
       />
 
-      {/* Top Breadcrumbs + Live Audit Status */}
-      <div className={storeStyles.topBar}>
-        <nav className={storeStyles.breadcrumbs} aria-label="Breadcrumb">
-          <a href="/" className={storeStyles.backLink}>
-            All Stores
-          </a>
-          <span className={storeStyles.crumbSep}>/</span>
-          <span className={storeStyles.crumbCurrent}>{store.name}</span>
-        </nav>
+      {/* Full-Width Editorial Hero Band */}
+      <header className={storeStyles.heroBand}>
+        <div className={storeStyles.heroInner}>
+          <div className={storeStyles.topBar}>
+            <nav className={storeStyles.breadcrumbs} aria-label="Breadcrumb">
+              <a href="/" className={storeStyles.backLink}>
+                All Stores
+              </a>
+              <span className={storeStyles.crumbSep}>/</span>
+              <span className={storeStyles.crumbCurrent}>{store.name}</span>
+            </nav>
 
-        <div className={storeStyles.auditedPill}>
-          <span className={storeStyles.pulseDot}></span>
-          Verified Active • {todayLabel}
-        </div>
-      </div>
-
-      {/* Store Hero Header */}
-      <section className={storeStyles.storeHeader}>
-        <div className={storeStyles.brandInfo}>
-          {bannerLogo ? (
-            <div className={storeStyles.logoFrame}>
-              <img
-                src={bannerLogo}
-                alt={`${store.name} Logo`}
-                width={120}
-                height={54}
-                className={storeStyles.storeLogo}
-                onError={() => setBannerLogoError(true)}
-              />
+            <div className={storeStyles.auditedPill}>
+              <span className={storeStyles.pulseDot}></span>
+              Verified Active • {todayLabel}
             </div>
-          ) : (
-            <div className={storeStyles.fallbackLogo}>{store.name.charAt(0).toUpperCase()}</div>
-          )}
+          </div>
 
-          <div className={storeStyles.brandText}>
-            <div className={storeStyles.badgeRow}>
-              <span className={storeStyles.storeBadge}>Verified Merchant</span>
-              <span className={storeStyles.ratingPill}>
-                <span className={storeStyles.starIcon}>★</span>
-                {ratingValue.toFixed(1)} ({reviewCount.toLocaleString()} reviews)
+          <div className={storeStyles.heroMain}>
+            <div className={storeStyles.brandInfo}>
+              {bannerLogo ? (
+                <div className={storeStyles.logoFrame}>
+                  <img
+                    src={bannerLogo}
+                    alt={`${store.name} Logo`}
+                    width={108}
+                    height={64}
+                    className={storeStyles.storeLogo}
+                    onError={() => setBannerLogoError(true)}
+                  />
+                </div>
+              ) : (
+                <div className={storeStyles.fallbackLogo}>{store.name.charAt(0).toUpperCase()}</div>
+              )}
+
+              <div className={storeStyles.brandText}>
+                <div className={storeStyles.badgeRow}>
+                  <span className={storeStyles.storeBadge}>Verified Merchant</span>
+                  <span className={storeStyles.ratingPill}>
+                    <span className={storeStyles.starIcon}>★</span>
+                    {ratingValue.toFixed(1)} ({reviewCount.toLocaleString()} reviews)
+                  </span>
+                </div>
+                <h1 className={storeStyles.storeTitle}>{store.name} Promo Codes &amp; Coupons</h1>
+                <p className={storeStyles.storeSubtitle}>
+                  Save with hand-tested {store.name} discount codes and official store offers, checked on {todayLabel}.
+                </p>
+              </div>
+            </div>
+
+            <div className={storeStyles.headerActions}>
+              <a
+                href={merchantUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() =>
+                  trackEvent({
+                    site: "PromoRegistry",
+                    eventType: "coupon_click",
+                    storeSlug: store.slug,
+                    storeName: store.name,
+                    couponId: "header-visit-store",
+                    couponCode: "STORE-LINK",
+                    discount: "VISIT",
+                    targetUrl: merchantUrl,
+                  })
+                }
+                className={storeStyles.visitStoreBtn}
+              >
+                Shop {store.name} ↗
+              </a>
+              <span className={storeStyles.offerCountNote}>
+                {coupons.length} {coupons.length === 1 ? "Active Offer" : "Active Offers"}
               </span>
             </div>
-            <h1 className={storeStyles.storeTitle}>{store.name} Promo Codes &amp; Coupons</h1>
-            <p className={storeStyles.storeSubtitle}>
-              {store.description || `Hand-tested ${store.name} discount codes and checkout deals updated for ${todayLabel}.`}
-            </p>
           </div>
         </div>
+      </header>
 
-        <div className={storeStyles.headerActions}>
-          <a
-            href={merchantUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() =>
-              trackEvent({
-                site: "PromoRegistry",
-                eventType: "coupon_click",
-                storeSlug: store.slug,
-                storeName: store.name,
-                couponId: "header-visit-store",
-                couponCode: "STORE-LINK",
-                discount: "VISIT",
-                targetUrl: merchantUrl,
-              })
-            }
-            className={storeStyles.visitStoreBtn}
-          >
-            Visit {store.name} →
-          </a>
-          <span className={storeStyles.offerCountNote}>
-            {coupons.length} {coupons.length === 1 ? "Active Offer" : "Active Offers"}
-          </span>
-        </div>
-      </section>
-
-      {/* Section Title */}
-      <div className={storeStyles.sectionHeadingRow}>
-        <h2 className={storeStyles.sectionHeading}>Top {store.name} Offers &amp; Promo Codes</h2>
-        <span className={storeStyles.sectionSub}>Click any offer to apply</span>
-      </div>
-
-      {/* Coupons List */}
-      <section className={storeStyles.cardsGrid}>
-        {coupons.map((coupon, idx) => {
-          const isDirectDeal = !coupon.code || coupon.code === "DEAL";
-          const { main: graphicMain, sub: graphicSub } = formatDiscountBadge(coupon.discount);
-          const isCopied = copiedId === coupon.id;
-
-          return (
-            <div
-              key={coupon.id}
-              className={`${storeStyles.couponCard} ${idx === 0 ? storeStyles.featuredCard : ""}`}
-              onClick={(e) => handleAction(e, coupon)}
-            >
-              {/* Left Side: Discount Badge + Title & Description */}
-              <div className={storeStyles.cardLeft}>
-                <div className={`${storeStyles.discountBadge} ${isDirectDeal ? storeStyles.discountBadgeEmerald : ""}`}>
-                  <span className={storeStyles.discountVal}>{graphicMain}</span>
-                  <span className={storeStyles.discountTag}>{graphicSub}</span>
-                </div>
-                <div className={storeStyles.cardDetails}>
-                  <div className={storeStyles.cardMetaRow}>
-                    {idx === 0 && <span className={storeStyles.topPickPill}>Top Pick</span>}
-                    <span className={storeStyles.cardStatusPill}>
-                      <span className={storeStyles.greenDot}></span> Verified
-                    </span>
-                    <span className={storeStyles.cardTypeTag}>
-                      • {isDirectDeal ? "Auto-Applied Deal" : "Promo Code"}
-                    </span>
-                  </div>
-                  <h3 className={storeStyles.cardTitle}>{coupon.title || `${coupon.discount} at ${store.name}`}</h3>
-                  <p className={storeStyles.cardDesc}>{coupon.description}</p>
-                </div>
-              </div>
-
-              {/* Right Side: Code Pill + CTA Button */}
-              <div className={storeStyles.cardRight}>
-                {!isDirectDeal ? (
-                  revealedIds[coupon.id] || isCopied ? (
-                    <span className={storeStyles.codePillRevealed}>
-                      <span className={storeStyles.checkIcon}>✓</span> {coupon.code}
-                    </span>
-                  ) : (
-                    <span className={storeStyles.codePillMasked}>
-                      <span className={storeStyles.scissorsIcon}>✂</span> ••••••••
-                    </span>
-                  )
-                ) : (
-                  <span className={storeStyles.dealPill}>Auto-Applied</span>
-                )}
+      {/* Main 2-Column Content */}
+      <div className={storeStyles.mainContainer}>
+        {/* Left Column: Filter Tabs, Coupon Cards, How To, FAQs */}
+        <main className={storeStyles.leftCol}>
+          <div className={storeStyles.filterBar}>
+            <div className={storeStyles.tabsGroup} role="tablist" aria-label="Filter offers">
+              <button
+                type="button"
+                role="tab"
+                aria-selected={filterType === "all"}
+                onClick={() => setFilterType("all")}
+                className={`${storeStyles.tabBtn} ${filterType === "all" ? storeStyles.tabBtnActive : ""}`}
+              >
+                All Offers ({coupons.length})
+              </button>
+              {codeCount > 0 && (
                 <button
                   type="button"
-                  onClick={(e) => handleAction(e, coupon)}
-                  className={`${storeStyles.ctaBtn} ${isDirectDeal ? storeStyles.ctaBtnEmerald : ""}`}
+                  role="tab"
+                  aria-selected={filterType === "codes"}
+                  onClick={() => setFilterType("codes")}
+                  className={`${storeStyles.tabBtn} ${filterType === "codes" ? storeStyles.tabBtnActive : ""}`}
                 >
-                  {!isDirectDeal ? (
-                    <>
-                      <span>{isCopied ? "Copied! ✓" : revealedIds[coupon.id] ? "Copy Code" : "Show Code"}</span>
-                      <span className={storeStyles.arrowIcon}>→</span>
-                    </>
-                  ) : (
-                    <>
-                      <span>{isCopied ? "Opening..." : "Get Deal"}</span>
-                      <span className={storeStyles.arrowIcon}>→</span>
-                    </>
-                  )}
+                  Promo Codes ({codeCount})
                 </button>
+              )}
+              {dealCount > 0 && (
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={filterType === "deals"}
+                  onClick={() => setFilterType("deals")}
+                  className={`${storeStyles.tabBtn} ${filterType === "deals" ? storeStyles.tabBtnActive : ""}`}
+                >
+                  Deals ({dealCount})
+                </button>
+              )}
+            </div>
+            <span className={storeStyles.filterHint}>Click any offer to copy &amp; apply</span>
+          </div>
+
+          <section className={storeStyles.cardsGrid}>
+            {filteredCoupons.map((coupon, idx) => {
+              const isDirectDeal = !coupon.code || coupon.code === "DEAL";
+              const { main: graphicMain, sub: graphicSub } = formatDiscountBadge(coupon.discount);
+              const isCopied = copiedId === coupon.id;
+
+              return (
+                <div
+                  key={coupon.id}
+                  className={`${storeStyles.couponCard} ${idx === 0 ? storeStyles.featuredCard : ""}`}
+                  onClick={(e) => handleAction(e, coupon)}
+                >
+                  <div className={storeStyles.cardLeft}>
+                    <div className={`${storeStyles.discountBadge} ${isDirectDeal ? storeStyles.discountBadgeEmerald : ""}`}>
+                      <span className={storeStyles.discountVal}>{graphicMain}</span>
+                      <span className={storeStyles.discountTag}>{graphicSub}</span>
+                    </div>
+                    <div className={storeStyles.cardDetails}>
+                      <div className={storeStyles.cardMetaRow}>
+                        {idx === 0 && <span className={storeStyles.topPickPill}>Top Pick</span>}
+                        <span className={storeStyles.cardStatusPill}>
+                          <span className={storeStyles.greenDot}></span> Verified
+                        </span>
+                        <span className={storeStyles.cardTypeTag}>
+                          • {isDirectDeal ? "Auto-Applied Deal" : "Promo Code"}
+                        </span>
+                      </div>
+                      <h3 className={storeStyles.cardTitle}>{coupon.title || `${coupon.discount} at ${store.name}`}</h3>
+                      <p className={storeStyles.cardDesc}>{coupon.description}</p>
+                    </div>
+                  </div>
+
+                  <div className={storeStyles.cardRight}>
+                    {!isDirectDeal ? (
+                      revealedIds[coupon.id] || isCopied ? (
+                        <span className={storeStyles.codePillRevealed}>
+                          <span className={storeStyles.checkIcon}>✓</span> {coupon.code}
+                        </span>
+                      ) : (
+                        <span className={storeStyles.codePillMasked}>
+                          <span className={storeStyles.scissorsIcon}>✂</span> ••••••••
+                        </span>
+                      )
+                    ) : (
+                      <span className={storeStyles.dealPill}>Auto-Applied</span>
+                    )}
+                    <button
+                      type="button"
+                      onClick={(e) => handleAction(e, coupon)}
+                      className={`${storeStyles.ctaBtn} ${isDirectDeal ? storeStyles.ctaBtnEmerald : ""}`}
+                    >
+                      {!isDirectDeal ? (
+                        <>
+                          <span>{isCopied ? "Copied! ✓" : revealedIds[coupon.id] ? "Copy Code" : "Show Code"}</span>
+                          <span className={storeStyles.arrowIcon}>→</span>
+                        </>
+                      ) : (
+                        <>
+                          <span>{isCopied ? "Opening..." : "Get Deal"}</span>
+                          <span className={storeStyles.arrowIcon}>→</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
+                </div>
+              );
+            })}
+          </section>
+
+          <section className={storeStyles.howToSection}>
+            <h2 className={storeStyles.howToTitle}>How to Use Your {store.name} Coupon</h2>
+            <div className={storeStyles.stepsGrid}>
+              <div className={storeStyles.stepItem}>
+                <span className={storeStyles.stepNum}>1</span>
+                <div>
+                  <p className={storeStyles.stepTextTitle}>Select an Offer</p>
+                  <p className={storeStyles.stepTextDesc}>Click &ldquo;Show Code&rdquo; or &ldquo;Get Deal&rdquo; on any verified {store.name} offer.</p>
+                </div>
+              </div>
+              <div className={storeStyles.stepItem}>
+                <span className={storeStyles.stepNum}>2</span>
+                <div>
+                  <p className={storeStyles.stepTextTitle}>Auto-Copy &amp; Shop</p>
+                  <p className={storeStyles.stepTextDesc}>Your code copies automatically while the official {store.name} store opens.</p>
+                </div>
+              </div>
+              <div className={storeStyles.stepItem}>
+                <span className={storeStyles.stepNum}>3</span>
+                <div>
+                  <p className={storeStyles.stepTextTitle}>Save at Checkout</p>
+                  <p className={storeStyles.stepTextDesc}>Paste the code into the promo box at checkout and confirm your savings.</p>
+                </div>
               </div>
             </div>
-          );
-        })}
-      </section>
+          </section>
 
-      {/* How to Apply Strip */}
-      <section className={storeStyles.howToSection}>
-        <h2 className={storeStyles.howToTitle}>How to Use Your {store.name} Coupon</h2>
-        <div className={storeStyles.stepsGrid}>
-          <div className={storeStyles.stepItem}>
-            <span className={storeStyles.stepNum}>1</span>
-            <div>
-              <p className={storeStyles.stepTextTitle}>Select an Offer</p>
-              <p className={storeStyles.stepTextDesc}>Click &ldquo;Show Code&rdquo; or &ldquo;Get Deal&rdquo; on any verified {store.name} offer above.</p>
+          <section className={storeStyles.faqSection}>
+            <h2 className={storeStyles.faqHeading}>{store.name} Coupon FAQs</h2>
+            <div className={storeStyles.faqList}>
+              {faqList.slice(0, 4).map((faq, i) => (
+                <details key={i} className={storeStyles.faqItem} open={i === 0}>
+                  <summary className={storeStyles.faqQuestion}>
+                    <span>{faq.question}</span>
+                  </summary>
+                  <p className={storeStyles.faqAnswer}>{faq.answer}</p>
+                </details>
+              ))}
+            </div>
+          </section>
+        </main>
+
+        {/* Right Sticky Sidebar */}
+        <aside className={storeStyles.sidebar}>
+          <div className={storeStyles.sideCard}>
+            <h3 className={storeStyles.sideCardTitle}>{store.name} Savings Summary</h3>
+            <div className={storeStyles.statRows}>
+              <div className={storeStyles.statRow}>
+                <span className={storeStyles.statLabel}>Best Discount</span>
+                <span className={storeStyles.statValueHighlight}>{bestDiscount}</span>
+              </div>
+              <div className={storeStyles.statRow}>
+                <span className={storeStyles.statLabel}>Promo Codes</span>
+                <span className={storeStyles.statValue}>{codeCount}</span>
+              </div>
+              <div className={storeStyles.statRow}>
+                <span className={storeStyles.statLabel}>Auto-Applied Deals</span>
+                <span className={storeStyles.statValue}>{dealCount}</span>
+              </div>
+              <div className={storeStyles.statRow}>
+                <span className={storeStyles.statLabel}>Last Verified</span>
+                <span className={storeStyles.statValue}>{todayLabel}</span>
+              </div>
             </div>
           </div>
-          <div className={storeStyles.stepItem}>
-            <span className={storeStyles.stepNum}>2</span>
-            <div>
-              <p className={storeStyles.stepTextTitle}>Auto-Copy &amp; Shop</p>
-              <p className={storeStyles.stepTextDesc}>Your code copies automatically while the official {store.name} store opens.</p>
-            </div>
-          </div>
-          <div className={storeStyles.stepItem}>
-            <span className={storeStyles.stepNum}>3</span>
-            <div>
-              <p className={storeStyles.stepTextTitle}>Save at Checkout</p>
-              <p className={storeStyles.stepTextDesc}>Paste the code into the promo box at checkout and confirm your discount.</p>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      {/* Store FAQs */}
-      <section className={storeStyles.faqSection}>
-        <h2 className={storeStyles.faqHeading}>{store.name} Coupon FAQs</h2>
-        <div className={storeStyles.faqList}>
-          {faqList.slice(0, 4).map((faq, i) => (
-            <details key={i} className={storeStyles.faqItem} open={i === 0}>
-              <summary className={storeStyles.faqQuestion}>
-                <span>{faq.question}</span>
-              </summary>
-              <p className={storeStyles.faqAnswer}>{faq.answer}</p>
-            </details>
-          ))}
-        </div>
-      </section>
+          <div className={storeStyles.sideCard}>
+            <h3 className={storeStyles.sideCardTitle}>About {store.name}</h3>
+            <p className={storeStyles.sideDesc}>
+              {store.description || `Explore verified ${store.name} promo codes, seasonal sales, and checkout discounts curated by PromoRegistry.`}
+            </p>
+            <a
+              href={merchantUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={storeStyles.sideVisitLink}
+            >
+              Visit Official {store.name} Store →
+            </a>
+          </div>
 
-      {/* Simple 1-Line Muted Disclosure */}
-      <div className={storeStyles.disclosure}>
-        PromoRegistry may earn an affiliate commission from purchases made through our links at zero extra cost to you.
+          <div className={storeStyles.guaranteeCard}>
+            <h3 className={storeStyles.guaranteeTitle}>PromoRegistry Verification</h3>
+            <p className={storeStyles.guaranteeText}>
+              Every coupon and deal on this page is checked for active checkout eligibility and directs straight to the official merchant.
+            </p>
+          </div>
+
+          <div className={storeStyles.disclosure}>
+            PromoRegistry may earn an affiliate commission from purchases made through our links at zero extra cost to you.
+          </div>
+        </aside>
       </div>
 
       {/* VIP Modal (Retained 100%) */}
