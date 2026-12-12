@@ -1890,44 +1890,44 @@ export const STORE_REGISTRY: RegistryStore[] = [
     website: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
     affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
     country: "US",
-    description: "High-performance electric mountain bikes, fat-tire all-terrain e-bikes, and urban commuters built with powerful motors, long-range batteries, and rugged frames.",
+    description: "Electric bike hitch racks, trike carriers, off-road e-bikes, and heavy-duty transport accessories with up to 60% off seasonal deals and free US shipping over $99.",
     coupons: [
       {
         id: "yeb-deal-1",
-        code: "YOUNG100",
-        discount: "$100 OFF",
-        title: "$100 off any adult electric bike model sitewide",
-        description: "Save $100 on all-terrain fat tire, hunting, and folding e-bikes with verified code YOUNG100.",
+        code: "",
+        discount: "60% OFF",
+        title: "Christmas Sale: Up to 60% Off E-Bike Hitch Racks & Gear",
+        description: "Save up to 60% automatically on hitch bike racks and accessories during the Christmas Sale through Dec 27 (no code needed).",
         affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
         is_verified: true,
-        expiry_date: "2026-12-31"
+        expiry_date: "2026-12-27"
       },
       {
         id: "yeb-deal-2",
-        code: "EBIKE20",
-        discount: "20% OFF",
-        title: "20% off sitewide on e-bikes & replacement battery packs",
-        description: "Get 20% instant discount across all electric bicycles, extra batteries, and chargers with code EBIKE20.",
+        code: "",
+        discount: "$400 OFF",
+        title: "Save $400 on E-Trike Hitch Rack ($499 vs $899)",
+        description: "Get $400 instant flash-sale savings on the heavy-duty E-Trike Hitch Rack directly at checkout.",
         affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
         is_verified: true,
-        expiry_date: "2026-12-31"
+        expiry_date: "2026-12-27"
       },
       {
         id: "yeb-deal-3",
-        code: "ACCESSORY15",
-        discount: "15% OFF",
-        title: "15% off bike racks, waterproof panniers & headlights",
-        description: "Save 15% on essential riding accessories, helmets, bike covers, and cargo racks with code ACCESSORY15.",
+        code: "",
+        discount: "$235 OFF",
+        title: "Save $235 on 2-Bike Folding Rack with Lock & Ramp",
+        description: "Discounted to $344.99 (reg. $579.99) — save $235 automatically on the 2-Bike Folding Rack with Lock & Ramp.",
         affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
         is_verified: true,
-        expiry_date: "2026-12-31"
+        expiry_date: "2026-12-27"
       },
       {
         id: "yeb-deal-4",
-        code: "WELCOME50",
-        discount: "$50 OFF",
-        title: "$50 welcome voucher on your first order",
-        description: "Claim $50 instant discount on your first Young Electric bike order at checkout with code WELCOME50.",
+        code: "",
+        discount: "46% OFF",
+        title: "Clearance Deals: Save 24% to 46% on Select Racks & Gear",
+        description: "Shop final-chance clearance markdowns up to 46% off while supplies last.",
         affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
         is_verified: true,
         expiry_date: "2026-12-31"
@@ -1936,8 +1936,8 @@ export const STORE_REGISTRY: RegistryStore[] = [
         id: "yeb-deal-5",
         code: "",
         discount: "FREE SHIPPING",
-        title: "Free US doorstep delivery & 2-year manufacturer warranty",
-        description: "Enjoy 100% free freight shipping across the United States plus a 2-year warranty and 14-day return trial.",
+        title: "Free US Standard Shipping on Orders Over $99",
+        description: "Enjoy free standard US shipping on orders $99+ plus 30-day price protection and 1-year warranty.",
         affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
         is_verified: true,
         expiry_date: "2026-12-31"
