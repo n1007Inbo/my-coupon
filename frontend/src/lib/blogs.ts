@@ -14130,5 +14130,86 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
       "price": "$699.00"
     }
   ]
+},
+  "young-electric-bikes-review-2026": {
+  "slug": "young-electric-bikes-review-2026",
+  "title": "Young Electric Bikes Review (2026): Heavy-Duty Hitch Racks & Up to 60% Off Christmas Sale",
+  "description": "Verified December 2026 review of Young Electric Bikes heavy-duty e-bike hitch racks, E-Trike carriers, and live seasonal discounts up to 60% off.",
+  "publishDate": "December 12, 2026",
+  "readTime": "5 min read",
+  "bannerImage": "https://images.unsplash.com/photo-1571068316344-75bc76f77890?auto=format&fit=crop&w=1200&q=80",
+  "category": "E-Bikes & Outdoor Mobility",
+  "authorName": "Richard Wade",
+  "authorRole": "Outdoor & Mobility Editor",
+  "hideFomo": true,
+  "content": [
+    "Transporting heavy fat-tire electric bikes and e-trikes safely requires far more load capacity than standard trunk racks can handle. Young Electric Bikes specializes in heavy-duty 2-inch hitch receiver e-bike racks, folding ramp carriers, and rugged off-road electric mobility gear built for 100+ lb per-tray loads.",
+    "During the December 2026 Christmas Sale, Young Electric Bikes is running automatic markdowns up to 60% off select hitch racks and accessories—including $400 off the E-Trike Hitch Rack ($499 vs $899) and $235 off the 2-Bike Folding Rack with Lock & Ramp ($344.99 vs $579.99)—with no promo code needed at checkout.",
+    "Orders over $99 also qualify for free standard US shipping, backed by 30-day price protection and a 1-year warranty on eligible new products."
+  ],
+  "products": [
+    {
+      "id": "yeb-etrike-rack",
+      "name": "Young Electric E-Trike Hitch Rack",
+      "brand": "Young Electric Bikes",
+      "price": "$499.00",
+      "originalPrice": "$899.00",
+      "couponCode": "",
+      "affiliateUrl": "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+      "imageUrl": "https://images.unsplash.com/photo-1571068316344-75bc76f77890?auto=format&fit=crop&w=800&q=80",
+      "description": "Heavy-duty 3-wheel electric trike hitch carrier with integrated loading ramp and reinforced 2-inch receiver mount.",
+      "rating": 4.9,
+      "reviewsCount": 640,
+      "savingsText": "SAVE $400",
+      "pros": [
+        "Save $400 automatically during the Christmas Sale through Dec 27",
+        "Built specifically for wide fat-tire e-trikes and heavy electric bikes",
+        "Free US standard shipping included (orders over $99)"
+      ],
+      "cons": [
+        "Requires a Class III / 2-inch vehicle hitch receiver"
+      ]
+    },
+    {
+      "id": "yeb-2bike-folding-rack",
+      "name": "2-Bike Folding E-Bike Rack with Lock & Ramp",
+      "brand": "Young Electric Bikes",
+      "price": "$344.99",
+      "originalPrice": "$579.99",
+      "couponCode": "",
+      "affiliateUrl": "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+      "imageUrl": "https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?auto=format&fit=crop&w=800&q=80",
+      "description": "Foldable dual-tray e-bike hitch rack featuring an integrated anti-theft hitch lock and roll-up loading ramp.",
+      "rating": 4.9,
+      "reviewsCount": 890,
+      "savingsText": "SAVE $235",
+      "pros": [
+        "Includes roll-up ramp so you never have to lift heavy e-bikes overhead",
+        "Folds compactly when not in use and includes locking hitch pin"
+      ],
+      "cons": [
+        "Limited-time Christmas flash deal pricing ends Dec 27"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need a promo code for Young Electric Bikes in December 2026?",
+      "answer": "No promo code is required—Christmas Sale markdowns up to 60% off, $400 off the E-Trike Hitch Rack, and clearance deals up to 46% off apply automatically at checkout."
+    },
+    {
+      "question": "Does Young Electric Bikes offer free US shipping?",
+      "answer": "Yes, US standard shipping is free on all orders over $99 ($15 on orders under $99)."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 50,
+      "y": 50,
+      "productId": "yeb-etrike-rack",
+      "title": "Young Electric E-Trike Hitch Rack",
+      "price": "$499.00"
+    }
+  ]
 }
 };

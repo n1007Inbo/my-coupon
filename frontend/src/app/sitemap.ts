@@ -5,7 +5,7 @@ import { BLOGS_DATABASE } from "../lib/blogs";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = "https://www.promoregistry.com";
-  const staticDate = new Date("2026-12-03T00:00:00Z");
+  const staticDate = new Date("2026-12-12T00:00:00Z");
 
   // Core static pages
   const staticPages = [
