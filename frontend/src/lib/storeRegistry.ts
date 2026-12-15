@@ -10054,6 +10054,28 @@ export const STORE_REGISTRY: RegistryStore[] = [
     description: "Family-owned quad and inline roller skate superstore offering Riedell, Moxi, Sure-Grip, Chaya, and Impala skates, custom wheel packages, outlet markdowns, and free contiguous US shipping.",
     coupons: [
       {
+        id: "rsn-code-1",
+        code: "TJ10",
+        discount: "10% OFF",
+        title: "10% Off Sitewide on Roller Skates & Gear",
+        description: "Apply promo code TJ10 at checkout for 10% off eligible quad skates, inline skates, wheels, and accessories.",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=29728458&linkaffid=96610225",
+        is_verified: true,
+        is_auto_applied: false,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "rsn-code-2",
+        code: "HAPPYSKATER",
+        discount: "10% OFF",
+        title: "10% Off Sitewide + Free Shipping on Qualifying Orders",
+        description: "Use code HAPPYSKATER at checkout to save 10% sitewide plus free contiguous US shipping on qualifying orders.",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=29728458&linkaffid=96610225",
+        is_verified: true,
+        is_auto_applied: false,
+        expiry_date: "2026-12-31"
+      },
+      {
         id: "rsn-deal-1",
         code: "",
         discount: "30% OFF",
