@@ -9504,6 +9504,64 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
         "answer": "Premium skate brands like Moxi and Riedell enforce strict Manufacturer Advertised Pricing (MAP) policies, so most sitewide codes exclude those models—check the Roller Skate Nation Outlet for direct markdowns instead."
       }
     ]
+  },
+
+  "luhxe": {
+    "slug": "luhxe",
+    "aliases": [
+      "luhxe-us",
+      "luhxe-travel-bag"
+    ],
+    "brandName": "Luhxe",
+    "category": "Convertible Travel Bags & Carry-On Luggage",
+    "h1": "Luhxe Discount Codes, Promo Codes & Travel Bag Deals (2026)",
+    "metaTitle": "Up to 50% Off Luhxe Discount Codes & BOGO Deals (Dec 2026)",
+    "metaDescription": "Save 10% to 50% on the Luhxe Travel Bag for Overpackers with verified discount codes, Christmas BOGO 50% off bundles, and free shipping offers.",
+    "keywords": [
+      "luhxe discount code",
+      "luhxe coupon code",
+      "luhxe promo code",
+      "luhxe free shipping code",
+      "luhxe travel bag discount"
+    ],
+    "ratingValue": 4.89,
+    "reviewCount": 1420,
+    "overview": [
+      "Luhxe designs 'The Travel Bag for Overpackers'—a viral 2-in-1 convertible garment bag and spacious carry-on duffel engineered to pack suits, dresses, shoes, and weekend essentials wrinkle-free without checking a bag.",
+      "Save 10% to 40% with verified Luhxe promo codes or take advantage of seasonal Buy One Get One 50% Off bundles and free shipping perks on qualifying orders."
+    ],
+    "savingsTips": [
+      "Holiday BOGO 50% Off: Pair a Luhxe Travel Bag 2.0 with a cosmetic bag or second duffel for 50% off the second item automatically.",
+      "Sitewide Discount Codes: Apply verified 10%–40% promo codes at checkout on eligible single-bag orders.",
+      "Free Shipping Perks: Watch for automatic free US shipping on qualifying orders."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Reveal Luhxe Discount Code",
+        "description": "Click 'Get Code' on the top Luhxe offer above to copy your code and open the official store."
+      },
+      {
+        "step": 2,
+        "title": "Pick Your Travel Bag",
+        "description": "Choose the Luhxe Travel Bag 2.0, cosmetic bag, or BOGO bundle and add it to cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Paste your promo code into the 'Discount code or gift card' box before submitting payment."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Luhxe offer BOGO or bundle discounts?",
+        "answer": "Yes, Luhxe runs seasonal Buy One Get One 50% Off travel bag bundles directly on their store."
+      },
+      {
+        "question": "Does the Luhxe Travel Bag fit as an airplane carry-on?",
+        "answer": "Yes, the Luhxe Travel Bag 2.0 is sized to meet standard overhead cabin carry-on dimensions while holding up to 4–6 days of outfits."
+      }
+    ]
   }
 };
 

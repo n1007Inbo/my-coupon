@@ -10120,6 +10120,74 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2026-12-31"
       }
     ]
+  },
+  {
+    id: 800,
+    name: "Luhxe",
+    slug: "luhxe",
+    aliases: ["luhxe-us", "luhxe-travel-bag"],
+    logo: "/logos/luhxe.png",
+    website: "https://app.linkscircle.com/track/5a460a65-14de-4ac3-bd83-638097e915c3/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+    affiliate_url: "https://app.linkscircle.com/track/5a460a65-14de-4ac3-bd83-638097e915c3/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+    country: "US",
+    description: "The Travel Bag for Overpackers—convertible garment duffels, weekender carry-ons, cosmetic bags, and BOGO holiday travel bundles.",
+    coupons: [
+      {
+        id: "luhxe-code-1",
+        code: "LOVE",
+        discount: "40% OFF",
+        title: "Up to 40% Off Luhxe Travel Bags & Accessories",
+        description: "Apply promo code LOVE at checkout for up to 40% off eligible Luhxe Travel Bag 2.0 and bundles.",
+        affiliate_url: "https://app.linkscircle.com/track/5a460a65-14de-4ac3-bd83-638097e915c3/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+        is_verified: true,
+        is_auto_applied: false,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "luhxe-deal-2",
+        code: "",
+        discount: "50% OFF",
+        title: "Christmas Sale: Buy One Get One 50% Off Travel Bundles",
+        description: "Save 50% on your second bag with Luhxe's seasonal BOGO 50% Off holiday event—no code needed.",
+        affiliate_url: "https://app.linkscircle.com/track/5a460a65-14de-4ac3-bd83-638097e915c3/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+        is_verified: true,
+        is_auto_applied: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "luhxe-code-3",
+        code: "OFF10",
+        discount: "10% OFF",
+        title: "10% Off Sitewide on Luhxe Travel Bags & Duffels",
+        description: "Use code OFF10 in checkout to take 10% off your Luhxe Travel Bag order.",
+        affiliate_url: "https://app.linkscircle.com/track/5a460a65-14de-4ac3-bd83-638097e915c3/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+        is_verified: true,
+        is_auto_applied: false,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "luhxe-code-4",
+        code: "DPSAVE",
+        discount: "10% OFF",
+        title: "10% Off Your Luhxe Order at Checkout",
+        description: "Enter code DPSAVE in the discount box at checkout for 10% instant savings.",
+        affiliate_url: "https://app.linkscircle.com/track/5a460a65-14de-4ac3-bd83-638097e915c3/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+        is_verified: true,
+        is_auto_applied: false,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "luhxe-deal-5",
+        code: "",
+        discount: "FREE SHIPPING",
+        title: "Free US Shipping on Qualifying Luhxe Orders",
+        description: "Enjoy free shipping on qualifying Luhxe Travel Bag orders—applied automatically at checkout.",
+        affiliate_url: "https://app.linkscircle.com/track/5a460a65-14de-4ac3-bd83-638097e915c3/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+        is_verified: true,
+        is_auto_applied: true,
+        expiry_date: "2026-12-31"
+      }
+    ]
   }
 ];
 
