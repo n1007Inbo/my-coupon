@@ -10133,6 +10133,17 @@ export const STORE_REGISTRY: RegistryStore[] = [
     description: "The Travel Bag for Overpackers—convertible garment duffels, weekender carry-ons, cosmetic bags, and BOGO holiday travel bundles.",
     coupons: [
       {
+        id: "luhxe-code-0",
+        code: "LTX115",
+        discount: "15% OFF",
+        title: "Save 15% on Luhxe Convertible Travel Bags & Everyday Totes",
+        description: "Reveal verified code LTX115 and apply at checkout for an instant 15% reduction on eligible travel duffels and totes.",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=30076131&linkaffid=96610225",
+        is_verified: true,
+        is_auto_applied: false,
+        expiry_date: "2026-12-31"
+      },
+      {
         id: "luhxe-code-1",
         code: "LOVE",
         discount: "40% OFF",
