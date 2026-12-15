@@ -21830,7 +21830,7 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
       "price": "Up to 50% Off 2nd",
       "originalPrice": "Retail",
       "couponCode": "LOVE",
-      "affiliateUrl": "https://app.linkscircle.com/track/5a460a65-14de-4ac3-bd83-638097e915c3/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+      "affiliateUrl": "https://app.linkscircle.com/track?linkmid=30076131&linkaffid=96610225",
       "imageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80",
       "description": "2-in-1 hanging garment bag and carry-on duffel with shoe compartment and trolley sleeve.",
       "rating": 4.9,
