@@ -9445,6 +9445,65 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
         "answer": "Yes, all Fosi Audio coupons and direct partner deals are checked regularly for active checkout savings."
       }
     ]
+  },
+
+  "roller-skate-nation": {
+    "slug": "roller-skate-nation",
+    "aliases": [
+      "rollerskatenation",
+      "roller-skate-nation-us",
+      "rollerskate-nation"
+    ],
+    "brandName": "Roller Skate Nation",
+    "category": "Quad Skates, Inline Skates & Skating Gear",
+    "h1": "Roller Skate Nation Coupon Codes, Outlet Discounts & Skate Deals",
+    "metaTitle": "Up to 30% Off Roller Skate Nation Deals & Coupons (Dec 2026)",
+    "metaDescription": "Save up to 30% in the Roller Skate Nation Outlet, unlock 10% newsletter savings, and get free contiguous US shipping on qualifying quad & inline skate orders.",
+    "keywords": [
+      "roller skate nation coupon code",
+      "roller skate nation promo code",
+      "roller skate nation discount code",
+      "rollerskatenation coupon",
+      "roller skate nation outlet deals"
+    ],
+    "ratingValue": 4.92,
+    "reviewCount": 1640,
+    "overview": [
+      "Roller Skate Nation is a family-owned American roller skate retailer stocking top brands including Riedell, Moxi, Sure-Grip, Chaya, Impala, and VNLA—alongside custom wheel packages, toe stops, bearings, and protective gear.",
+      "Shoppers can save up to 30% through the Roller Skate Nation Outlet on discontinued and overstock skates, claim a 10% welcome discount via email signup, and enjoy free shipping to the contiguous US on qualifying orders."
+    ],
+    "savingsTips": [
+      "Shop the Roller Skate Nation Outlet: Save up to 30% on brand-new overstock, discontinued colorways, and closeout quad & inline skates.",
+      "Email Newsletter Welcome Offer: Sign up for Roller Skate Nation emails to receive a 10% welcome discount on eligible items (note: MAP-protected brands like Moxi/Riedell may have exclusions).",
+      "Free Contiguous U.S. Shipping: Qualifying skate orders ship free across the contiguous United States."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select a Roller Skate Nation Offer",
+        "description": "Click 'Activate Deal' on the top Roller Skate Nation offer above to open the official store."
+      },
+      {
+        "step": 2,
+        "title": "Choose Skates or Outlet Deals",
+        "description": "Pick your quad skates, speed skates, or custom wheel package and add them to your cart."
+      },
+      {
+        "step": 3,
+        "title": "Verify Savings at Checkout",
+        "description": "Outlet markdowns and free US shipping apply automatically; paste any email welcome code in checkout if applicable."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Roller Skate Nation offer free shipping?",
+        "answer": "Yes, Roller Skate Nation offers free shipping to the contiguous United States on qualifying orders."
+      },
+      {
+        "question": "Why don't coupon codes work on Moxi or Riedell skates?",
+        "answer": "Premium skate brands like Moxi and Riedell enforce strict Manufacturer Advertised Pricing (MAP) policies, so most sitewide codes exclude those models—check the Roller Skate Nation Outlet for direct markdowns instead."
+      }
+    ]
   }
 };
 

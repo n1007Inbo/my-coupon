@@ -10041,6 +10041,63 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2026-12-31"
       }
     ]
+  },
+  {
+    id: 799,
+    name: "Roller Skate Nation",
+    slug: "roller-skate-nation",
+    aliases: ["rollerskatenation", "roller-skate-nation-us", "rollerskate-nation"],
+    logo: "/logos/roller-skate-nation.png",
+    website: "https://app.linkscircle.com/track?linkmid=29728458&linkaffid=96610225",
+    affiliate_url: "https://app.linkscircle.com/track?linkmid=29728458&linkaffid=96610225",
+    country: "US",
+    description: "Family-owned quad and inline roller skate superstore offering Riedell, Moxi, Sure-Grip, Chaya, and Impala skates, custom wheel packages, outlet markdowns, and free contiguous US shipping.",
+    coupons: [
+      {
+        id: "rsn-deal-1",
+        code: "",
+        discount: "30% OFF",
+        title: "Roller Skate Nation Outlet: Up to 30% Off Discounted & Discontinued Skates",
+        description: "Shop marked-down quad skates, inline skates, and skate accessories in the official Roller Skate Nation Outlet—no code needed.",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=29728458&linkaffid=96610225",
+        is_verified: true,
+        is_auto_applied: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "rsn-deal-2",
+        code: "",
+        discount: "10% OFF",
+        title: "10% Off First Order via Roller Skate Nation Email Newsletter",
+        description: "Join the Roller Skate Nation email list on-site to receive a 10% welcome discount on eligible skate gear.",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=29728458&linkaffid=96610225",
+        is_verified: true,
+        is_auto_applied: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "rsn-deal-3",
+        code: "",
+        discount: "BUNDLE DEAL",
+        title: "Custom Skate & Wheel Package Savings",
+        description: "Save automatically when pairing boots, plates, outdoor/indoor wheels, and bearings in a custom skate package.",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=29728458&linkaffid=96610225",
+        is_verified: true,
+        is_auto_applied: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "rsn-deal-4",
+        code: "",
+        discount: "FREE SHIPPING",
+        title: "Free Shipping to the Contiguous U.S. on Qualifying Orders",
+        description: "Enjoy free standard shipping across the contiguous United States on qualifying Roller Skate Nation orders.",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=29728458&linkaffid=96610225",
+        is_verified: true,
+        is_auto_applied: true,
+        expiry_date: "2026-12-31"
+      }
+    ]
   }
 ];
 

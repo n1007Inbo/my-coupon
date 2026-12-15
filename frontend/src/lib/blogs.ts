@@ -21751,5 +21751,60 @@ export const BLOGS_DATABASE: Record<string, BlogPost> = {
       "price": "15% OFF"
     }
   ]
+},
+  "roller-skate-nation-review-2026": {
+  "slug": "roller-skate-nation-review-2026",
+  "title": "Roller Skate Nation Review (2026): Outlet Deals Up to 30% Off & Free US Shipping",
+  "description": "2026 buyer's guide to Roller Skate Nation quad & inline skates, Outlet closeout savings up to 30% off, and how MAP exclusions work.",
+  "publishDate": "December 15, 2026",
+  "readTime": "5 min read",
+  "bannerImage": "https://images.unsplash.com/photo-1520045892732-304bc3ac5d8e?auto=format&fit=crop&w=1200&q=80",
+  "category": "Sports & Outdoor Gear",
+  "authorName": "Richard Wade",
+  "authorRole": "Gear & Retail Editor",
+  "hideFomo": true,
+  "content": [
+    "Roller Skate Nation has grown into one of the top US specialty retailers for indoor, outdoor, derby, and artistic roller skates—carrying trusted manufacturers like Riedell, Moxi, Sure-Grip, Chaya, and Impala.",
+    "Because premium skate brands enforce Manufacturer Advertised Pricing (MAP), the smartest way to save is shopping the official Roller Skate Nation Outlet (up to 30% off discontinued and overstock skates) or pairing boots and wheels in custom packages."
+  ],
+  "products": [
+    {
+      "id": "rsn-outlet-deals",
+      "name": "Roller Skate Nation Outlet & Closeout Skates",
+      "brand": "Roller Skate Nation",
+      "price": "Up to 30% Off",
+      "originalPrice": "Retail",
+      "couponCode": "",
+      "affiliateUrl": "https://app.linkscircle.com/track?linkmid=29728458&linkaffid=96610225",
+      "imageUrl": "https://images.unsplash.com/photo-1520045892732-304bc3ac5d8e?auto=format&fit=crop&w=800&q=80",
+      "description": "Brand-new overstock and discontinued quad & inline skates at up to 30% off retail.",
+      "rating": 4.9,
+      "reviewsCount": 1640,
+      "savingsText": "UP TO 30% OFF",
+      "pros": [
+        "Direct markdowns even on select top-brand colorways",
+        "Free contiguous US shipping on qualifying orders",
+        "Expert skate sizing support"
+      ],
+      "cons": [
+        "Popular sizes in the Outlet sell out quickly"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does Roller Skate Nation offer free shipping?",
+      "answer": "Yes, qualifying orders qualify for free shipping across the contiguous United States."
+    }
+  ],
+  "hotspots": [
+    {
+      "x": 50,
+      "y": 50,
+      "productId": "rsn-outlet-deals",
+      "title": "Roller Skate Nation Outlet",
+      "price": "Up to 30% Off"
+    }
+  ]
 }
 };
