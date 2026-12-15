@@ -10177,17 +10177,6 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2026-12-31"
       },
       {
-        id: "luhxe-code-4",
-        code: "DPSAVE",
-        discount: "10% OFF",
-        title: "10% Off Your Luhxe Order at Checkout",
-        description: "Enter code DPSAVE in the discount box at checkout for 10% instant savings.",
-        affiliate_url: "https://app.linkscircle.com/track?linkmid=30076131&linkaffid=96610225",
-        is_verified: true,
-        is_auto_applied: false,
-        expiry_date: "2026-12-31"
-      },
-      {
         id: "luhxe-deal-5",
         code: "",
         discount: "FREE SHIPPING",
