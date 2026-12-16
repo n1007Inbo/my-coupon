@@ -10201,6 +10201,17 @@ export const STORE_REGISTRY: RegistryStore[] = [
     description: "Smart home fitness equipment including Merach exercise bikes, magnetic rowing machines, under-desk walking pads, and squat machines with free US warehouse shipping.",
     coupons: [
       {
+        id: "merach-code-0",
+        code: "CM10",
+        discount: "10% OFF",
+        title: "10% Off MerachFit Exercise Bikes, Rowers & Walking Pads",
+        description: "Apply verified code CM10 at checkout on merachfit.com to save 10% across smart home fitness gear.",
+        affiliate_url: "https://merachfit.com/methewdippy",
+        is_verified: true,
+        is_auto_applied: false,
+        expiry_date: "2026-12-31"
+      },
+      {
         id: "merach-code-1",
         code: "SAVE2027",
         discount: "8% OFF",
