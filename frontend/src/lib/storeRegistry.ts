@@ -10188,6 +10188,63 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2026-12-31"
       }
     ]
+  },
+  {
+    id: 801,
+    name: "Merach",
+    slug: "merach",
+    aliases: ["merachfit", "merach-fit", "merach-us"],
+    logo: "/logos/merach.png",
+    website: "https://merachfit.com/methewdippy",
+    affiliate_url: "https://merachfit.com/methewdippy",
+    country: "US",
+    description: "Smart home fitness equipment including Merach exercise bikes, magnetic rowing machines, under-desk walking pads, and squat machines with free US warehouse shipping.",
+    coupons: [
+      {
+        id: "merach-code-1",
+        code: "SAVE2027",
+        discount: "8% OFF",
+        title: "8% Off Storewide on Merach Bikes, Rowers & Walking Pads",
+        description: "Apply code SAVE2027 at checkout on merachfit.com for 8% instant savings on home gym equipment.",
+        affiliate_url: "https://merachfit.com/methewdippy",
+        is_verified: true,
+        is_auto_applied: false,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "merach-deal-2",
+        code: "",
+        discount: "10% OFF",
+        title: "10% Off First Order via Merach Email Newsletter",
+        description: "Join the Merach email list on-site to unlock a 10% welcome discount on your first fitness equipment order.",
+        affiliate_url: "https://merachfit.com/methewdippy",
+        is_verified: true,
+        is_auto_applied: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "merach-deal-3",
+        code: "",
+        discount: "MILITARY & PRO",
+        title: "Exclusive Discount for Military, First Responders & Teachers",
+        description: "Verify eligibility via VerifyPass on MerachFit for an exclusive percentage discount at checkout.",
+        affiliate_url: "https://merachfit.com/methewdippy",
+        is_verified: true,
+        is_auto_applied: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "merach-deal-4",
+        code: "",
+        discount: "FREE SHIPPING",
+        title: "Free US Standard Shipping from Domestic Warehouses",
+        description: "Enjoy free standard shipping on qualifying Merach US orders directly from domestic fulfillment centers.",
+        affiliate_url: "https://merachfit.com/methewdippy",
+        is_verified: true,
+        is_auto_applied: true,
+        expiry_date: "2026-12-31"
+      }
+    ]
   }
 ];
 

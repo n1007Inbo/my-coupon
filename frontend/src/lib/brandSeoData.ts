@@ -9562,6 +9562,65 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
         "answer": "Yes, the Luhxe Travel Bag 2.0 is sized to meet standard overhead cabin carry-on dimensions while holding up to 4–6 days of outfits."
       }
     ]
+  },
+
+  "merach": {
+    "slug": "merach",
+    "aliases": [
+      "merachfit",
+      "merach-fit",
+      "merach-us"
+    ],
+    "brandName": "Merach",
+    "category": "Smart Home Fitness Equipment, Bikes & Rowers",
+    "h1": "Merach & MerachFit Discount Codes, Promo Codes & Deals (2026)",
+    "metaTitle": "Up to 15% Off Merach & MerachFit Discount Codes (Dec 2026)",
+    "metaDescription": "Save 8% to 15% on MerachFit exercise bikes, magnetic rowers, and walking pads with verified promo codes, newsletter savings, and free US shipping.",
+    "keywords": [
+      "merach discount code",
+      "merach coupon code",
+      "merachfit coupon code",
+      "merach promo code",
+      "merachfit discount code"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 1920,
+    "overview": [
+      "Merach (MerachFit) builds smart, app-connected home fitness equipment—including quiet magnetic exercise bikes, dual-rail rowing machines, under-desk walking pads, and squat machines.",
+      "Shoppers can save 8% storewide with verified promo code SAVE2027, claim 10% off via email signup, or verify via VerifyPass for Military, First Responder, Healthcare, and Teacher discounts alongside free US warehouse shipping."
+    ],
+    "savingsTips": [
+      "Storewide Promo Code: Apply verified code SAVE2027 at checkout for 8% off bikes, rowers, and treadmills.",
+      "First-Order Newsletter Offer: Sign up on merachfit.com for a 10% welcome discount on your first equipment order.",
+      "VerifyPass Savings: Military, Veterans, First Responders, Healthcare Workers, and Teachers unlock exclusive verified discounts."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Reveal Merach Discount Code",
+        "description": "Click 'Get Code' above to copy your MerachFit promo code and open the official store."
+      },
+      {
+        "step": 2,
+        "title": "Add Home Gym Gear",
+        "description": "Select your exercise bike, rower, or walking pad and add it to your cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply in Checkout",
+        "description": "Paste your promo code into the 'Discount Code' box at checkout to apply instant savings."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does MerachFit offer free shipping?",
+        "answer": "Yes, Merach offers free standard US shipping from domestic warehouses on qualifying orders."
+      },
+      {
+        "question": "What is the best Merach discount code in December 2026?",
+        "answer": "Use verified code SAVE2027 for 8% off storewide or sign up for Merach's email list for 10% off your first order."
+      }
+    ]
   }
 };
 
