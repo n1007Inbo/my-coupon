@@ -1405,10 +1405,50 @@ export const STORE_REGISTRY: RegistryStore[] = [
     website: "https://www.dchousepower.com/?ref=ikafrwml",
     affiliate_url: "https://www.dchousepower.com/?ref=ikafrwml",
     country: "US",
-    description: "High-performance LiFePO4 lithium batteries, golf cart & RV power systems, and off-grid solar kits. Shop the DC House Christmas & New Year Sale for up to 45% off plus verified extra savings.",
+    description: "High-performance LiFePO4 lithium batteries, golf cart & RV power systems, and off-grid solar kits. Shop the DC House Christmas & New Year Sale for up to 45% off plus verified promo code savings.",
     coupons: [
       {
         id: "dchouse-deal-1",
+        code: "METHEWDIPPY",
+        discount: "15% OFF",
+        title: "15% off sitewide promo code (verified working)",
+        description: "Save up to 15% sitewide on DC House LiFePO4 lithium batteries, golf cart kits, and solar systems with verified code METHEWDIPPY.",
+        affiliate_url: "https://www.dchousepower.com/?ref=ikafrwml",
+        is_verified: true,
+        expiry_date: "2027-01-05"
+      },
+      {
+        id: "dchouse-deal-2",
+        code: "METHEWDIPPY",
+        discount: "10% OFF",
+        title: "10% off 12V 100Ah / 36V / 48V golf cart, RV & trolling motor batteries",
+        description: "Get 10% off deep-cycle lithium golf cart, marine, and RV batteries during the Christmas Sale with code METHEWDIPPY.",
+        affiliate_url: "https://www.dchousepower.com/?ref=ikafrwml",
+        is_verified: true,
+        expiry_date: "2027-01-05"
+      },
+      {
+        id: "dchouse-deal-3",
+        code: "METHEWDIPPY",
+        discount: "10% OFF",
+        title: "10% off off-grid solar panels, inverters & charge controllers",
+        description: "Apply verified code METHEWDIPPY for 10% off off-grid solar panels, inverters, and charge controllers.",
+        affiliate_url: "https://www.dchousepower.com/?ref=ikafrwml",
+        is_verified: true,
+        expiry_date: "2027-01-05"
+      },
+      {
+        id: "dchouse-deal-4",
+        code: "METHEWDIPPY",
+        discount: "EXTRA 10% OFF",
+        title: "Extra 10% off Christmas Sale & large battery bank orders",
+        description: "Stack an extra 10% savings on Christmas Sale bundles and high-capacity lithium battery banks using code METHEWDIPPY.",
+        affiliate_url: "https://www.dchousepower.com/?ref=ikafrwml",
+        is_verified: true,
+        expiry_date: "2027-01-05"
+      },
+      {
+        id: "dchouse-deal-5",
         code: "",
         discount: "UP TO 45%",
         title: "Christmas & New Year Sale: Up to 45% off LiFePO4 lithium batteries",
@@ -1418,37 +1458,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2027-01-05"
       },
       {
-        id: "dchouse-deal-2",
-        code: "METHEWDIPPY",
-        discount: "2% OFF",
-        title: "2% off sitewide promo code (verified working at checkout)",
-        description: "Apply verified code METHEWDIPPY at checkout for 2% off sitewide on DC House LiFePO4 batteries, solar kits, and accessories.",
-        affiliate_url: "https://www.dchousepower.com/?ref=ikafrwml",
-        is_verified: true,
-        expiry_date: "2026-12-31"
-      },
-      {
-        id: "dchouse-deal-3",
-        code: "METHEWDIPPY",
-        discount: "2% OFF",
-        title: "2% off 12V 100Ah / 36V / 48V golf cart, RV & trolling motor batteries",
-        description: "Save an extra 2% on deep-cycle lithium golf cart, marine, and RV batteries during the Christmas Sale with code METHEWDIPPY.",
-        affiliate_url: "https://www.dchousepower.com/?ref=ikafrwml",
-        is_verified: true,
-        expiry_date: "2026-12-31"
-      },
-      {
-        id: "dchouse-deal-4",
-        code: "METHEWDIPPY",
-        discount: "2% OFF",
-        title: "2% off off-grid solar panels, inverters & charge controllers",
-        description: "Use verified code METHEWDIPPY for 2% off off-grid solar panels, inverters, and charge controllers.",
-        affiliate_url: "https://www.dchousepower.com/?ref=ikafrwml",
-        is_verified: true,
-        expiry_date: "2026-12-31"
-      },
-      {
-        id: "dchouse-deal-5",
+        id: "dchouse-deal-6",
         code: "",
         discount: "$10 OFF",
         title: "Subscribe & get $10 off your first DC House order",
@@ -1458,7 +1468,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2027-01-05"
       },
       {
-        id: "dchouse-deal-6",
+        id: "dchouse-deal-7",
         code: "",
         discount: "FREE SHIPPING",
         title: "Free US delivery + extended warranty on golf cart batteries",
