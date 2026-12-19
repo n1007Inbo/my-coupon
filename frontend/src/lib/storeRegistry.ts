@@ -10266,6 +10266,91 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2026-12-31"
       }
     ]
+  },
+
+  // CREALITY OFFICIAL STORE (3D Printers, Scanners, Filaments & Accessories)
+  {
+    id: 636,
+    name: "Creality",
+    slug: "creality",
+    aliases: ["creality-store", "store-creality", "creality-us", "creality-official", "creality-3d", "creality3d"],
+    logo: "/logos/creality.png",
+    website: "https://crealityofficialstore.sjv.io/WO1jWe",
+    affiliate_url: "https://crealityofficialstore.sjv.io/WO1jWe",
+    country: "US",
+    description: "Official Creality 3D Printer Store featuring K2 Pro, K1 Max, Ender-3 V3 series, 3D scanners, and Hyper PLA filaments. Shop the Christmas Mega Sale for up to 67% off bundles plus verified coupon codes.",
+    coupons: [
+      {
+        id: "creality-deal-1",
+        code: "VIP10OFF",
+        discount: "10% OFF",
+        title: "10% off select Creality 3D printers + free holiday gift",
+        description: "Save 10% on qualifying Creality 3D printers (verified working on K2 Pro Combo at checkout) while keeping your free holiday gift.",
+        affiliate_url: "https://crealityofficialstore.sjv.io/WO1jWe",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "creality-deal-2",
+        code: "CREAFF5-US",
+        discount: "5% OFF",
+        title: "5% off Creality Store US sitewide (verified working)",
+        description: "Apply verified code CREAFF5-US at checkout for 5% off storewide across Creality 3D printers, bundles, and accessories.",
+        affiliate_url: "https://crealityofficialstore.sjv.io/WO1jWe",
+        is_verified: true,
+        expiry_date: "2026-12-30"
+      },
+      {
+        id: "creality-deal-3",
+        code: "SATP55PDPPZ5",
+        discount: "5% OFF",
+        title: "5% off storewide Creality promo code (verified working)",
+        description: "Use verified code SATP55PDPPZ5 at store.creality.com checkout for an instant 5% discount on eligible orders.",
+        affiliate_url: "https://crealityofficialstore.sjv.io/WO1jWe",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "creality-deal-4",
+        code: "MKCTWJ0Q5CW1",
+        discount: "$10 OFF",
+        title: "$10 off Creality Store orders (verified working)",
+        description: "Apply verified code MKCTWJ0Q5CW1 at checkout for $10 off your Creality 3D printer or accessory order.",
+        affiliate_url: "https://crealityofficialstore.sjv.io/WO1jWe",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "creality-deal-5",
+        code: "",
+        discount: "UP TO 67%",
+        title: "Christmas Mega Sale: Up to 67% off bundles & 35% off 3D printers",
+        description: "Save 11%-67% on Christmas Mega Sale bundles, 16%-35% off K2 Pro, K1 Max & Ender-3 V3 printers, plus a free bonus gift on select models.",
+        affiliate_url: "https://crealityofficialstore.sjv.io/WO1jWe",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "creality-deal-6",
+        code: "",
+        discount: "UP TO 59%",
+        title: "Up to 59% off filaments + 25% bulk filament savings",
+        description: "Shop Creality Christmas filament deals up to 59% off, or buy 5+ rolls for 15% off, 10+ for 20% off, and 20+ for 25% off.",
+        affiliate_url: "https://crealityofficialstore.sjv.io/WO1jWe",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "creality-deal-7",
+        code: "",
+        discount: "6% OFF",
+        title: "6% off sitewide for Students, Healthcare, Military & First Responders",
+        description: "Verify your eligibility on store.creality.com to unlock 6% off sitewide plus subscribe for a $500 welcome coupon pack.",
+        affiliate_url: "https://crealityofficialstore.sjv.io/WO1jWe",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      }
+    ]
   }
 ];
 

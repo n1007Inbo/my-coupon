@@ -9621,6 +9621,67 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
         "answer": "Use verified code SAVE2027 for 8% off storewide or sign up for Merach's email list for 10% off your first order."
       }
     ]
+  },
+  "creality": {
+    "slug": "creality",
+    "aliases": [
+      "creality-store",
+      "store-creality",
+      "creality-us",
+      "creality-official",
+      "creality-3d",
+      "creality3d"
+    ],
+    "brandName": "Creality",
+    "category": "3D Printers, Scanners, Filaments & Accessories",
+    "h1": "Creality Discount Codes, Promo Codes & Christmas Sale (2026)",
+    "metaTitle": "10% - 67% Off Creality Discount Codes & Christmas Sale (Dec 2026)",
+    "metaDescription": "Save 10% on select 3D printers with verified code VIP10OFF, 5% sitewide with CREAFF5-US, and up to 67% off during the Creality Christmas Mega Sale.",
+    "keywords": [
+      "creality discount code",
+      "creality coupon code",
+      "creality promo code",
+      "creality store discount code",
+      "creality sale"
+    ],
+    "ratingValue": 4.91,
+    "reviewCount": 2480,
+    "overview": [
+      "Creality Official Store (store.creality.com) is a global leader in desktop 3D printing—offering flagship printers like the K2 Pro Combo, K1 Max, and Ender-3 V3 series alongside 3D scanners, Hyper PLA filaments, and laser engravers.",
+      "Shoppers can save 10% on select 3D printers with verified code VIP10OFF, 5% storewide with CREAFF5-US or SATP55PDPPZ5, and up to 67% off bundles during the Creality Christmas Mega Sale."
+    ],
+    "savingsTips": [
+      "Best Verified Code: Apply VIP10OFF at checkout for 10% off select 3D printers while keeping your free holiday gift.",
+      "5% Sitewide Codes: Use CREAFF5-US or SATP55PDPPZ5 for 5% off across eligible store.creality.com orders.",
+      "Christmas Mega Sale & Bulk Filaments: Save up to 67% on bundles, up to 35% on 3D printers, and up to 25% when buying 20+ filament rolls."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Copy Verified Creality Code",
+        "description": "Click 'Get Code' above to reveal your verified Creality promo code and open store.creality.com."
+      },
+      {
+        "step": 2,
+        "title": "Add 3D Printer or Filament",
+        "description": "Choose your K2 Pro, Ender-3 V3, scanner, or filament bundle and proceed to your cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Paste the promo code into the coupon box in your cart or checkout to apply instant savings."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best verified Creality discount code right now?",
+        "answer": "VIP10OFF gives 10% off select 3D printers (tested working on K2 Pro Combo), and CREAFF5-US gives 5% off sitewide on the Creality US store."
+      },
+      {
+        "question": "Does Creality have a Christmas Sale in December 2026?",
+        "answer": "Yes, the Creality Christmas Mega Sale offers up to 67% off bundles, 16% to 35% off 3D printers, up to 59% off filaments, and a free bonus gift on select printers."
+      }
+    ]
   }
 };
 
