@@ -1897,8 +1897,8 @@ export const STORE_REGISTRY: RegistryStore[] = [
     slug: "young-electric-bikes",
     aliases: ["young-electric", "young-electric-us", "youngelectricbikes"],
     logo: "/logos/young-electric-bikes.png",
-    website: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
-    affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+    website: "https://app.linkscircle.com/track?linkmid=80840655&linkaffid=96610225",
+    affiliate_url: "https://app.linkscircle.com/track?linkmid=80840655&linkaffid=96610225",
     country: "US",
     description: "Electric bike hitch racks, trike carriers, off-road e-bikes, and heavy-duty transport accessories with up to 60% off seasonal deals and free US shipping over $99.",
     coupons: [
@@ -1908,7 +1908,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "60% OFF",
         title: "Christmas Sale: Up to 60% Off E-Bike Hitch Racks & Gear",
         description: "Save up to 60% automatically on hitch bike racks and accessories during the Christmas Sale through Dec 27 (no code needed).",
-        affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=80840655&linkaffid=96610225",
         is_verified: true,
         expiry_date: "2026-12-27"
       },
@@ -1918,7 +1918,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "$400 OFF",
         title: "Save $400 on E-Trike Hitch Rack ($499 vs $899)",
         description: "Get $400 instant flash-sale savings on the heavy-duty E-Trike Hitch Rack directly at checkout.",
-        affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=80840655&linkaffid=96610225",
         is_verified: true,
         expiry_date: "2026-12-27"
       },
@@ -1928,7 +1928,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "$235 OFF",
         title: "Save $235 on 2-Bike Folding Rack with Lock & Ramp",
         description: "Discounted to $344.99 (reg. $579.99) — save $235 automatically on the 2-Bike Folding Rack with Lock & Ramp.",
-        affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=80840655&linkaffid=96610225",
         is_verified: true,
         expiry_date: "2026-12-27"
       },
@@ -1938,7 +1938,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "46% OFF",
         title: "Clearance Deals: Save 24% to 46% on Select Racks & Gear",
         description: "Shop final-chance clearance markdowns up to 46% off while supplies last.",
-        affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=80840655&linkaffid=96610225",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
@@ -1948,7 +1948,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "FREE SHIPPING",
         title: "Free US Standard Shipping on Orders Over $99",
         description: "Enjoy free standard US shipping on orders $99+ plus 30-day price protection and 1-year warranty.",
-        affiliate_url: "https://app.linkscircle.com/track/98e10a04-8338-4fe7-b5de-8e1269d079bb/4dcc2529-30cf-4f04-b0a6-bc6819ed1d15",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=80840655&linkaffid=96610225",
         is_verified: true,
         expiry_date: "2026-12-31"
       }
