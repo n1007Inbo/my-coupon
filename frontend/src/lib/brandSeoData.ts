@@ -9682,6 +9682,65 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
         "answer": "Yes, the Creality Christmas Mega Sale offers up to 67% off bundles, 16% to 35% off 3D printers, up to 59% off filaments, and a free bonus gift on select printers."
       }
     ]
+  },
+  "shinola": {
+    "slug": "shinola",
+    "aliases": [
+      "shinola-detroit",
+      "shinola-watches",
+      "shinola-us",
+      "shinoladetroit"
+    ],
+    "brandName": "Shinola",
+    "category": "Luxury Watches, Leather Goods & Gifts",
+    "h1": "Shinola Discount Codes, Outlet Deals & Holiday Offers (2026)",
+    "metaTitle": "15% - 60% Off Shinola Outlet Deals & Holiday Offers (Dec 2026)",
+    "metaDescription": "Save up to 60% in the official Shinola Outlet, get 15% off with Military ID.me verification, and enjoy free US shipping on all watches and $125+ orders.",
+    "keywords": [
+      "shinola discount code",
+      "shinola coupon code",
+      "shinola promo code",
+      "shinola watch sale",
+      "shinola sale"
+    ],
+    "ratingValue": 4.86,
+    "reviewCount": 1640,
+    "overview": [
+      "Shinola Detroit designs and assembles heirloom-quality watches, leather bags, watch straps, and home goods.",
+      "While Shinola rarely issues public sitewide coupon codes, shoppers can save up to 60% in the official Shinola Outlet, claim 15% off via ID.me Military verification at checkout, and get complimentary US shipping on all watches and orders over $125."
+    ],
+    "savingsTips": [
+      "Shinola Outlet Savings: Shop /collections/outlet for up to 60% off prior-season watches, leather bags, and accessories with no promo code required.",
+      "15% Military Discount: Verify your Military status with ID.me directly at checkout for 15% off eligible items.",
+      "Free Watch Shipping: Every Shinola watch ships free via standard US UPS delivery, and all other orders over $125 qualify for free shipping."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select a Verified Shinola Deal",
+        "description": "Click any direct deal above to open the official Shinola Outlet, Holiday Gift Guide, or checkout."
+      },
+      {
+        "step": 2,
+        "title": "Add Watches or Leather Gear",
+        "description": "Outlet markdowns and free watch shipping apply automatically in your cart."
+      },
+      {
+        "step": 3,
+        "title": "Verify ID.me (If Eligible)",
+        "description": "For the 15% Military discount, click the ID.me verification option in the Shinola checkout."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Shinola offer public promo codes?",
+        "answer": "Shinola rarely releases public sitewide promo codes. The biggest verified savings come from the official Shinola Outlet (up to 60% off) and the 15% ID.me Military discount."
+      },
+      {
+        "question": "Does Shinola offer free shipping?",
+        "answer": "Yes, Shinola offers complimentary standard US shipping on all watches and on all orders of $125 or more."
+      }
+    ]
   }
 };
 

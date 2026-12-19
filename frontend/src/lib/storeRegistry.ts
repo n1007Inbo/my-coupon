@@ -10351,6 +10351,61 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2026-12-31"
       }
     ]
+  },
+
+  // SHINOLA DETROIT (Watches, Leather Goods, Jewelry & Audio)
+  {
+    id: 637,
+    name: "Shinola",
+    slug: "shinola",
+    aliases: ["shinola-detroit", "shinola-watches", "shinola-us", "shinoladetroit"],
+    logo: "/logos/shinola.png",
+    website: "https://vert.si/ci1AjA",
+    affiliate_url: "https://vert.si/ci1AjA",
+    country: "US",
+    description: "Detroit-crafted luxury watches, leather bags, watch straps, and gifts. Shop verified direct deals including up to 60% off the Shinola Outlet, 15% military discount via ID.me, and complimentary US shipping.",
+    coupons: [
+      {
+        id: "shinola-deal-1",
+        code: "",
+        discount: "UP TO 60%",
+        title: "Shinola Outlet: Up to 60% off watches, leather goods & accessories",
+        description: "Save up to 60% on select prior-season Shinola watches, leather bags, and accessories directly in the official Outlet (no code needed).",
+        affiliate_url: "https://vert.si/ci1AjA",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "shinola-deal-2",
+        code: "",
+        discount: "15% OFF",
+        title: "15% off for Military personnel via ID.me verification",
+        description: "Verify your Military ID with ID.me directly at shinola.com checkout to receive 15% off eligible orders (excludes gift cards).",
+        affiliate_url: "https://vert.si/ci1AjA",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "shinola-deal-3",
+        code: "",
+        discount: "HOLIDAY DEALS",
+        title: "Holiday Gift Guide & Dec 21 2-Day shipping cutoff for Dec 24",
+        description: "Explore Shinola's Holiday Gift Guide with extended holiday returns through Jan 15, 2027 and 2-day delivery by Dec 24 when ordered by Dec 21.",
+        affiliate_url: "https://vert.si/ci1AjA",
+        is_verified: true,
+        expiry_date: "2026-12-24"
+      },
+      {
+        id: "shinola-deal-4",
+        code: "",
+        discount: "FREE SHIPPING",
+        title: "Complimentary US shipping on all watches & orders $125+",
+        description: "Enjoy free standard UPS shipping on every Shinola watch order and on all US orders over $125, plus free returns on $125+ orders.",
+        affiliate_url: "https://vert.si/ci1AjA",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      }
+    ]
   }
 ];
 
