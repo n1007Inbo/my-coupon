@@ -75,19 +75,21 @@ export default function RootLayout({
             })();
           `}
         </Script>
-        {/* Crisp Live Chat Widget */}
+        {/* Crisp Live Chat Widget (Disabled on /store pages for clean conversion focus) */}
         <Script id="crisp-widget" strategy="lazyOnload">
           {`
-            window.$crisp=[];
-            window.CRISP_WEBSITE_ID="c7db60dc-54a5-4cb2-ab98-3f52994e91b3";
-            window.$crisp.push(["config", "color:theme", ["black"]]);
-            (function(){
-              d=document;
-              s=d.createElement("script");
-              s.src="https://client.crisp.chat/l.js";
-              s.async=1;
-              d.getElementsByTagName("head")[0].appendChild(s);
-            })();
+            if (!window.location.pathname.startsWith('/store')) {
+              window.$crisp=[];
+              window.CRISP_WEBSITE_ID="c7db60dc-54a5-4cb2-ab98-3f52994e91b3";
+              window.$crisp.push(["config", "color:theme", ["black"]]);
+              (function(){
+                var d=document;
+                var s=d.createElement("script");
+                s.src="https://client.crisp.chat/l.js";
+                s.async=1;
+                d.getElementsByTagName("head")[0].appendChild(s);
+              })();
+            }
           `}
         </Script>
         {/* AvantLink Affiliate Verification */}
