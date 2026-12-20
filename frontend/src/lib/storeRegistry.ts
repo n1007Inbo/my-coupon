@@ -10386,6 +10386,16 @@ export const STORE_REGISTRY: RegistryStore[] = [
     description: "Detroit-crafted luxury watches, leather bags, watch straps, and gifts. Shop verified direct deals including up to 60% off the Shinola Outlet, 15% military discount via ID.me, and complimentary US shipping.",
     coupons: [
       {
+        id: "shinola-code-1",
+        code: "EXTRA20",
+        discount: "20% OFF",
+        title: "20% off select Shinola watches, leather goods & outlet styles",
+        description: "Try code EXTRA20 at shinola.com checkout for 20% off eligible watches, leather bags, and seasonal outlet items.",
+        affiliate_url: "https://vert.si/ci1AjA",
+        is_verified: false,
+        expiry_date: "2026-12-31"
+      },
+      {
         id: "shinola-deal-1",
         code: "",
         discount: "UP TO 60%",
