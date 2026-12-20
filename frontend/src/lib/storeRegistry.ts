@@ -10380,8 +10380,8 @@ export const STORE_REGISTRY: RegistryStore[] = [
     slug: "shinola",
     aliases: ["shinola-detroit", "shinola-watches", "shinola-us", "shinoladetroit"],
     logo: "/logos/shinola.png",
-    website: "https://vert.si/ci1AjA",
-    affiliate_url: "https://vert.si/ci1AjA",
+    website: "https://litl.si/ci1AjA",
+    affiliate_url: "https://litl.si/ci1AjA",
     country: "US",
     description: "Detroit-crafted luxury watches, leather bags, watch straps, and gifts. Shop verified direct deals including up to 60% off the Shinola Outlet, 15% military discount via ID.me, and complimentary US shipping.",
     coupons: [
@@ -10391,7 +10391,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "20% OFF",
         title: "20% off select Shinola watches, leather goods & outlet styles",
         description: "Try code EXTRA20 at shinola.com checkout for 20% off eligible watches, leather bags, and seasonal outlet items.",
-        affiliate_url: "https://vert.si/ci1AjA",
+        affiliate_url: "https://litl.si/ci1AjA",
         is_verified: false,
         expiry_date: "2026-12-31"
       },
@@ -10401,7 +10401,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "UP TO 60%",
         title: "Shinola Outlet: Up to 60% off watches, leather goods & accessories",
         description: "Save up to 60% on select prior-season Shinola watches, leather bags, and accessories directly in the official Outlet (no code needed).",
-        affiliate_url: "https://vert.si/ci1AjA",
+        affiliate_url: "https://litl.si/ci1AjA",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
@@ -10411,7 +10411,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "15% OFF",
         title: "15% off for Military personnel via ID.me verification",
         description: "Verify your Military ID with ID.me directly at shinola.com checkout to receive 15% off eligible orders (excludes gift cards).",
-        affiliate_url: "https://vert.si/ci1AjA",
+        affiliate_url: "https://litl.si/ci1AjA",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
@@ -10421,7 +10421,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "HOLIDAY DEALS",
         title: "Holiday Gift Guide & Dec 21 2-Day shipping cutoff for Dec 24",
         description: "Explore Shinola's Holiday Gift Guide with extended holiday returns through Jan 15, 2027 and 2-day delivery by Dec 24 when ordered by Dec 21.",
-        affiliate_url: "https://vert.si/ci1AjA",
+        affiliate_url: "https://litl.si/ci1AjA",
         is_verified: true,
         expiry_date: "2026-12-24"
       },
@@ -10431,7 +10431,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "FREE SHIPPING",
         title: "Complimentary US shipping on all watches & orders $125+",
         description: "Enjoy free standard UPS shipping on every Shinola watch order and on all US orders over $125, plus free returns on $125+ orders.",
-        affiliate_url: "https://vert.si/ci1AjA",
+        affiliate_url: "https://litl.si/ci1AjA",
         is_verified: true,
         expiry_date: "2026-12-31"
       }
