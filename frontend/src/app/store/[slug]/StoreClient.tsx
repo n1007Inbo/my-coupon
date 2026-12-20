@@ -138,7 +138,7 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
   };
 
   const bannerLogo = !bannerLogoError ? store.logo : null;
-  const brandSeo = getBrandSeoData(store.slug);
+  const brandSeo = getBrandSeoData(store.slug || "");
 
   const faqList =
     brandSeo?.faqs && brandSeo.faqs.length > 0
