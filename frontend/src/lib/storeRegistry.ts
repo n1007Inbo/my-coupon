@@ -1903,6 +1903,26 @@ export const STORE_REGISTRY: RegistryStore[] = [
     description: "Electric bike hitch racks, trike carriers, off-road e-bikes, and heavy-duty transport accessories with up to 60% off seasonal deals and free US shipping over $99.",
     coupons: [
       {
+        id: "yeb-code-1",
+        code: "YOUNG15",
+        discount: "$15 OFF",
+        title: "$15 off sitewide promo code (verified working at checkout)",
+        description: "Apply verified code YOUNG15 at checkout for an instant $15 off your Young Electric Bikes rack or accessory order.",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=80840655&linkaffid=96610225",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "yeb-code-2",
+        code: "SPIN15",
+        discount: "$15 OFF",
+        title: "$15 off Young Electric Bikes promo code (verified working)",
+        description: "Use verified code SPIN15 in the Young Electric Bikes checkout to save $15 on your order.",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=80840655&linkaffid=96610225",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
         id: "yeb-deal-1",
         code: "",
         discount: "60% OFF",
