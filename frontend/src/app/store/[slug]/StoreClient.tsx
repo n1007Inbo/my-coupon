@@ -352,7 +352,9 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
                       {coupon.title || `${coupon.discount} at ${store.name}`}
                     </h2>
                     {coupon.description && (
-                      <p className={storeStyles.offerDesc}>{coupon.description}</p>
+                      <p className={storeStyles.offerDesc} title={coupon.description}>
+                        {coupon.description}
+                      </p>
                     )}
                   </div>
                 </div>
