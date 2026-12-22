@@ -9753,7 +9753,7 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
     "category": "Powerbanks, Ladegeräte & Anker SOLIX",
     "h1": "Anker Rabattcode, Gutscheine & Weihnachts-Sale (Dezember 2026)",
     "metaTitle": "Bis zu 50% Anker Rabattcode & Gutscheine DE (Dez 2026)",
-    "metaDescription": "Spare bis zu 50% im Anker DE Weihnachts-Sale, nutze den Code XMASNURHEUTE für 3% Extra-Rabatt oder sichere dir 15% Studentenrabatt.",
+    "metaDescription": "Spare bis zu 50% im Anker DE Weihnachts-Sale, bis zu 25% auf Anker SOLIX Sets oder sichere dir 15% Studentenrabatt.",
     "keywords": [
       "anker rabattcode",
       "anker gutschein",
@@ -9765,11 +9765,11 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
     "reviewCount": 2140,
     "overview": [
       "Anker Deutschland (anker.com/de) bietet führende Ladetechnik, Powerbanks, Soundcore-Audio und Anker SOLIX Balkonkraftwerke mit Solarspeichern.",
-      "Im Dezember 2026 sparen Käufer bis zu 50% im Anker Weihnachts- & SOLIX Winter-Sale (bis 27.12.2026), zusätzlich 3% mit Code XMASNURHEUTE an Aktionstagen sowie 15% über den Studentenrabatt."
+      "Im Dezember 2026 sparen Käufer bis zu 50% im Anker Weihnachts-Sale (bis 27.12.2026), bis zu 25% bei Anker SOLIX sowie 15% über den Studentenrabatt."
     ],
     "savingsTips": [
       "Weihnachts- & SOLIX Sale: Bis zum 27. Dezember 2026 bis zu 50% auf Balkonkraftwerke, Powerbanks und Ladegeräte sichern.",
-      "Extra-Code XMASNURHEUTE: An den Aktionstagen (21., 24. & 25. Dezember) für 3% Zusatzrabatt anwenden.",
+      "Newsletter & Freunde werben: Über den Anker DE Newsletter und das Empfehlungsprogramm zusätzliche Rabatte sichern.",
       "15% Studentenrabatt: Über Student Beans verifizieren und einen persönlichen 15%-Code erhalten."
     ],
     "howToApply": [
@@ -9792,7 +9792,7 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
     "faqs": [
       {
         "question": "Welcher Anker DE Rabattcode funktioniert im Dezember 2026?",
-        "answer": "An Aktionstagen (21., 24. & 25. Dez. 2026) gilt der Code XMASNURHEUTE für 3% Extra-Rabatt; zusätzlich gibt es bis zu 50% im Weihnachts-Sale und 15% Studentenrabatt."
+        "answer": "Im Dezember 2026 bietet Anker DE bis zu 50% im Weihnachts-Sale, bis zu 25% auf Anker SOLIX sowie 15% Studentenrabatt über Student Beans."
       },
       {
         "question": "Wie lange läuft der Anker SOLIX Weihnachts-Sale?",
