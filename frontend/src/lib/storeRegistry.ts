@@ -7849,57 +7849,87 @@ export const STORE_REGISTRY: RegistryStore[] = [
     website: "https://neosabers.com/?ref=METHEWDIPPY",
     affiliate_url: "https://neosabers.com/?ref=METHEWDIPPY",
     country: "GLOBAL",
-    description: "Custom Xenopixel & Neopixel combat dueling lightsabers with smooth-swing sound fonts.",
+    description: "Custom Xenopixel & Neopixel combat dueling lightsabers. Save up to 65% during the Christmas Sale plus extra savings with code METHEWDIPPY.",
     coupons: [
       {
         id: "neosabers-deal-1",
         code: "METHEWDIPPY",
-        discount: "15% OFF",
-        title: "15% off sitewide on all Neosabers favorites",
-        description: "Apply verified code METHEWDIPPY at checkout for 15% off bestselling lightsabers and new arrivals.",
+        discount: "20% OFF",
+        title: "20% off Neosabers promo code & saber bundles",
+        description: "Apply verified code METHEWDIPPY at checkout for 20% off eligible Neosabers bundles and packs.",
         affiliate_url: "https://neosabers.com/?ref=METHEWDIPPY",
         is_verified: true,
-        expiry_date: "2026-12-31"
+        expiry_date: "2027-01-13"
       },
       {
         id: "neosabers-deal-2",
         code: "METHEWDIPPY",
-        discount: "20% OFF",
-        title: "20% off collection bundles & multi-item packs",
-        description: "Save up to 20% on Neosabers bundles and gift packs using verified code METHEWDIPPY.",
+        discount: "15% OFF",
+        title: "15% off discount code sitewide",
+        description: "Use verified code METHEWDIPPY at checkout for 15% off bestselling Xenopixel & Neopixel sabers.",
         affiliate_url: "https://neosabers.com/?ref=METHEWDIPPY",
         is_verified: true,
-        expiry_date: "2026-12-31"
+        expiry_date: "2027-01-14"
       },
       {
         id: "neosabers-deal-3",
-        code: "METHEWDIPPY",
-        discount: "10% OFF",
-        title: "10% off your first Neosabers purchase",
-        description: "Get an instant 10% discount on your order with verified code METHEWDIPPY.",
+        code: "",
+        discount: "65% OFF",
+        title: "Up to 65% off - Christmas & XMAS Sale",
+        description: "Shop the Neosabers XMAS Sale for up to 65% off select combat and replica lightsabers.",
         affiliate_url: "https://neosabers.com/?ref=METHEWDIPPY",
         is_verified: true,
-        expiry_date: "2026-12-31"
+        expiry_date: "2027-01-16"
       },
       {
         id: "neosabers-deal-4",
         code: "",
-        discount: "UP TO 40%",
-        title: "Up to 40% off seasonal markdowns & flash offers",
-        description: "Explore discounted outlet sabers and limited-time seasonal savings with no code required.",
+        discount: "45% OFF",
+        title: "45% off The Mandalorian & Grogu items",
+        description: "Save 45% automatically on Mandalorian & Grogu inspired sabers and collectibles.",
         affiliate_url: "https://neosabers.com/?ref=METHEWDIPPY",
         is_verified: true,
-        expiry_date: "2026-12-31"
+        expiry_date: "2027-01-11"
       },
       {
         id: "neosabers-deal-5",
         code: "",
-        discount: "FREE SHIPPING",
-        title: "Free tracked delivery on qualifying orders over $50",
-        description: "Enjoy free tracked standard shipping with a 30-day money-back satisfaction guarantee.",
+        discount: "30% OFF",
+        title: "30% off Neopixel & replica sabers",
+        description: "Save 30% on smooth-swing Neopixel and replica hilts while holiday stock lasts.",
         affiliate_url: "https://neosabers.com/?ref=METHEWDIPPY",
         is_verified: true,
-        expiry_date: "2026-12-31"
+        expiry_date: "2027-01-16"
+      },
+      {
+        id: "neosabers-deal-6",
+        code: "",
+        discount: "$100 OFF",
+        title: "$100 off Crystal Lightsaber collection",
+        description: "Get $100 off exposed-crystal chamber lightsabers directly on neosabers.com.",
+        affiliate_url: "https://neosabers.com/?ref=METHEWDIPPY",
+        is_verified: true,
+        expiry_date: "2027-01-16"
+      },
+      {
+        id: "neosabers-deal-7",
+        code: "",
+        discount: "5 FREE GIFTS",
+        title: "5 Free gifts on qualifying saber orders",
+        description: "Unlock up to 5 free bonus gifts with your Neosabers order automatically.",
+        affiliate_url: "https://neosabers.com/?ref=METHEWDIPPY",
+        is_verified: true,
+        expiry_date: "2027-01-15"
+      },
+      {
+        id: "neosabers-deal-8",
+        code: "",
+        discount: "FREE SHIPPING",
+        title: "Free tracked shipping on orders over $50",
+        description: "Enjoy free tracked delivery with a 30-day money-back satisfaction guarantee.",
+        affiliate_url: "https://neosabers.com/?ref=METHEWDIPPY",
+        is_verified: true,
+        expiry_date: "2027-01-14"
       }
     ]
   },
