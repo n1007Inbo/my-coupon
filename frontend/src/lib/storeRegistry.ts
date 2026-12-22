@@ -7845,7 +7845,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
     name: "Neosabers",
     slug: "neosabers",
     aliases: ["neosabers-us", "neo-sabers", "neosabers-coupons", "neosabers-discount", "neosabers-promo"],
-    logo: "/logos/neosabers.svg",
+    logo: "/logos/neosabers.png",
     website: "https://neosabers.com/?ref=METHEWDIPPY",
     affiliate_url: "https://neosabers.com/?ref=METHEWDIPPY",
     country: "GLOBAL",
