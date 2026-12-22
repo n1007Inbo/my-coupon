@@ -9741,6 +9741,64 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
         "answer": "Yes, Shinola offers complimentary standard US shipping on all watches and on all orders of $125 or more."
       }
     ]
+  },
+  "anker-de": {
+    "slug": "anker-de",
+    "aliases": [
+      "anker",
+      "anker-deutschland",
+      "anker-germany"
+    ],
+    "brandName": "Anker DE",
+    "category": "Powerbanks, Ladegeräte & Anker SOLIX",
+    "h1": "Anker Rabattcode, Gutscheine & Weihnachts-Sale (Dezember 2026)",
+    "metaTitle": "Bis zu 50% Anker Rabattcode & Gutscheine DE (Dez 2026)",
+    "metaDescription": "Spare bis zu 50% im Anker DE Weihnachts-Sale, nutze den Code XMASNURHEUTE für 3% Extra-Rabatt oder sichere dir 15% Studentenrabatt.",
+    "keywords": [
+      "anker rabattcode",
+      "anker gutschein",
+      "anker gutscheincode",
+      "anker angebote",
+      "anker discount code"
+    ],
+    "ratingValue": 4.92,
+    "reviewCount": 2140,
+    "overview": [
+      "Anker Deutschland (anker.com/de) bietet führende Ladetechnik, Powerbanks, Soundcore-Audio und Anker SOLIX Balkonkraftwerke mit Solarspeichern.",
+      "Im Dezember 2026 sparen Käufer bis zu 50% im Anker Weihnachts- & SOLIX Winter-Sale (bis 27.12.2026), zusätzlich 3% mit Code XMASNURHEUTE an Aktionstagen sowie 15% über den Studentenrabatt."
+    ],
+    "savingsTips": [
+      "Weihnachts- & SOLIX Sale: Bis zum 27. Dezember 2026 bis zu 50% auf Balkonkraftwerke, Powerbanks und Ladegeräte sichern.",
+      "Extra-Code XMASNURHEUTE: An den Aktionstagen (21., 24. & 25. Dezember) für 3% Zusatzrabatt anwenden.",
+      "15% Studentenrabatt: Über Student Beans verifizieren und einen persönlichen 15%-Code erhalten."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Anker DE Gutschein auswählen",
+        "description": "Klicke oben auf 'Get Code' oder 'Get Deal', um den Rabattcode zu kopieren und anker.com/de zu öffnen."
+      },
+      {
+        "step": 2,
+        "title": "Produkte in den Warenkorb legen",
+        "description": "Wähle Powerbank, Ladegerät oder Anker SOLIX Set und gehe zur Kasse."
+      },
+      {
+        "step": 3,
+        "title": "Gutscheincode eingeben",
+        "description": "Füge den Code im Feld 'Rabattcode' bzw. 'Gutscheincode' ein und klicke auf Anwenden."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Welcher Anker DE Rabattcode funktioniert im Dezember 2026?",
+        "answer": "An Aktionstagen (21., 24. & 25. Dez. 2026) gilt der Code XMASNURHEUTE für 3% Extra-Rabatt; zusätzlich gibt es bis zu 50% im Weihnachts-Sale und 15% Studentenrabatt."
+      },
+      {
+        "question": "Wie lange läuft der Anker SOLIX Weihnachts-Sale?",
+        "answer": "Der Anker Weihnachts- & SOLIX Winter-Sale mit bis zu 50% Rabatt läuft bis zum 27. Dezember 2026."
+      }
+    ]
   }
 };
 

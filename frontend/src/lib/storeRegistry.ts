@@ -10471,6 +10471,71 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2026-12-31"
       }
     ]
+  },
+
+  // ANKER DEUTSCHLAND (Powerbanks, Chargers, SOLIX & Smart Tech)
+  {
+    id: 638,
+    name: "Anker DE",
+    slug: "anker-de",
+    aliases: ["anker", "anker-deutschland", "anker-germany", "anker-de-rabatt"],
+    logo: "/logos/anker-de.png",
+    website: "https://litl.si/noimf-",
+    affiliate_url: "https://litl.si/noimf-",
+    country: "DE",
+    description: "Offizieller Anker Deutschland Online-Shop für Powerbanks, Ladegeräte und Anker SOLIX Balkonkraftwerke. Bis zu 50% Rabatt im Weihnachts-Sale plus aktuelle Gutscheincodes.",
+    coupons: [
+      {
+        id: "anker-de-code-1",
+        code: "XMASNURHEUTE",
+        discount: "EXTRA 3%",
+        title: "Extra 3% Rabattcode im Anker Weihnachts-Sale",
+        description: "Gutscheincode XMASNURHEUTE an Aktionstagen (21., 24. & 25. Dez.) im Warenkorb für 3% Extra-Rabatt einlösen.",
+        affiliate_url: "https://litl.si/noimf-",
+        is_verified: true,
+        expiry_date: "2026-12-27"
+      },
+      {
+        id: "anker-de-deal-2",
+        code: "",
+        discount: "BIS ZU 50%",
+        title: "Anker Weihnachts- & SOLIX Winter-Sale: Bis zu 50% Rabatt",
+        description: "Bis 27.12.2026 bis zu 50% auf Anker SOLIX Balkonkraftwerke, Powerbanks und Ladegeräte sparen.",
+        affiliate_url: "https://litl.si/noimf-",
+        is_verified: true,
+        expiry_date: "2026-12-27"
+      },
+      {
+        id: "anker-de-deal-3",
+        code: "",
+        discount: "15% RABATT",
+        title: "15% Studentenrabatt über Student Beans bei Anker DE",
+        description: "Studierendenstatus verifizieren und 15% Rabattcode für das offizielle Anker Sortiment erhalten.",
+        affiliate_url: "https://litl.si/noimf-",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "anker-de-deal-4",
+        code: "",
+        discount: "10% RABATT",
+        title: "10% Rabatt über das Anker Freunde-werben-Programm",
+        description: "Freunde einladen und 10% Gutschein auf berechtigte Bestellungen im deutschen Anker Store sichern.",
+        affiliate_url: "https://litl.si/noimf-",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "anker-de-deal-5",
+        code: "",
+        discount: "BLITZ-DEALS",
+        title: "Tägliche Anker Blitz-Deals & Newsletter-Anmeldebonus",
+        description: "24h-Blitzangebote auf Ladegeräte & Audio sowie Extra-Prozente über den Anker DE Newsletter.",
+        affiliate_url: "https://litl.si/noimf-",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      }
+    ]
   }
 ];
 
