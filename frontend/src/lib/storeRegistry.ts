@@ -7856,7 +7856,8 @@ export const STORE_REGISTRY: RegistryStore[] = [
         code: "METHEWDIPPY",
         discount: "15% OFF",
         title: "15% off sitewide on all Neosabers favorites",
-        description: "Apply verified code NEOSABE15 at checkout to enjoy 15% off bestselling products and new arrivals.",
+        description: "Apply verified code METHEWDIPPY at checkout for 15% off bestselling lightsabers and new arrivals.",
+        affiliate_url: "https://neosabers.com/?ref=METHEWDIPPY",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
@@ -7865,7 +7866,8 @@ export const STORE_REGISTRY: RegistryStore[] = [
         code: "METHEWDIPPY",
         discount: "20% OFF",
         title: "20% off collection bundles & multi-item packs",
-        description: "Save 20% when purchasing curated bundles, gift packs, and seasonal essentials with code VIP20.",
+        description: "Save up to 20% on Neosabers bundles and gift packs using verified code METHEWDIPPY.",
+        affiliate_url: "https://neosabers.com/?ref=METHEWDIPPY",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
@@ -7873,26 +7875,29 @@ export const STORE_REGISTRY: RegistryStore[] = [
         id: "neosabers-deal-3",
         code: "METHEWDIPPY",
         discount: "10% OFF",
-        title: "10% off your first purchase with newsletter",
-        description: "First-time shoppers receive an instant 10% discount on their entire cart using promo code WELCOME10.",
+        title: "10% off your first Neosabers purchase",
+        description: "Get an instant 10% discount on your order with verified code METHEWDIPPY.",
+        affiliate_url: "https://neosabers.com/?ref=METHEWDIPPY",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
       {
         id: "neosabers-deal-4",
-        code: "METHEWDIPPY",
-        discount: "UP TO 40% OFF",
+        code: "",
+        discount: "UP TO 40%",
         title: "Up to 40% off seasonal markdowns & flash offers",
-        description: "Explore discounted outlet items, limited-time promos, and special seasonal savings with no code required.",
+        description: "Explore discounted outlet sabers and limited-time seasonal savings with no code required.",
+        affiliate_url: "https://neosabers.com/?ref=METHEWDIPPY",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
       {
         id: "neosabers-deal-5",
-        code: "METHEWDIPPY",
+        code: "",
         discount: "FREE SHIPPING",
         title: "Free tracked delivery on qualifying orders over $50",
-        description: "Receive 100% free tracked standard shipping with 30-day money-back satisfaction guarantee.",
+        description: "Enjoy free tracked standard shipping with a 30-day money-back satisfaction guarantee.",
+        affiliate_url: "https://neosabers.com/?ref=METHEWDIPPY",
         is_verified: true,
         expiry_date: "2026-12-31"
       }
