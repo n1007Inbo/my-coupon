@@ -9799,6 +9799,64 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
         "answer": "Der Anker Weihnachts- & SOLIX Winter-Sale mit bis zu 50% Rabatt läuft bis zum 27. Dezember 2026."
       }
     ]
+  },
+  "kilgour-md": {
+    "slug": "kilgour-md",
+    "aliases": [
+      "kilgourmd",
+      "kilgour-md-us",
+      "kilgour"
+    ],
+    "brandName": "Kilgour MD",
+    "category": "Scalp Health & Dermatologist Hair Care",
+    "h1": "Kilgour MD Discount Codes, Promo Codes & Deals (2026)",
+    "metaTitle": "10% - 30% Off Kilgour MD Discount Codes & Bundles (Dec 2026)",
+    "metaDescription": "Save 10% with Kilgour MD promo code TAKE10OFF, get 15% off with Subscribe & Save, and save up to 30% on The Prevention & Treatment bundles.",
+    "keywords": [
+      "kilgour md discount code",
+      "kilgourmd discount code",
+      "kilgour md coupon code",
+      "kilgour md promo code",
+      "kilgourmd coupon"
+    ],
+    "ratingValue": 4.89,
+    "reviewCount": 1420,
+    "overview": [
+      "Kilgour MD creates dermatologist-formulated scalp health serums—The Prevention and The Treatment—designed to support scalp vitality and thicker-looking hair.",
+      "Shoppers can save 10% with promo code TAKE10OFF, unlock 15% off via Subscribe & Save auto-delivery, or bundle The Complete System for up to 30% off."
+    ],
+    "savingsTips": [
+      "Promo Code TAKE10OFF: Apply at checkout for 10% off eligible Kilgour MD serums.",
+      "Subscribe & Save: Choose auto-delivery on The Prevention or The Treatment for 15% ongoing savings.",
+      "System Bundles: Pair both serums in The Complete System for up to 30% bundle savings."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select a Kilgour MD Offer",
+        "description": "Click 'Get Code' or 'Get Deal' above to copy your code and open kilgourmd.com."
+      },
+      {
+        "step": 2,
+        "title": "Choose Your Serum or System",
+        "description": "Select The Prevention, The Treatment, or The Complete System and add to cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Paste your promo code into the discount box at checkout to apply instant savings."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Kilgour MD discount code right now?",
+        "answer": "Use code TAKE10OFF for 10% off, or choose Subscribe & Save for 15% off and up to 30% off on System bundles."
+      },
+      {
+        "question": "Does Kilgour MD offer a subscription discount?",
+        "answer": "Yes, Subscribe & Save auto-delivery saves up to 15% on The Prevention and The Treatment serums."
+      }
+    ]
   }
 };
 

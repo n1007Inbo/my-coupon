@@ -10536,5 +10536,60 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2026-12-31"
       }
     ]
+  },
+
+  // KILGOUR MD (Scalp Care, Hair Prevention & Treatment Serums)
+  {
+    id: 639,
+    name: "Kilgour MD",
+    slug: "kilgour-md",
+    aliases: ["kilgourmd", "kilgour-md-us", "kilgour"],
+    logo: "/logos/kilgour-md.png",
+    website: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
+    affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
+    country: "US",
+    description: "Dermatologist-developed scalp and hair health system featuring The Prevention and The Treatment serums. Save 10% to 30% on bundles, subscriptions, and verified promo offers.",
+    coupons: [
+      {
+        id: "kilgour-code-1",
+        code: "TAKE10OFF",
+        discount: "10% OFF",
+        title: "10% off Kilgour MD sitewide promo code",
+        description: "Apply code TAKE10OFF at kilgourmd.com checkout for 10% off eligible scalp serums and bundles.",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "kilgour-deal-2",
+        code: "",
+        discount: "15% OFF",
+        title: "15% off with Subscribe & Save auto-delivery",
+        description: "Save up to 15% automatically when subscribing to monthly deliveries of The Prevention or The Treatment.",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "kilgour-deal-3",
+        code: "",
+        discount: "UP TO 30%",
+        title: "Up to 30% off Kilgour MD System bundles & seasonal offers",
+        description: "Save on The Complete System (Prevention + Treatment) bundles directly on kilgourmd.com.",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "kilgour-deal-4",
+        code: "",
+        discount: "10% OFF",
+        title: "10% - 15% off your first order with email & SMS signup",
+        description: "Sign up on kilgourmd.com to receive a welcome discount code for your first scalp care order.",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      }
+    ]
   }
 ];
