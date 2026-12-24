@@ -9915,6 +9915,53 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
         "answer": "Yes, TuxMat provides free shipping across the US and Canada on qualifying orders."
       }
     ]
+  },
+  "deerrun": {
+    "slug": "deerrun",
+    "aliases": [
+      "deer-run",
+      "deerrun-us",
+      "deerruntreadmill"
+    ],
+    "brandName": "DeerRun",
+    "country": "US",
+    "h1": "DeerRun Discount Codes, Promo Codes & Walking Pad Deals (2026)",
+    "metaTitle": "15% Off & $15-$40 Off DeerRun Discount Codes (2026)",
+    "metaDescription": "Save $15 to $40 or up to 15% on DeerRun walking pads and folding treadmills with verified promo codes MER15, TPDDEERRUN12, and free US shipping.",
+    "keywords": [
+      "deerrun discount code",
+      "deerrun coupon code",
+      "deerrun promo code",
+      "deer run coupon",
+      "deerrun treadmill sale"
+    ],
+    "aboutParagraphs": [
+      "DeerRun designs quiet, compact under-desk walking pads and folding treadmills integrated with the PitPat fitness app for home and office workouts."
+    ],
+    "savingTips": [
+      "Auto-Applied & Verified Codes: Try MER15 for $15 off or TPDDEERRUN12 for 12% off select DeerRun treadmills.",
+      "Free US Shipping: DeerRun offers free shipping across the United States on walking pads and treadmills."
+    ],
+    "howToSteps": [
+      {
+        "title": "Select a DeerRun Offer",
+        "description": "Click 'Get Coupon' or 'Get Deal' above to copy your code and open deerruntreadmill.com."
+      },
+      {
+        "title": "Apply at Checkout",
+        "description": "Paste the promo code at checkout to activate instant savings."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best DeerRun discount code?",
+        "answer": "Top DeerRun offers include $15 off with code MER15, 12% off with TPDDEERRUN12, and up to 15% off select models."
+      },
+      {
+        "question": "Does DeerRun offer free shipping?",
+        "answer": "Yes, DeerRun offers free shipping within the United States on qualifying orders."
+      }
+    ]
   }
 };
 
