@@ -10732,21 +10732,21 @@ export const STORE_REGISTRY: RegistryStore[] = [
     description: "Smart under-desk walking pads, folding treadmills, and PitPat app-connected home fitness equipment. Save $15 to $40+ or up to 15% with verified DeerRun promo codes.",
     coupons: [
       {
-        id: "deerrun-code-1",
-        code: "AUTO-APPLIED",
-        discount: "15% OFF",
-        title: "15% off DeerRun coupon code",
-        description: "Click Get Coupon to unlock 15% off eligible DeerRun walking pads and treadmills automatically at checkout.",
-        affiliate_url: "https://joyfitinc.pxf.io/0GoKdL",
-        is_verified: true,
-        expiry_date: "2026-12-31"
-      },
-      {
         id: "deerrun-code-2",
         code: "MER15",
         discount: "$15 OFF",
         title: "$15 off DeerRun walking pad & treadmill code",
         description: "Apply code MER15 at deerruntreadmill.com checkout for $15 off your order.",
+        affiliate_url: "https://joyfitinc.pxf.io/0GoKdL",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "deerrun-code-1",
+        code: "AUTO-APPLIED",
+        discount: "15% OFF",
+        title: "15% off DeerRun coupon code",
+        description: "Click Get Coupon to unlock 15% off eligible DeerRun walking pads and treadmills automatically at checkout.",
         affiliate_url: "https://joyfitinc.pxf.io/0GoKdL",
         is_verified: true,
         expiry_date: "2026-12-31"
