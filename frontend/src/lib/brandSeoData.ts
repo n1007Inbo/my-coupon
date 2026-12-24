@@ -9811,7 +9811,7 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
     "category": "Scalp Health & Dermatologist Hair Care",
     "h1": "Kilgour MD Discount Codes, Promo Codes & Deals (2026)",
     "metaTitle": "10% - 30% Off Kilgour MD Discount Codes & Bundles (Dec 2026)",
-    "metaDescription": "Save 10% with Kilgour MD promo code TAKE10OFF, get 15% off with Subscribe & Save, and save up to 30% on The Prevention & Treatment bundles.",
+    "metaDescription": "Save 10% with Kilgour MD promo code WELCOME10, get 15% off with Subscribe & Save, and save up to 30% on The Prevention & Treatment bundles.",
     "keywords": [
       "kilgour md discount code",
       "kilgourmd discount code",
@@ -9823,10 +9823,10 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
     "reviewCount": 1420,
     "overview": [
       "Kilgour MD creates dermatologist-formulated scalp health serums—The Prevention and The Treatment—designed to support scalp vitality and thicker-looking hair.",
-      "Shoppers can save 10% with promo code TAKE10OFF, unlock 15% off via Subscribe & Save auto-delivery, or bundle The Complete System for up to 30% off."
+      "Shoppers can save 10% with promo code WELCOME10, unlock 15% off via Subscribe & Save auto-delivery, or bundle The Complete System for up to 30% off."
     ],
     "savingsTips": [
-      "Promo Code TAKE10OFF: Apply at checkout for 10% off eligible Kilgour MD serums.",
+      "Promo Code WELCOME10: Apply at checkout for 10% off eligible Kilgour MD serums.",
       "Subscribe & Save: Choose auto-delivery on The Prevention or The Treatment for 15% ongoing savings.",
       "System Bundles: Pair both serums in The Complete System for up to 30% bundle savings."
     ],
@@ -9850,7 +9850,7 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
     "faqs": [
       {
         "question": "What is the best Kilgour MD discount code right now?",
-        "answer": "Use code TAKE10OFF for 10% off, or choose Subscribe & Save for 15% off and up to 30% off on System bundles."
+        "answer": "Use code WELCOME10 for 10% off, or choose Subscribe & Save for 15% off and up to 30% off on System bundles."
       },
       {
         "question": "Does Kilgour MD offer a subscription discount?",

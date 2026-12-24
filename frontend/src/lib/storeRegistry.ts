@@ -10552,10 +10552,10 @@ export const STORE_REGISTRY: RegistryStore[] = [
     coupons: [
       {
         id: "kilgour-code-1",
-        code: "TAKE10OFF",
+        code: "WELCOME10",
         discount: "10% OFF",
         title: "10% off Kilgour MD sitewide promo code",
-        description: "Apply code TAKE10OFF at kilgourmd.com checkout for 10% off eligible scalp serums and bundles.",
+        description: "Apply code WELCOME10 at kilgourmd.com checkout for 10% off eligible scalp serums and bundles.",
         affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
         is_verified: true,
         expiry_date: "2026-12-31"
