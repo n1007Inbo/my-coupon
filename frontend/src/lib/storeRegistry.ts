@@ -10645,24 +10645,24 @@ export const STORE_REGISTRY: RegistryStore[] = [
     website: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
     affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
     country: "US",
-    description: "Dermatologist-developed scalp and hair health system featuring The Prevention and The Treatment serums. Save 10% to 30% on bundles, subscriptions, and verified promo offers.",
+    description: "Dermatologist-developed scalp and hair health system featuring The Prevention, The Treatment, and scalp serums. Save 10% to 38% on 3-month supplies, shampoo & conditioner, and verified promo offers.",
     coupons: [
       {
         id: "kilgour-code-1",
-        code: "WELCOME10",
-        discount: "10% OFF",
-        title: "10% off Kilgour MD sitewide promo code",
-        description: "Apply code WELCOME10 at kilgourmd.com checkout for 10% off eligible scalp serums and bundles.",
+        code: "AUTO-APPLIED",
+        discount: "20% OFF",
+        title: "20% off coupon code",
+        description: "Click Get Coupon to unlock 20% off eligible Kilgour MD scalp care orders automatically at checkout.",
         affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
       {
-        id: "kilgour-deal-2",
-        code: "",
-        discount: "15% OFF",
-        title: "15% off with Subscribe & Save auto-delivery",
-        description: "Save up to 15% automatically when subscribing to monthly deliveries of The Prevention or The Treatment.",
+        id: "kilgour-code-2",
+        code: "WELCOME10",
+        discount: "10% OFF",
+        title: "10% off discount code",
+        description: "Apply verified code WELCOME10 at kilgourmd.com checkout for 10% off eligible scalp serums and bundles.",
         affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
         is_verified: true,
         expiry_date: "2026-12-31"
@@ -10670,9 +10670,9 @@ export const STORE_REGISTRY: RegistryStore[] = [
       {
         id: "kilgour-deal-3",
         code: "",
-        discount: "UP TO 30%",
-        title: "Up to 30% off Kilgour MD System bundles & seasonal offers",
-        description: "Save on The Complete System (Prevention + Treatment) bundles directly on kilgourmd.com.",
+        discount: "FREE SHIPPING",
+        title: "Free shipping on Kilgour MD orders",
+        description: "Enjoy free shipping on qualifying Kilgour MD scalp serum and hair care orders.",
         affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
         is_verified: true,
         expiry_date: "2026-12-31"
@@ -10680,9 +10680,39 @@ export const STORE_REGISTRY: RegistryStore[] = [
       {
         id: "kilgour-deal-4",
         code: "",
-        discount: "10% OFF",
-        title: "10% - 15% off your first order with email & SMS signup",
-        description: "Sign up on kilgourmd.com to receive a welcome discount code for your first scalp care order.",
+        discount: "38% OFF",
+        title: "38% off on 3 month supply",
+        description: "Save 38% when you choose a 3-month supply of The Prevention or The Treatment at kilgourmd.com.",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "kilgour-deal-5",
+        code: "",
+        discount: "16% OFF",
+        title: "16% off on shampoo & conditioner",
+        description: "Get 16% off Kilgour MD Density Shampoo & Conditioner sets directly at kilgourmd.com.",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "kilgour-deal-6",
+        code: "",
+        discount: "28% OFF",
+        title: "28% off on scalp serums",
+        description: "Save 28% on dermatologist-developed Prevention and Treatment scalp serums.",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "kilgour-deal-7",
+        code: "",
+        discount: "38% OFF",
+        title: "38% off on newsletter sign-up",
+        description: "Sign up for the Kilgour MD newsletter to unlock up to 38% off your scalp care order.",
         affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
         is_verified: true,
         expiry_date: "2026-12-31"
