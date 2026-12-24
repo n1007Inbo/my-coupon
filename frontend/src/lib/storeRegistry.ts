@@ -10538,6 +10538,103 @@ export const STORE_REGISTRY: RegistryStore[] = [
     ]
   },
 
+  // TUXMAT (Custom-Fit Car Floor Mats & Cargo Liners)
+  {
+    id: 640,
+    name: "TuxMat",
+    slug: "tuxmat",
+    aliases: ["tuxmat-us", "tuxmats", "tux-mat"],
+    logo: "/logos/tuxmat.png",
+    website: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.tuxmat.com%2F&mid=41895",
+    affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.tuxmat.com%2F&mid=41895",
+    country: "US",
+    description: "Ultimate coverage custom-fit all-weather car floor mats and cargo liners with maximum interior protection, military discounts, and free shipping.",
+    coupons: [
+      {
+        id: "tuxmat-code-1",
+        code: "AUTO-APPLIED",
+        discount: "15% OFF",
+        title: "15% off coupon code",
+        description: "Click Get Coupon to unlock 15% off eligible TuxMat custom-fit floor mats automatically at checkout.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.tuxmat.com%2F&mid=41895",
+        is_verified: true,
+        is_auto_applied: true,
+        expiry_date: "2027-01-31"
+      },
+      {
+        id: "tuxmat-code-2",
+        code: "AUTO-APPLIED",
+        discount: "10% OFF",
+        title: "10% off discount code sitewide",
+        description: "Click Get Coupon to activate 10% off sitewide on TuxMat floor mats and cargo liners.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.tuxmat.com%2F&mid=41895",
+        is_verified: true,
+        is_auto_applied: true,
+        expiry_date: "2027-01-31"
+      },
+      {
+        id: "tuxmat-deal-3",
+        code: "",
+        discount: "30% OFF",
+        title: "30% off on custom-fit floor mats",
+        description: "Save up to 30% on select custom-fit all-weather car floor mats directly at tuxmat.com.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.tuxmat.com%2F&mid=41895",
+        is_verified: true,
+        expiry_date: "2027-01-31"
+      },
+      {
+        id: "tuxmat-deal-4",
+        code: "",
+        discount: "25% OFF",
+        title: "25% off on rear-row floor mats",
+        description: "Get 25% off rear-row and 2nd/3rd-row floor mat sets for SUVs, sedans, and trucks.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.tuxmat.com%2F&mid=41895",
+        is_verified: true,
+        expiry_date: "2027-01-31"
+      },
+      {
+        id: "tuxmat-deal-5",
+        code: "",
+        discount: "22% OFF",
+        title: "22% off on cargo liners",
+        description: "Protect your trunk with 22% off custom-molded TuxMat cargo liners.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.tuxmat.com%2F&mid=41895",
+        is_verified: true,
+        expiry_date: "2027-01-31"
+      },
+      {
+        id: "tuxmat-deal-6",
+        code: "",
+        discount: "20% OFF",
+        title: "20% off for military, veterans & first responders",
+        description: "Verify military, veteran, or first responder status for 20% off your TuxMat order.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.tuxmat.com%2F&mid=41895",
+        is_verified: true,
+        expiry_date: "2027-01-31"
+      },
+      {
+        id: "tuxmat-deal-7",
+        code: "",
+        discount: "15% OFF",
+        title: "15% off on selected car mats",
+        description: "Save 15% on selected vehicle-specific TuxMat front and full-set car mats.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.tuxmat.com%2F&mid=41895",
+        is_verified: true,
+        expiry_date: "2027-01-31"
+      },
+      {
+        id: "tuxmat-deal-8",
+        code: "",
+        discount: "FREE SHIPPING",
+        title: "Free shipping on TuxMat orders",
+        description: "Enjoy free tracked shipping across the US and Canada on qualifying TuxMat orders.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.tuxmat.com%2F&mid=41895",
+        is_verified: true,
+        expiry_date: "2027-01-31"
+      }
+    ]
+  },
+
   // KILGOUR MD (Scalp Care, Hair Prevention & Treatment Serums)
   {
     id: 639,

@@ -323,6 +323,7 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
         <main className={storeStyles.cardsList}>
           {filteredCoupons.map((coupon, idx) => {
             const isDirectDeal = !coupon.code || coupon.code === "DEAL";
+            const isAutoCoupon = coupon.code === "AUTO-APPLIED";
             const { main: graphicMain, sub: graphicSub } = formatDiscountBadge(coupon.discount);
             const isCopied = copiedId === coupon.id;
             const isRevealed = Boolean(revealedIds[coupon.id] || isCopied);
@@ -367,10 +368,24 @@ export default function StoreClient({ store, coupons }: StoreClientProps) {
                       className={`${storeStyles.codeBtn} ${isRevealed ? storeStyles.codeBtnRevealed : ""}`}
                     >
                       <span className={storeStyles.codeBtnLabel}>
-                        {isCopied ? "Copied ✓" : isRevealed ? "Copy" : "Get Code"}
+                        {isAutoCoupon
+                          ? isRevealed
+                            ? "Auto Applied ✓"
+                            : "Get Coupon"
+                          : isCopied
+                          ? "Copied ✓"
+                          : isRevealed
+                          ? "Copy"
+                          : "Get Code"}
                       </span>
                       <span className={storeStyles.codeBtnMask}>
-                        {isRevealed ? coupon.code : maskCodePeek(coupon.code || "")}
+                        {isAutoCoupon
+                          ? isRevealed
+                            ? "AUTO-APPLIED"
+                            : "••••"
+                          : isRevealed
+                          ? coupon.code
+                          : maskCodePeek(coupon.code || "")}
                       </span>
                     </button>
                   ) : (

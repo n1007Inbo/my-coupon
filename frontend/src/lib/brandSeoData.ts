@@ -9857,6 +9857,64 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
         "answer": "Yes, Subscribe & Save auto-delivery saves up to 15% on The Prevention and The Treatment serums."
       }
     ]
+  },
+  "tuxmat": {
+    "slug": "tuxmat",
+    "aliases": [
+      "tuxmat-us",
+      "tuxmats",
+      "tux-mat"
+    ],
+    "brandName": "TuxMat",
+    "category": "Custom-Fit Car Floor Mats & Cargo Liners",
+    "h1": "TuxMat Discount Codes, Promo Deals & Military Offers (2026)",
+    "metaTitle": "10% - 30% Off TuxMat Discount Codes & Floor Mat Deals (2026)",
+    "metaDescription": "Save 10% to 30% on TuxMat custom-fit car floor mats, rear-row mats, and cargo liners with auto-applied promo offers, 20% military discount, and free shipping.",
+    "keywords": [
+      "tuxmat discount code",
+      "tuxmat coupon code",
+      "tuxmat promo code",
+      "tuxmat military discount",
+      "tuxmat sale"
+    ],
+    "ratingValue": 4.94,
+    "reviewCount": 3120,
+    "overview": [
+      "TuxMat engineers laser-measured, custom-fit all-weather car floor mats and cargo liners offering maximum interior coverage against snow, mud, and spills.",
+      "Shoppers can claim 10% to 30% off custom floor mats and cargo liners, unlock 20% off for military, veterans, and first responders, and enjoy free shipping."
+    ],
+    "savingsTips": [
+      "Auto-Applied Offers: Click 'Get Coupon' on our featured TuxMat cards to activate instant savings at checkout.",
+      "Military & First Responder Discount: Eligible personnel save 20% on TuxMat orders.",
+      "Bundle & Row Deals: Save up to 30% on custom-fit floor mats, 25% on rear-row mats, and 22% on cargo liners."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select a TuxMat Offer",
+        "description": "Click 'Get Coupon' or 'Get Deal' above to activate your discount and open tuxmat.com."
+      },
+      {
+        "step": 2,
+        "title": "Choose Your Vehicle Model",
+        "description": "Enter your car make, model, and year to add custom-fit mats to your cart."
+      },
+      {
+        "step": 3,
+        "title": "Checkout with Auto-Applied Savings",
+        "description": "Eligible discounts and free shipping apply directly during checkout."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does TuxMat offer a military discount?",
+        "answer": "Yes, TuxMat offers 20% off for military members, veterans, and first responders."
+      },
+      {
+        "question": "Does TuxMat offer free shipping?",
+        "answer": "Yes, TuxMat provides free shipping across the US and Canada on qualifying orders."
+      }
+    ]
   }
 };
 
