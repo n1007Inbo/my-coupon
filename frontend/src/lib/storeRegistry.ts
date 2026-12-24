@@ -10726,8 +10726,8 @@ export const STORE_REGISTRY: RegistryStore[] = [
     slug: "deerrun",
     aliases: ["deer-run", "deerrun-us", "deerruntreadmill"],
     logo: "/logos/deerrun.png",
-    website: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fdeerruntreadmill.com%2F&mid=28398",
-    affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fdeerruntreadmill.com%2F&mid=28398",
+    website: "https://joyfitinc.pxf.io/0GoKdL",
+    affiliate_url: "https://joyfitinc.pxf.io/0GoKdL",
     country: "US",
     description: "Smart under-desk walking pads, folding treadmills, and PitPat app-connected home fitness equipment. Save $15 to $40+ or up to 15% with verified DeerRun promo codes.",
     coupons: [
@@ -10737,7 +10737,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "15% OFF",
         title: "15% off DeerRun coupon code",
         description: "Click Get Coupon to unlock 15% off eligible DeerRun walking pads and treadmills automatically at checkout.",
-        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fdeerruntreadmill.com%2F&mid=28398",
+        affiliate_url: "https://joyfitinc.pxf.io/0GoKdL",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
@@ -10747,7 +10747,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "$15 OFF",
         title: "$15 off DeerRun walking pad & treadmill code",
         description: "Apply code MER15 at deerruntreadmill.com checkout for $15 off your order.",
-        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fdeerruntreadmill.com%2F&mid=28398",
+        affiliate_url: "https://joyfitinc.pxf.io/0GoKdL",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
@@ -10757,7 +10757,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "12% OFF",
         title: "12% off DeerRun discount code",
         description: "Use code TPDDEERRUN12 at checkout for 12% savings on select DeerRun treadmills.",
-        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fdeerruntreadmill.com%2F&mid=28398",
+        affiliate_url: "https://joyfitinc.pxf.io/0GoKdL",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
@@ -10767,7 +10767,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "15% OFF",
         title: "15% off select folding treadmills (Z10 Pro & more)",
         description: "Apply code MEMBER15 on eligible DeerRun folding treadmill models.",
-        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fdeerruntreadmill.com%2F&mid=28398",
+        affiliate_url: "https://joyfitinc.pxf.io/0GoKdL",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
@@ -10777,7 +10777,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "$40 OFF",
         title: "Save up to $40 on walking pads & seasonal bundles",
         description: "Shop DeerRun holiday & tiered deals directly at deerruntreadmill.com.",
-        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fdeerruntreadmill.com%2F&mid=28398",
+        affiliate_url: "https://joyfitinc.pxf.io/0GoKdL",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
@@ -10787,7 +10787,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         discount: "FREE SHIPPING",
         title: "Free US shipping on DeerRun orders",
         description: "Enjoy fast, free shipping across the United States on DeerRun walking pads and treadmills.",
-        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fdeerruntreadmill.com%2F&mid=28398",
+        affiliate_url: "https://joyfitinc.pxf.io/0GoKdL",
         is_verified: true,
         expiry_date: "2026-12-31"
       }
