@@ -10593,3 +10593,143 @@ export const STORE_REGISTRY: RegistryStore[] = [
     ]
   }
 ];
+
+/**
+ * Fast lookup map for all aliases and canonical slugs
+ */
+const ALIAS_LOOKUP: Record<string, RegistryStore> = {};
+STORE_REGISTRY.forEach(store => {
+  ALIAS_LOOKUP[store.slug.toLowerCase()] = store;
+  if (store.aliases) {
+    store.aliases.forEach(alias => {
+      ALIAS_LOOKUP[alias.toLowerCase()] = store;
+    });
+  }
+});
+
+/**
+ * Resolves any slug (canonical or alias) and returns populated Store & Coupon objects
+ */
+export function getRegisteredStore(requestedSlug: string): { store: Store; coupons: Coupon[] } | null {
+  const norm = requestedSlug.toLowerCase().trim();
+  const regStore = ALIAS_LOOKUP[norm];
+  if (!regStore) return null;
+
+  const logoUrl = regStore.logo || getLogoUrl(regStore.slug) || getLogoUrl(norm);
+
+  const populatedStore: Store = {
+    id: regStore.id,
+    name: regStore.name,
+    slug: requestedSlug, // Preserves the exact URL slug accessed
+    logo: logoUrl,
+    website: regStore.affiliate_url || regStore.website
+  };
+
+  const populatedCoupons: Coupon[] = regStore.coupons.map(c => {
+    const affiliate = c.affiliate_url || regStore.affiliate_url || regStore.website;
+    return {
+      id: c.id,
+      code: c.code || "",
+      discount: c.discount,
+      title: c.title,
+      description: c.description,
+      is_verified: c.is_verified,
+      expiry_date: c.expiry_date || "2026-12-31",
+      store: populatedStore,
+      storeSlug: requestedSlug,
+      affiliate_url: affiliate,
+      affiliate_link: affiliate,
+      affiliateLink: affiliate
+    };
+  });
+
+  return {
+    store: populatedStore,
+    coupons: populatedCoupons
+  };
+}
+
+/**
+ * Returns all slugs (canonical + aliases) for Next.js generateStaticParams
+ */
+export function getAllRegisteredSlugs(): string[] {
+  return Object.keys(ALIAS_LOOKUP);
+}
+
+/**
+ * Utility to register a new store dynamically or during runtime
+ */
+export function registerStore(config: RegistryStore): void {
+  STORE_REGISTRY.push(config);
+  ALIAS_LOOKUP[config.slug.toLowerCase()] = config;
+  if (config.aliases) {
+    config.aliases.forEach(alias => {
+      ALIAS_LOOKUP[alias.toLowerCase()] = config;
+    });
+  }
+}
+
+/**
+ * Checks if a normal search query (without --) matches any confidential campaign store
+ * in STORE_REGISTRY so it remains 100% hidden from public search & homepage.
+ */
+export function isSecretRegistryKeyword(rawQuery: string): boolean {
+  const clean = rawQuery.toLowerCase().trim().replace(/[^a-z0-9]/g, "");
+  if (clean.length < 2) return false;
+  return STORE_REGISTRY.some((reg) => {
+    const cleanName = reg.name.toLowerCase().replace(/[^a-z0-9]/g, "");
+    const cleanSlug = reg.slug.toLowerCase().replace(/[^a-z0-9]/g, "");
+    if (cleanName.includes(clean) || cleanSlug.includes(clean)) return true;
+    if (reg.aliases) {
+      return reg.aliases.some((a) => a.toLowerCase().replace(/[^a-z0-9]/g, "").includes(clean));
+    }
+    return false;
+  });
+}
+
+/**
+ * Searches all confidential stores in STORE_REGISTRY when the owner uses the `--` operator.
+ * Automatically supports all current and future stores added to STORE_REGISTRY.
+ */
+export function searchSecretRegistryStores(secretKey: string): Store[] {
+  const clean = secretKey.toLowerCase().trim().replace(/[^a-z0-9]/g, "");
+  if (!clean) return [];
+
+  const exactSlugMatch = ALIAS_LOOKUP[secretKey.toLowerCase().trim()];
+  const results: Store[] = [];
+  const seenSlugs = new Set<string>();
+
+  if (exactSlugMatch) {
+    seenSlugs.add(exactSlugMatch.slug);
+    results.push({
+      id: 999999,
+      name: exactSlugMatch.name,
+      slug: exactSlugMatch.slug,
+      logo: exactSlugMatch.logo || getLogoUrl(exactSlugMatch.slug),
+      website: `/store/${exactSlugMatch.slug}`,
+      affiliate_url: `/store/${exactSlugMatch.slug}`,
+    } as Store);
+  }
+
+  STORE_REGISTRY.forEach((reg) => {
+    if (seenSlugs.has(reg.slug)) return;
+    const cleanName = reg.name.toLowerCase().replace(/[^a-z0-9]/g, "");
+    const cleanSlug = reg.slug.toLowerCase().replace(/[^a-z0-9]/g, "");
+    const aliasMatch = reg.aliases?.some((a) =>
+      a.toLowerCase().replace(/[^a-z0-9]/g, "").includes(clean)
+    );
+    if (cleanName.includes(clean) || cleanSlug.includes(clean) || aliasMatch) {
+      seenSlugs.add(reg.slug);
+      results.push({
+        id: 999999,
+        name: reg.name,
+        slug: reg.slug,
+        logo: reg.logo || getLogoUrl(reg.slug),
+        website: `/store/${reg.slug}`,
+        affiliate_url: `/store/${reg.slug}`,
+      } as Store);
+    }
+  });
+
+  return results;
+}
