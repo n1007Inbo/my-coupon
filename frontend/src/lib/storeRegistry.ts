@@ -10792,6 +10792,70 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2026-12-31"
       }
     ]
+  },
+  // NATURNEST (Hard-Shell & Soft-Shell Rooftop Tents & Overlanding Gear)
+  {
+    id: 642,
+    name: "Naturnest",
+    slug: "naturnest",
+    aliases: ["naturnest-us", "naturnest-rooftop-tents", "skylinecamp"],
+    logo: "/logos/naturnest.png",
+    website: "https://skylinecamplimited.pxf.io/YV6PQe",
+    affiliate_url: "https://skylinecamplimited.pxf.io/YV6PQe",
+    country: "US",
+    description: "Hard-shell and soft-shell rooftop tents, Orion, Sirius, and Polaris overlanding gear. Save $50 or 15% to 30% off with verified Naturnest promo deals and free US shipping.",
+    coupons: [
+      {
+        id: "naturnest-code-1",
+        code: "AUTO-APPLIED",
+        discount: "15% OFF",
+        title: "15% off Naturnest coupon code",
+        description: "Click Get Coupon to unlock 15% off eligible Naturnest rooftop tents and camping gear.",
+        affiliate_url: "https://skylinecamplimited.pxf.io/YV6PQe",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "naturnest-code-2",
+        code: "AUTO-APPLIED",
+        discount: "$50 OFF",
+        title: "$50 off your first Naturnest rooftop tent order",
+        description: "Click Get Coupon to activate $50 welcome savings on Sirius, Orion & Polaris rooftop tents.",
+        affiliate_url: "https://skylinecamplimited.pxf.io/YV6PQe",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "naturnest-deal-3",
+        code: "",
+        discount: "UP TO 30%",
+        title: "Up to 30% off hard-shell & soft-shell rooftop tents",
+        description: "Shop seasonal markdowns on Naturnest rooftop tents directly at naturnest.com.",
+        affiliate_url: "https://skylinecamplimited.pxf.io/YV6PQe",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "naturnest-deal-4",
+        code: "",
+        discount: "15% OFF",
+        title: "15% off Military & Healthcare verification discount",
+        description: "Verify military or healthcare status on naturnest.com for 15% off your order.",
+        affiliate_url: "https://skylinecamplimited.pxf.io/YV6PQe",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "naturnest-deal-5",
+        code: "",
+        discount: "FREE SHIPPING",
+        title: "Free US shipping on Naturnest rooftop tents",
+        description: "Enjoy free standard curbside shipping across the lower 48 US states on rooftop tent orders.",
+        affiliate_url: "https://skylinecamplimited.pxf.io/YV6PQe",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      }
+    ]
   }
 ];
 

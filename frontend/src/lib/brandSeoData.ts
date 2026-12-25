@@ -9962,6 +9962,53 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
         "answer": "Yes, DeerRun offers free shipping within the United States on qualifying orders."
       }
     ]
+  },
+  "naturnest": {
+    "slug": "naturnest",
+    "aliases": [
+      "naturnest-us",
+      "naturnest-rooftop-tents",
+      "skylinecamp"
+    ],
+    "brandName": "Naturnest",
+    "country": "US",
+    "h1": "Naturnest Discount Codes, Promo Deals & Rooftop Tent Offers (2026)",
+    "metaTitle": "$50 Off & 15%-30% Off Naturnest Discount Codes (2026)",
+    "metaDescription": "Save $50 or 15% to 30% on Naturnest hard-shell and soft-shell rooftop tents with verified promo offers, military discounts, and free US shipping.",
+    "keywords": [
+      "naturnest discount code",
+      "naturnest coupon code",
+      "naturnest promo code",
+      "naturnest rooftop tent",
+      "naturnest sale"
+    ],
+    "aboutParagraphs": [
+      "Naturnest manufactures durable hard-shell and soft-shell rooftop tents including the Orion, Sirius, and Polaris series for overlanding and camping."
+    ],
+    "savingTips": [
+      "First-Order & Auto-Applied Offers: Click 'Get Coupon' above to unlock $50 off or 15% off eligible Naturnest rooftop tents.",
+      "Military & Healthcare Discount: Eligible personnel receive 15% off with quick verification."
+    ],
+    "howToSteps": [
+      {
+        "title": "Select a Naturnest Offer",
+        "description": "Click 'Get Coupon' or 'Get Deal' above to activate your savings and open naturnest.com."
+      },
+      {
+        "title": "Apply at Checkout",
+        "description": "Your discount or welcome offer applies directly at naturnest.com checkout."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Naturnest discount?",
+        "answer": "Shoppers can save $50 on first rooftop tent orders, 15% with military/healthcare verification, and up to 30% during seasonal sales."
+      },
+      {
+        "question": "Does Naturnest offer free shipping?",
+        "answer": "Yes, Naturnest offers free standard curbside shipping to the lower 48 US states on qualifying rooftop tent orders."
+      }
+    ]
   }
 };
 
