@@ -10856,6 +10856,140 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2026-12-31"
       }
     ]
+  },
+  // TENWAYS NL (Nederland - E-Bikes & Kortingscodes)
+  {
+    id: 643,
+    name: "Tenways NL",
+    slug: "tenways-nl",
+    aliases: ["tenways-nederland", "tenways-kortingscode", "tenways-nl-ebikes"],
+    logo: "/logos/tenways-nl.png",
+    website: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
+    affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
+    country: "NL",
+    description: "Lichtgewicht elektrische fietsen van Tenways Nederland (CGO600 Pro, CGO800S, AGO X & AGO T). Bespaar €30 met code TENAFF30 en profiteer van €100–€500 korting + gratis verzending.",
+    coupons: [
+      {
+        id: "tenways-nl-code-1",
+        code: "TENAFF30",
+        discount: "€30 KORTING",
+        title: "€30 kortingscode op Tenways e-bikes (Code: TENAFF30)",
+        description: "Gebruik geverifieerde code TENAFF30 bij het afrekenen op tenways.com voor €30 directe korting.",
+        affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "tenways-nl-code-2",
+        code: "AUTO-APPLIED",
+        discount: "15% KORTING",
+        title: "15% kortingscode",
+        description: "Klik op Get Coupon om 15% korting op geselecteerde Tenways e-bikes en bundels te activeren.",
+        affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "tenways-nl-code-3",
+        code: "AUTO-APPLIED",
+        discount: "10% KORTING",
+        title: "10% kortingscode voor de hele website",
+        description: "Klik op Get Coupon om 10% korting te activeren op tenways.com.",
+        affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "tenways-nl-deal-4",
+        code: "",
+        discount: "€500 KORTING",
+        title: "500€ korting – seizoensuitverkoop",
+        description: "Profiteer tot €500 korting op geselecteerde Tenways e-bikes tijdens de actieperiode.",
+        affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "tenways-nl-deal-5",
+        code: "",
+        discount: "€200 KORTING",
+        title: "€200 korting op de CGO600 Pro",
+        description: "Bespaar direct €200 op de populaire Tenways CGO600 Pro stadsfiets.",
+        affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "tenways-nl-deal-6",
+        code: "",
+        discount: "GRATIS VERZENDING",
+        title: "Gratis verzending in Nederland",
+        description: "Geniet van gratis bezorging op alle Tenways elektrische fietsen.",
+        affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "tenways-nl-deal-7",
+        code: "",
+        discount: "€100 KORTING",
+        title: "€100 korting op featherlight classic",
+        description: "Krijg €100 korting op lichtgewicht klassieke Tenways e-bikes.",
+        affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "tenways-nl-deal-8",
+        code: "",
+        discount: "€100 + CADEAU",
+        title: "€100 korting + gratis elektrische fietspomp",
+        description: "Ontvang €100 korting plus een gratis elektrische fietspomp bij geselecteerde bundels.",
+        affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "tenways-nl-deal-9",
+        code: "",
+        discount: "40% KORTING",
+        title: "40% korting op hybride e-bike",
+        description: "Bespaar tot 40% op geselecteerde hybride Tenways e-bike aanbiedingen.",
+        affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "tenways-nl-deal-10",
+        code: "",
+        discount: "30% KORTING",
+        title: "30% korting op de vroegboekkorting",
+        description: "Pak tot 30% vroegboekkorting op nieuwe Tenways modellen.",
+        affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "tenways-nl-deal-11",
+        code: "",
+        discount: "20% KORTING",
+        title: "20% korting op accessoires",
+        description: "Krijg 20% korting op Tenways fietstassen, sloten en accessoires.",
+        affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "tenways-nl-deal-12",
+        code: "",
+        discount: "€100 KORTING",
+        title: "€100 studentenkorting",
+        description: "Studenten ontvangen €100 korting op hun Tenways e-bike bestelling.",
+        affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      }
+    ]
   }
 ];
 
