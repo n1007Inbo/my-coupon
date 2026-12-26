@@ -10887,9 +10887,9 @@ export const STORE_REGISTRY: RegistryStore[] = [
       {
         id: "tenways-nl-code-2",
         code: "AUTO-APPLIED",
-        discount: "15% KORTING",
-        title: "15% kortingscode",
-        description: "Klik op Get Coupon om 15% korting op geselecteerde Tenways e-bikes en bundels te activeren.",
+        discount: "35% KORTING",
+        title: "35% kortingscode",
+        description: "Klik op Get Coupon om tot 35% korting op geselecteerde Tenways e-bikes en bundels te activeren.",
         affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
         is_verified: true,
         expiry_date: "2026-12-31"
@@ -10897,9 +10897,9 @@ export const STORE_REGISTRY: RegistryStore[] = [
       {
         id: "tenways-nl-code-3",
         code: "AUTO-APPLIED",
-        discount: "10% KORTING",
-        title: "10% kortingscode voor de hele website",
-        description: "Klik op Get Coupon om 10% korting te activeren op tenways.com.",
+        discount: "20% KORTING",
+        title: "20% kortingscode voor de hele website",
+        description: "Klik op Get Coupon om 20% korting te activeren op tenways.com.",
         affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
         is_verified: true,
         expiry_date: "2026-12-31"
