@@ -6910,9 +6910,9 @@ export const STORE_REGISTRY: RegistryStore[] = [
       {
         id: "nomatic-deal-1",
         code: "AUTO-APPLIED",
-        discount: "20% OFF",
-        title: "20% off NOMATIC travel backpacks & luggage",
-        description: "Click Get Coupon to unlock 20% off eligible NOMATIC bags and travel gear.",
+        discount: "50% OFF",
+        title: "Up to 50% off NOMATIC travel backpacks & luggage",
+        description: "Click Get Coupon to unlock up to 50% off eligible NOMATIC bags and travel gear.",
         affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.nomatic.com%2F&mid=5138",
         is_verified: true,
         expiry_date: "2026-12-31"
@@ -10271,6 +10271,17 @@ export const STORE_REGISTRY: RegistryStore[] = [
     description: "Smart home fitness equipment including Merach exercise bikes, magnetic rowing machines, under-desk walking pads, and squat machines with free US warehouse shipping.",
     coupons: [
       {
+        id: "merach-code-top",
+        code: "AUTO-APPLIED",
+        discount: "50% OFF",
+        title: "Up to 50% Off MerachFit Bikes, Rowers & Holiday Bundles",
+        description: "Click Get Coupon to unlock up to 50% off (or up to $300 off) select MerachFit home gym bundles.",
+        affiliate_url: "https://merachfit.com/methewdippy",
+        is_verified: true,
+        is_auto_applied: true,
+        expiry_date: "2026-12-31"
+      },
+      {
         id: "merach-code-0",
         code: "CM10",
         discount: "10% OFF",
@@ -10779,8 +10790,8 @@ export const STORE_REGISTRY: RegistryStore[] = [
       {
         id: "deerrun-deal-5",
         code: "",
-        discount: "$40 OFF",
-        title: "Save up to $40 on walking pads & seasonal bundles",
+        discount: "$50 OFF",
+        title: "Save up to $50 on walking pads & seasonal bundles",
         description: "Shop DeerRun holiday & tiered deals directly at deerruntreadmill.com.",
         affiliate_url: "https://joyfitinc.pxf.io/0GoKdL",
         is_verified: true,
@@ -10813,9 +10824,9 @@ export const STORE_REGISTRY: RegistryStore[] = [
       {
         id: "naturnest-code-1",
         code: "AUTO-APPLIED",
-        discount: "15% OFF",
-        title: "15% off Naturnest coupon code",
-        description: "Click Get Coupon to unlock 15% off eligible Naturnest rooftop tents and camping gear.",
+        discount: "25% OFF",
+        title: "25% off Naturnest coupon code",
+        description: "Click Get Coupon to unlock 25% off eligible Naturnest rooftop tents and camping gear.",
         affiliate_url: "https://skylinecamplimited.pxf.io/YV6PQe",
         is_verified: true,
         expiry_date: "2026-12-31"
@@ -11011,9 +11022,9 @@ export const STORE_REGISTRY: RegistryStore[] = [
       {
         id: "dji-code-1",
         code: "AUTO-APPLIED",
-        discount: "10% OFF",
-        title: "10% off eligible DJI drones & camera bundles",
-        description: "Click Get Coupon to unlock 10% off select DJI USA drones, Osmo cameras, and accessories.",
+        discount: "40% OFF",
+        title: "Up to 40% off eligible DJI drones & camera bundles",
+        description: "Click Get Coupon to unlock up to 40% off select DJI USA drones, Osmo cameras, and accessories.",
         affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.djiusa.com%2F&mid=73311",
         is_verified: true,
         expiry_date: "2026-12-31"
@@ -11075,9 +11086,9 @@ export const STORE_REGISTRY: RegistryStore[] = [
       {
         id: "swatch-code-1",
         code: "AUTO-APPLIED",
-        discount: "20% OFF",
-        title: "20% off Swatch newsletter welcome offer",
-        description: "Click Get Coupon to unlock 20% off eligible Swatch watches on your first online order.",
+        discount: "25% OFF",
+        title: "25% off Swatch newsletter welcome offer",
+        description: "Click Get Coupon to unlock 25% off eligible Swatch watches on your first online order.",
         affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.swatch.com%2Fen-us&mid=74223",
         is_verified: true,
         expiry_date: "2026-12-31"
@@ -11129,9 +11140,9 @@ export const STORE_REGISTRY: RegistryStore[] = [
       {
         id: "aquasana-code-1",
         code: "AUTO-APPLIED",
-        discount: "50% OFF",
-        title: "Up to 50% off Aquasana water filtration systems",
-        description: "Click Get Coupon to unlock up to 50% off whole-house, under-sink, and shower filter systems.",
+        discount: "60% OFF",
+        title: "Up to 60% off Aquasana water filtration systems",
+        description: "Click Get Coupon to unlock up to 60% off whole-house, under-sink, and shower filter systems.",
         affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.aquasana.com%2F&mid=13783",
         is_verified: true,
         expiry_date: "2026-12-31"
