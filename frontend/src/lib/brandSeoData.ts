@@ -964,10 +964,10 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
     slug: "rone-nutrition",
     aliases: ["ronenutrition", "rone", "rone-supercharged-honey"],
     brandName: "RONE Nutrition",
-    category: "Functional Honey, Shilajit & Natural Performance Supplements",
+    category: "Functional Honey & Natural Endurance Nutrition",
     h1: "RONE Nutrition Promo Codes, Supercharged Honey Discounts & Deals",
-    metaTitle: "Up to 25% Off RONE Nutrition Promo Codes & Coupons (Dec 2026)",
-    metaDescription: "Save up to 25% on RONE Nutrition Supercharged Honey, Himalayan Shilajit, and vitality bundles with verified promo codes. Tested December 2026.",
+    metaTitle: "Up to 55% Off RONE Nutrition Promo Codes & Coupons (Dec 2026)",
+    metaDescription: "Save 20% with code METHEW and up to 55% on RONE Nutrition Supercharged Honey endurance packs and electrolyte bundles. Tested December 2026.",
     keywords: [
       "rone nutrition promo code", "rone nutrition coupon code", "rone nutrition discount code",
       "rone supercharged honey coupon", "rone nutrition deals", "ronenutrition promo"
@@ -975,39 +975,39 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
     ratingValue: 4.88,
     reviewCount: 940,
     overview: [
-      "RONE Nutrition crafts functional wellness supplements anchored by their signature Supercharged Honey—blending raw wildflower honey with Himalayan Shilajit, Tongkat Ali, and Black Maca for clean daily energy, stamina, and recovery.",
+      "RONE Nutrition crafts functional endurance and hydration formulas anchored by their signature Supercharged Honey—blending raw wildflower honey with green tea caffeine, lion's mane mushroom, and clean electrolytes for daily energy and recovery.",
       "Every RONE Nutrition batch is third-party lab tested for purity and potency. Check our verified RONE Nutrition promo codes and multi-jar bundle offers below before placing your order."
     ],
     savingsTips: [
-      "Use Verified Code RONE10: Apply RONE10 at checkout for instant savings on individual jars and starter packs.",
-      "Multi-Jar Bundles (Up to 25% Off): Stocking up on 2-pack or 3-pack Supercharged Honey bundles lowers your per-jar cost by up to 25%.",
+      "Use Verified Code METHEW: Apply METHEW at checkout for 20% instant savings on individual packs and bundles.",
+      "Multi-Pack Bundles (Up to 55% Off): Stocking up on multi-pack Supercharged Honey bundles lowers your cost by up to 55%.",
       "Subscribe & Save: Recurring monthly delivery options unlock extra automatic discounts plus priority fulfillment."
     ],
     howToApply: [
       {
         step: 1,
         title: "Copy Verified RONE Code",
-        description: "Click 'Get Code' on the RONE Nutrition coupon card above to copy the active promo code."
+        description: "Click 'Get Coupon' on the RONE Nutrition card above to copy verified code METHEW."
       },
       {
         step: 2,
         title: "Choose Your Honey or Bundle",
-        description: "Add Supercharged Honey jars or multi-pack vitality bundles to your RONE Nutrition shopping cart."
+        description: "Add Supercharged Honey packs or multi-pack bundles to your RONE Nutrition shopping cart."
       },
       {
         step: 3,
         title: "Paste Promo Code at Checkout",
-        description: "Enter the code in the 'Discount code' field at checkout and click Apply to see your updated total."
+        description: "Enter METHEW in the 'Discount code' field at checkout and click Apply to see your updated total."
       }
     ],
     faqs: [
       {
         question: "What is the best RONE Nutrition promo code right now?",
-        answer: "Verified code RONE10 provides instant checkout savings, and multi-jar Supercharged Honey bundles save up to 25% off single-jar pricing."
+        answer: "Verified code METHEW provides 20% instant checkout savings, and multi-pack Supercharged Honey bundles save up to 55% off single-pack pricing."
       },
       {
         question: "Are RONE Nutrition products third-party lab tested?",
-        answer: "Yes, RONE Nutrition third-party tests their Shilajit and Supercharged Honey formulas for heavy metals and purity."
+        answer: "Yes, RONE Nutrition third-party tests their Supercharged Honey and hydration formulas for purity and quality."
       }
     ]
   },
