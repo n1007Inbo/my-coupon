@@ -10020,8 +10020,8 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
     "brandName": "Tenways NL",
     "country": "NL",
     "h1": "Tenways Kortingscode, Actiecode & E-Bike Aanbiedingen (2026)",
-    "metaTitle": "€30 - €500 Korting: Tenways Kortingscode TENAFF30 & Deals (2026)",
-    "metaDescription": "Gebruik geverifieerde Tenways kortingscode TENAFF30 voor €30 korting en bespaar €100 tot €500 op de CGO600 Pro, CGO800S & AGO X met gratis verzending.",
+    "metaTitle": "€30 - €500 Korting: Tenways NL Kortingscode & Deals (2026)",
+    "metaDescription": "Ontgrendel geverifieerde Tenways NL kortingscodes voor €30 korting en bespaar €100 tot €500 op de CGO600 Pro, CGO800S & AGO X met gratis verzending.",
     "keywords": [
       "tenways kortingscode",
       "tenways korting",
@@ -10033,23 +10033,23 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
       "Tenways bouwt lichtgewicht, stille elektrische stadsfietsen met riemaandrijving en slimme koppelsensoren voor dagelijks woon-werkverkeer in Nederland."
     ],
     "savingTips": [
-      "Geverifieerde Kortingscode: Gebruik TENAFF30 bij het afrekenen voor €30 directe korting op je Tenways bestelling.",
+      "Geverifieerde Kortingscode: Klik op 'Get Coupon' om de geverifieerde kortingscode voor €30 directe korting te onthullen.",
       "Bundel & Seizoensdeals: Profiteer van €200 korting op de CGO600 Pro, €100 studentenkorting en gratis verzending."
     ],
     "howToSteps": [
       {
         "title": "Kies een Tenways Aanbieding",
-        "description": "Klik op 'Get Coupon' om code TENAFF30 te kopiëren en naar tenways.com te gaan."
+        "description": "Klik op 'Get Coupon' om de actieve kortingscode te bekijken en naar tenways.com te gaan."
       },
       {
         "title": "Pas toe bij het afrekenen",
-        "description": "Plak TENAFF30 in het kortingscode-veld tijdens het afrekenen."
+        "description": "Plak de gekopieerde code in het kortingscode-veld tijdens het afrekenen."
       }
     ],
     "faqs": [
       {
-        "question": "Wat is de werkende Tenways NL kortingscode?",
-        "answer": "Gebruik code TENAFF30 voor €30 korting op Tenways e-bikes."
+        "question": "Hoe krijg ik de Tenways NL kortingscode?",
+        "answer": "Klik bovenaan op 'Get Coupon' om de actieve €30 kortingscode te onthullen voor Tenways e-bikes."
       },
       {
         "question": "Biedt Tenways gratis verzending in Nederland?",

@@ -10867,14 +10867,14 @@ export const STORE_REGISTRY: RegistryStore[] = [
     website: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
     affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
     country: "NL",
-    description: "Lichtgewicht elektrische fietsen van Tenways Nederland (CGO600 Pro, CGO800S, AGO X & AGO T). Bespaar €30 met code TENAFF30 en profiteer van €100–€500 korting + gratis verzending.",
+    description: "Lichtgewicht elektrische fietsen van Tenways Nederland (CGO600 Pro, CGO800S, AGO X & AGO T). Bespaar €30 tot €500 met geverifieerde aanbiedingen en gratis verzending.",
     coupons: [
       {
         id: "tenways-nl-code-1",
         code: "TENAFF30",
         discount: "€30 KORTING",
-        title: "€30 kortingscode op Tenways e-bikes (Code: TENAFF30)",
-        description: "Gebruik geverifieerde code TENAFF30 bij het afrekenen op tenways.com voor €30 directe korting.",
+        title: "€30 kortingscode op Tenways e-bikes",
+        description: "Klik op Get Coupon om de €30 kortingscode te onthullen en toe te passen op tenways.com.",
         affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
         is_verified: true,
         expiry_date: "2026-12-31"
