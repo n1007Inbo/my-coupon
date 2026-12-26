@@ -11139,26 +11139,66 @@ export const STORE_REGISTRY: RegistryStore[] = [
     coupons: [
       {
         id: "aquasana-code-1",
-        code: "AUTO-APPLIED",
-        discount: "60% OFF",
-        title: "Up to 60% off Aquasana water filtration systems",
-        description: "Click Get Coupon to unlock up to 60% off whole-house, under-sink, and shower filter systems.",
+        code: "WELCOME50",
+        discount: "50% OFF",
+        title: "Up to 50% OFF Aquasana",
+        description: "Reveal this promo code to enjoy up to 50% off eligible Aquasana water filtration systems.",
         affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.aquasana.com%2F&mid=13783",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
       {
         id: "aquasana-code-2",
-        code: "AUTO-APPLIED",
-        discount: "30% OFF",
-        title: "30% off sitewide Aquasana promo offer",
-        description: "Click Get Coupon to activate 30% savings on qualifying Aquasana filtration systems.",
+        code: "AQTXT",
+        discount: "$5 OFF",
+        title: "$5 OFF Sitewide",
+        description: "Redeem this coupon code to enjoy instant sitewide savings on orders at aquasana.com.",
         affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.aquasana.com%2F&mid=13783",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
       {
-        id: "aquasana-deal-3",
+        id: "aquasana-code-3",
+        code: "LS",
+        discount: "45% OFF",
+        title: "45% OFF Whole House Systems",
+        description: "Get up to 45% off Whole House Water Filter Systems at Aquasana with code.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.aquasana.com%2F&mid=13783",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "aquasana-code-4",
+        code: "AUTO-APPLIED",
+        discount: "35% OFF",
+        title: "35% OFF Claryum 2-Stage under-Counter Water Filter",
+        description: "Click Get Coupon to unlock 35% off Claryum 2-Stage Under-Counter Water Filters at aquasana.com.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.aquasana.com%2F&mid=13783",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "aquasana-code-5",
+        code: "AUTO-APPLIED",
+        discount: "30% OFF",
+        title: "30% OFF Claryum 2-Stage under-Counter Water Filter",
+        description: "Click Get Coupon to activate 30% off Claryum Under-Counter Water Filters at checkout.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.aquasana.com%2F&mid=13783",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "aquasana-deal-6",
+        code: "",
+        discount: "30% OFF",
+        title: "30% OFF Shower Head Water Filters",
+        description: "Save 30% on Aquasana Shower Head Water Filters directly at checkout.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.aquasana.com%2F&mid=13783",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "aquasana-deal-7",
         code: "",
         discount: "15% OFF",
         title: "15% off replacement filters with Water for Life",
@@ -11168,7 +11208,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2026-12-31"
       },
       {
-        id: "aquasana-deal-4",
+        id: "aquasana-deal-8",
         code: "",
         discount: "FREE SHIPPING",
         title: "Free US shipping on qualifying Aquasana orders",
