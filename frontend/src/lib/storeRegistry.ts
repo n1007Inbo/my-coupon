@@ -6902,44 +6902,48 @@ export const STORE_REGISTRY: RegistryStore[] = [
     slug: "nomatic",
     aliases: ["nomatic-coupons", "nomatic-discount", "nomatic-promo"],
     logo: "/logos/nomatic.png",
-    website: "https://nomatic.com/?ref=promoregistry",
-    affiliate_url: "https://nomatic.com/?ref=promoregistry",
-    country: "GLOBAL",
-    description: "Functional minimalist travel backpacks, carry-on luggage, and camera organizers.",
+    website: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.nomatic.com%2F&mid=5138",
+    affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.nomatic.com%2F&mid=5138",
+    country: "US",
+    description: "Functional minimalist travel backpacks, carry-on luggage, and camera organizers. Save 10% to 30% with verified NOMATIC promo offers and free US shipping over $49.",
     coupons: [
       {
         id: "nomatic-deal-1",
-        code: "NOMATIC15",
-        discount: "15% OFF",
-        title: "15% off sitewide on all Nomatic favorites",
-        description: "Apply verified code NOMATIC15 at checkout to enjoy 15% off bestselling products and new arrivals.",
+        code: "AUTO-APPLIED",
+        discount: "20% OFF",
+        title: "20% off NOMATIC travel backpacks & luggage",
+        description: "Click Get Coupon to unlock 20% off eligible NOMATIC bags and travel gear.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.nomatic.com%2F&mid=5138",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
       {
         id: "nomatic-deal-2",
-        code: "VIP20",
-        discount: "20% OFF",
-        title: "20% off collection bundles & multi-item packs",
-        description: "Save 20% when purchasing curated bundles, gift packs, and seasonal essentials with code VIP20.",
+        code: "GETAWAY",
+        discount: "UP TO 30%",
+        title: "Up to 30% off tiered cart savings (Code: GETAWAY)",
+        description: "Apply code GETAWAY at nomatic.com checkout for tiered discounts up to 30% off.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.nomatic.com%2F&mid=5138",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
       {
         id: "nomatic-deal-3",
-        code: "WELCOME10",
-        discount: "10% OFF",
-        title: "10% off your first purchase with newsletter",
-        description: "First-time shoppers receive an instant 10% discount on their entire cart using promo code WELCOME10.",
+        code: "NOTEBOOK20",
+        discount: "20% OFF",
+        title: "20% off select NOMATIC packs & accessories",
+        description: "Use code NOTEBOOK20 at checkout on eligible NOMATIC gear.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.nomatic.com%2F&mid=5138",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
       {
         id: "nomatic-deal-4",
         code: "",
-        discount: "UP TO 40% OFF",
-        title: "Up to 40% off seasonal markdowns & flash offers",
-        description: "Explore discounted outlet items, limited-time promos, and special seasonal savings with no code required.",
+        discount: "10% OFF",
+        title: "10% off your first purchase with email signup",
+        description: "First-time shoppers receive 10% off when subscribing at nomatic.com.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.nomatic.com%2F&mid=5138",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
@@ -6947,8 +6951,9 @@ export const STORE_REGISTRY: RegistryStore[] = [
         id: "nomatic-deal-5",
         code: "",
         discount: "FREE SHIPPING",
-        title: "Free tracked delivery on qualifying orders over $50",
-        description: "Receive 100% free tracked standard shipping with 30-day money-back satisfaction guarantee.",
+        title: "Free US shipping on orders over $49",
+        description: "Enjoy free standard shipping within the contiguous US on orders over $49.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.nomatic.com%2F&mid=5138",
         is_verified: true,
         expiry_date: "2026-12-31"
       }
@@ -10986,6 +10991,178 @@ export const STORE_REGISTRY: RegistryStore[] = [
         title: "€100 studentenkorting",
         description: "Studenten ontvangen €100 korting op hun Tenways e-bike bestelling.",
         affiliate_url: "https://www.tenways.com/?ref=nta1mzr&utm_source=tapfiliate&utm_medium=affiliate&utm_campaign=nta1mzr",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      }
+    ]
+  },
+  // DJI USA (Drones, Osmo Action Cameras & Gimbals)
+  {
+    id: 644,
+    name: "DJI USA",
+    slug: "dji-usa",
+    aliases: ["dji", "djiusa", "dji-us"],
+    logo: "/logos/dji-usa.png",
+    website: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.djiusa.com%2F&mid=73311",
+    affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.djiusa.com%2F&mid=73311",
+    country: "US",
+    description: "Official DJI USA store for Mini & Mavic drones, Osmo Action cameras, Pocket gimbals, and Power stations. Save up to 20% with seasonal deals, student discounts, and free US shipping over $149.",
+    coupons: [
+      {
+        id: "dji-code-1",
+        code: "AUTO-APPLIED",
+        discount: "10% OFF",
+        title: "10% off eligible DJI drones & camera bundles",
+        description: "Click Get Coupon to unlock 10% off select DJI USA drones, Osmo cameras, and accessories.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.djiusa.com%2F&mid=73311",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "dji-code-2",
+        code: "AUTO-APPLIED",
+        discount: "5% OFF",
+        title: "5% off first DJI USA subscriber order",
+        description: "Click Get Coupon to activate 5% welcome savings on eligible DJI USA products.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.djiusa.com%2F&mid=73311",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "dji-deal-3",
+        code: "",
+        discount: "UP TO 20%",
+        title: "Up to 20% off seasonal DJI drone & Osmo deals",
+        description: "Shop official DJI USA Fly More Combo & seasonal markdowns directly at djiusa.com.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.djiusa.com%2F&mid=73311",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "dji-deal-4",
+        code: "",
+        discount: "10% OFF",
+        title: "Education discount for students & educators",
+        description: "Verify student or educator status on DJI USA for exclusive educational pricing.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.djiusa.com%2F&mid=73311",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "dji-deal-5",
+        code: "",
+        discount: "FREE SHIPPING",
+        title: "Free US shipping on DJI orders over $149",
+        description: "Enjoy free tracked US shipping on qualifying DJI USA orders over $149.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.djiusa.com%2F&mid=73311",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      }
+    ]
+  },
+  // SWATCH (Swiss-Made Watches & Collections)
+  {
+    id: 645,
+    name: "Swatch",
+    slug: "swatch",
+    aliases: ["swatch-us", "swatch-brand", "swatch-watches"],
+    logo: "/logos/swatch.png",
+    website: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.swatch.com%2Fen-us&mid=74223",
+    affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.swatch.com%2Fen-us&mid=74223",
+    country: "US",
+    description: "Iconic Swiss-made Swatch watches, Bioceramic collections, and limited editions. Save 15% to 50% with welcome offers, student discounts, and seasonal clearance.",
+    coupons: [
+      {
+        id: "swatch-code-1",
+        code: "AUTO-APPLIED",
+        discount: "20% OFF",
+        title: "20% off Swatch newsletter welcome offer",
+        description: "Click Get Coupon to unlock 20% off eligible Swatch watches on your first online order.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.swatch.com%2Fen-us&mid=74223",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "swatch-code-2",
+        code: "AUTO-APPLIED",
+        discount: "15% OFF",
+        title: "15% off select Swatch watch collections",
+        description: "Click Get Coupon to activate 15% savings on qualifying Swatch styles at swatch.com.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.swatch.com%2Fen-us&mid=74223",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "swatch-deal-3",
+        code: "",
+        discount: "UP TO 50%",
+        title: "Up to 50% off Swatch Final Call & seasonal sale",
+        description: "Save 30% to 50% on past collections and special editions in the Swatch Sale section.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.swatch.com%2Fen-us&mid=74223",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "swatch-deal-4",
+        code: "",
+        discount: "15% OFF",
+        title: "Student discount on Swatch watches",
+        description: "Verify student status via Student Beans for exclusive Swatch savings.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.swatch.com%2Fen-us&mid=74223",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      }
+    ]
+  },
+  // AQUASANA (Whole House & Under-Counter Water Filtration Systems)
+  {
+    id: 646,
+    name: "Aquasana",
+    slug: "aquasana",
+    aliases: ["aquasana-us", "aquasana-filters", "aquasana-water"],
+    logo: "/logos/aquasana.png",
+    website: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.aquasana.com%2F&mid=13783",
+    affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.aquasana.com%2F&mid=13783",
+    country: "US",
+    description: "High-performance whole-house, reverse osmosis, and under-counter water filtration systems. Save up to 50% on water filter systems and 15% with Water for Life.",
+    coupons: [
+      {
+        id: "aquasana-code-1",
+        code: "AUTO-APPLIED",
+        discount: "50% OFF",
+        title: "Up to 50% off Aquasana water filtration systems",
+        description: "Click Get Coupon to unlock up to 50% off whole-house, under-sink, and shower filter systems.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.aquasana.com%2F&mid=13783",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "aquasana-code-2",
+        code: "AUTO-APPLIED",
+        discount: "30% OFF",
+        title: "30% off sitewide Aquasana promo offer",
+        description: "Click Get Coupon to activate 30% savings on qualifying Aquasana filtration systems.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.aquasana.com%2F&mid=13783",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "aquasana-deal-3",
+        code: "",
+        discount: "15% OFF",
+        title: "15% off replacement filters with Water for Life",
+        description: "Join Aquasana's free Water for Life program for 15% off filters, free shipping & extended warranty.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.aquasana.com%2F&mid=13783",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "aquasana-deal-4",
+        code: "",
+        discount: "FREE SHIPPING",
+        title: "Free US shipping on qualifying Aquasana orders",
+        description: "Enjoy free shipping across the United States on Aquasana water filtration systems.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.aquasana.com%2F&mid=13783",
         is_verified: true,
         expiry_date: "2026-12-31"
       }

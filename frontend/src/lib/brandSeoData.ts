@@ -10056,6 +10056,64 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
         "answer": "Ja, Tenways biedt gratis verzending in Nederland op alle e-bike bestellingen."
       }
     ]
+  },
+  "dji-usa": {
+    "slug": "dji-usa",
+    "aliases": ["dji", "djiusa", "dji-us"],
+    "brandName": "DJI USA",
+    "country": "US",
+    "h1": "DJI USA Promo Codes, Drone Deals & Education Discounts (2026)",
+    "metaTitle": "5% - 20% Off DJI USA Promo Codes & Drone Deals (2026)",
+    "metaDescription": "Save 5% to 20% on DJI USA drones, Osmo Action cameras, and gimbals with verified offers, student discounts, and free US shipping over $149.",
+    "keywords": ["dji promo code", "dji discount code", "dji usa coupon", "dji coupon code"],
+    "aboutParagraphs": ["DJI USA offers flagship camera drones, handheld gimbals, Osmo Action cameras, and portable power stations with official US warranty."],
+    "savingTips": ["First-Order & Student Offers: Save 5% on subscriber welcome orders and up to 10% with education verification.", "Free US Shipping: Orders over $149 ship free across the US."],
+    "howToSteps": [
+      { "title": "Select a DJI USA Offer", "description": "Click 'Get Coupon' or 'Get Deal' above to open djiusa.com." },
+      { "title": "Apply at Checkout", "description": "Eligible bundle and promo savings apply at checkout." }
+    ],
+    "faqs": [
+      { "question": "Does DJI USA offer free shipping?", "answer": "Yes, DJI USA provides free standard US shipping on orders over $149." },
+      { "question": "Does DJI USA have a student discount?", "answer": "Yes, eligible students and educators can claim education pricing on DJI USA." }
+    ]
+  },
+  "swatch": {
+    "slug": "swatch",
+    "aliases": ["swatch-us", "swatch-brand", "swatch-watches"],
+    "brandName": "Swatch",
+    "country": "US",
+    "h1": "Swatch Promo Codes, Discount Codes & Watch Deals (2026)",
+    "metaTitle": "15% - 50% Off Swatch Promo Codes & Watch Deals (2026)",
+    "metaDescription": "Save 15% to 50% on Swiss-made Swatch watches with 20% newsletter welcome offers, student discounts, and Final Call markdowns.",
+    "keywords": ["swatch promo code", "swatch discount code", "swatch coupon code"],
+    "aboutParagraphs": ["Swatch creates iconic Swiss-made watches, Bioceramic timepieces, and limited-edition collections."],
+    "savingTips": ["Newsletter Offer: Subscribe at swatch.com for up to 20% off your first online order.", "Final Call Sale: Save up to 50% on seasonal markdowns."],
+    "howToSteps": [
+      { "title": "Select a Swatch Offer", "description": "Click 'Get Coupon' or 'Get Deal' above to open swatch.com." },
+      { "title": "Checkout Savings", "description": "Eligible promo and sale discounts apply at checkout." }
+    ],
+    "faqs": [
+      { "question": "How do I get 20% off at Swatch?", "answer": "First-time newsletter subscribers can unlock 20% off eligible watches at swatch.com." }
+    ]
+  },
+  "aquasana": {
+    "slug": "aquasana",
+    "aliases": ["aquasana-us", "aquasana-filters", "aquasana-water"],
+    "brandName": "Aquasana",
+    "country": "US",
+    "h1": "Aquasana Promo Codes, Coupon Codes & Water Filter Deals (2026)",
+    "metaTitle": "30% - 50% Off Aquasana Promo Codes & Filter Deals (2026)",
+    "metaDescription": "Save 30% to 50% on Aquasana whole-house, reverse osmosis, and under-counter water filtration systems plus 15% off filters with Water for Life.",
+    "keywords": ["aquasana promo code", "aquasana coupon code", "aquasana discount code"],
+    "aboutParagraphs": ["Aquasana engineers whole-house, under-sink, and shower water filtration systems certified to reduce contaminants."],
+    "savingTips": ["System Sales: Save up to 50% on whole-house and under-counter filtration systems.", "Water for Life: Get 15% off replacement filters and free shipping."],
+    "howToSteps": [
+      { "title": "Select an Aquasana Offer", "description": "Click 'Get Coupon' or 'Get Deal' above to open aquasana.com." },
+      { "title": "Apply at Checkout", "description": "Your selected system discount activates directly at checkout." }
+    ],
+    "faqs": [
+      { "question": "What is the Aquasana Water for Life program?", "answer": "It gives members 15% off replacement filters, free shipping on replacements, and an extended warranty." }
+    ]
   }
 };
 
