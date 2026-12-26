@@ -6909,36 +6909,6 @@ export const STORE_REGISTRY: RegistryStore[] = [
     coupons: [
       {
         id: "nomatic-deal-1",
-        code: "AUTO-APPLIED",
-        discount: "50% OFF",
-        title: "Up to 50% off NOMATIC travel backpacks & luggage",
-        description: "Click Get Coupon to unlock up to 50% off eligible NOMATIC bags and travel gear.",
-        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.nomatic.com%2F&mid=5138",
-        is_verified: true,
-        expiry_date: "2026-12-31"
-      },
-      {
-        id: "nomatic-deal-2",
-        code: "GETAWAY",
-        discount: "UP TO 30%",
-        title: "Up to 30% off tiered cart savings",
-        description: "Reveal this promo code at nomatic.com checkout for tiered discounts up to 30% off.",
-        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.nomatic.com%2F&mid=5138",
-        is_verified: true,
-        expiry_date: "2026-12-31"
-      },
-      {
-        id: "nomatic-deal-3",
-        code: "NOTEBOOK20",
-        discount: "20% OFF",
-        title: "20% off select NOMATIC packs & accessories",
-        description: "Reveal and apply this verified code at checkout on eligible NOMATIC gear.",
-        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.nomatic.com%2F&mid=5138",
-        is_verified: true,
-        expiry_date: "2026-12-31"
-      },
-      {
-        id: "nomatic-deal-4",
         code: "WELCOME10SSE5GM",
         discount: "10% OFF",
         title: "10% off your first NOMATIC order",
@@ -6948,11 +6918,41 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2026-12-31"
       },
       {
-        id: "nomatic-deal-5",
+        id: "nomatic-deal-2",
         code: "CAPITAL5",
         discount: "5% OFF",
         title: "5% off sitewide on NOMATIC travel gear",
         description: "Click Get Coupon to copy this 5% off promo code for checkout at nomatic.com.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.nomatic.com%2F&mid=5138",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "nomatic-deal-3",
+        code: "GETAWAY",
+        discount: "UP TO 30%",
+        title: "Up to 30% off tiered cart savings",
+        description: "Reveal this promo code at nomatic.com checkout for tiered discounts up to 30% off.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.nomatic.com%2F&mid=5138",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "nomatic-deal-4",
+        code: "NOTEBOOK20",
+        discount: "20% OFF",
+        title: "20% off select NOMATIC packs & accessories",
+        description: "Reveal and apply this verified code at checkout on eligible NOMATIC gear.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.nomatic.com%2F&mid=5138",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "nomatic-deal-5",
+        code: "AUTO-APPLIED",
+        discount: "50% OFF",
+        title: "Up to 50% off NOMATIC travel backpacks & luggage",
+        description: "Click Get Coupon to unlock up to 50% off eligible NOMATIC bags and travel gear.",
         affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.nomatic.com%2F&mid=5138",
         is_verified: true,
         expiry_date: "2026-12-31"
@@ -11095,20 +11095,20 @@ export const STORE_REGISTRY: RegistryStore[] = [
     coupons: [
       {
         id: "swatch-code-1",
-        code: "AUTO-APPLIED",
-        discount: "25% OFF",
-        title: "25% off Swatch newsletter welcome offer",
-        description: "Click Get Coupon to unlock 25% off eligible Swatch watches on your first online order.",
+        code: "SAVE15",
+        discount: "15% OFF",
+        title: "15% off select Swatch watch collections",
+        description: "Click Get Coupon to reveal your 15% off promo code for qualifying Swatch styles at swatch.com.",
         affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.swatch.com%2Fen-us&mid=74223",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
       {
         id: "swatch-code-2",
-        code: "SAVE15",
-        discount: "15% OFF",
-        title: "15% off select Swatch watch collections",
-        description: "Click Get Coupon to reveal your 15% off promo code for qualifying Swatch styles at swatch.com.",
+        code: "AUTO-APPLIED",
+        discount: "25% OFF",
+        title: "25% off Swatch newsletter welcome offer",
+        description: "Click Get Coupon to unlock 25% off eligible Swatch watches on your first online order.",
         affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.swatch.com%2Fen-us&mid=74223",
         is_verified: true,
         expiry_date: "2026-12-31"
