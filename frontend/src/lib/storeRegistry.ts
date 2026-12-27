@@ -11228,6 +11228,60 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2026-12-31"
       }
     ]
+  },
+  // XERO SHOES (Minimalist & Barefoot Footwear)
+  {
+    id: 647,
+    name: "Xero Shoes",
+    slug: "xero-shoes",
+    aliases: ["xero", "xeroshoes", "xero-shoes-us"],
+    logo: "/logos/xero-shoes.png",
+    website: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fxeroshoes.com%2F&mid=29579",
+    affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fxeroshoes.com%2F&mid=29579",
+    country: "US",
+    description: "Lightweight minimalist and barefoot running shoes, hiking boots, and casual footwear. Save 10% to 50% with tiered cart discounts, welcome offers, and clearance deals.",
+    coupons: [
+      {
+        id: "xero-code-1",
+        code: "AUTO-APPLIED",
+        discount: "20% OFF",
+        title: "20% off Xero Shoes orders of $125 or more",
+        description: "Click Get Coupon to unlock 20% off qualifying barefoot shoes and boots over $125 at xeroshoes.com.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fxeroshoes.com%2F&mid=29579",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "xero-code-2",
+        code: "AUTO-APPLIED",
+        discount: "15% OFF",
+        title: "15% off first order with Xero Shoes email signup",
+        description: "Click Get Coupon to activate up to 15% off your first Xero Shoes footwear order.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fxeroshoes.com%2F&mid=29579",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "xero-deal-3",
+        code: "",
+        discount: "UP TO 50%",
+        title: "Up to 50% off Xero Shoes Clearance & seasonal styles",
+        description: "Save 20% to 50% on select trail, running, and casual barefoot footwear in the Clearance section.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fxeroshoes.com%2F&mid=29579",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "xero-deal-4",
+        code: "",
+        discount: "10% OFF",
+        title: "10% off orders & Loyalty Rewards points",
+        description: "Join Xero Shoes Rewards to earn points toward future footwear discounts.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fxeroshoes.com%2F&mid=29579",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      }
+    ]
   }
 ];
 

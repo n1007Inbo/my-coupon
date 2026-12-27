@@ -10114,6 +10114,25 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
     "faqs": [
       { "question": "What is the Aquasana Water for Life program?", "answer": "It gives members 15% off replacement filters, free shipping on replacements, and an extended warranty." }
     ]
+  },
+  "xero-shoes": {
+    "slug": "xero-shoes",
+    "aliases": ["xero", "xeroshoes", "xero-shoes-us"],
+    "brandName": "Xero Shoes",
+    "country": "US",
+    "h1": "Xero Shoes Discount Codes, Promo Deals & Clearance Offers (2026)",
+    "metaTitle": "15% - 50% Off Xero Shoes Discount Codes & Footwear Deals (2026)",
+    "metaDescription": "Save 15% to 50% on Xero Shoes minimalist barefoot running shoes, hiking boots, and clearance styles with verified promo offers and loyalty rewards.",
+    "keywords": ["xero shoes discount code", "xero shoes promo code", "xero shoes coupon code", "xero discount code"],
+    "aboutParagraphs": ["Xero Shoes designs lightweight, zero-drop minimalist and barefoot footwear for running, hiking, training, and everyday wear."],
+    "savingTips": ["Welcome & Cart Offers: Save 10% to 15% on your first order and up to 20% on carts over $125.", "Clearance Section: Save up to 50% on discontinued colors and seasonal styles."],
+    "howToSteps": [
+      { "title": "Select a Xero Shoes Offer", "description": "Click 'Get Coupon' or 'Get Deal' above to open xeroshoes.com." },
+      { "title": "Apply at Checkout", "description": "Eligible cart and clearance discounts apply automatically at checkout." }
+    ],
+    "faqs": [
+      { "question": "Does Xero Shoes offer a first-order discount?", "answer": "Yes, new email subscribers can unlock 10% to 15% off their first Xero Shoes order." }
+    ]
   }
 };
 
