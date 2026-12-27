@@ -10684,16 +10684,6 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2026-12-31"
       },
       {
-        id: "kilgour-code-2",
-        code: "SAVE20",
-        discount: "20% OFF",
-        title: "20% off coupon code",
-        description: "Click Get Coupon to reveal and apply 20% off eligible Kilgour MD scalp care orders at checkout.",
-        affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
-        is_verified: true,
-        expiry_date: "2026-12-31"
-      },
-      {
         id: "kilgour-deal-3",
         code: "",
         discount: "FREE SHIPPING",
