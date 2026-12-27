@@ -162,6 +162,28 @@ export const STORE_REGISTRY: RegistryStore[] = [
     description: "Official SunGoldPower verified promotional deals and discounts. Shop Christmas & Year-End Sale with up to 25% off solar kits, 20% off hybrid inverters & LiFePO4 batteries, up to 35% off solar panel pallets, and $50 off your first order.",
     coupons: [
       {
+        id: "sgp-code-1",
+        code: "SALE50",
+        is_auto_applied: false,
+        discount: "$50 OFF",
+        title: "$50 Off Storewide Verified Promo Code",
+        description: "Click Get Coupon to reveal and apply $50 off your SunGoldPower order at checkout.",
+        is_verified: true,
+        expiry_date: "Dec 31, 2026",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=95188867&linkaffid=96610225"
+      },
+      {
+        id: "sgp-code-2",
+        code: "FB30",
+        is_auto_applied: false,
+        discount: "$30 OFF",
+        title: "$30 Off Eligible Solar Orders Code",
+        description: "Click Get Coupon to reveal and apply $30 off eligible SunGoldPower batteries and solar gear.",
+        is_verified: true,
+        expiry_date: "Dec 31, 2026",
+        affiliate_url: "https://app.linkscircle.com/track?linkmid=95188867&linkaffid=96610225"
+      },
+      {
         id: "sgp-reg-1",
         code: "",
         is_auto_applied: true,
