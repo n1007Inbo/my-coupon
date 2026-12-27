@@ -10675,20 +10675,20 @@ export const STORE_REGISTRY: RegistryStore[] = [
     coupons: [
       {
         id: "kilgour-code-1",
-        code: "AUTO-APPLIED",
-        discount: "20% OFF",
-        title: "20% off coupon code",
-        description: "Click Get Coupon to unlock 20% off eligible Kilgour MD scalp care orders automatically at checkout.",
+        code: "WELCOME10",
+        discount: "10% OFF",
+        title: "10% off discount code",
+        description: "Apply verified code WELCOME10 at kilgourmd.com checkout for 10% off eligible scalp serums and bundles.",
         affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
         is_verified: true,
         expiry_date: "2026-12-31"
       },
       {
         id: "kilgour-code-2",
-        code: "WELCOME10",
-        discount: "10% OFF",
-        title: "10% off discount code",
-        description: "Apply verified code WELCOME10 at kilgourmd.com checkout for 10% off eligible scalp serums and bundles.",
+        code: "SAVE20",
+        discount: "20% OFF",
+        title: "20% off coupon code",
+        description: "Click Get Coupon to reveal and apply 20% off eligible Kilgour MD scalp care orders at checkout.",
         affiliate_url: "https://app.linkscircle.com/track?linkmid=21237438&linkaffid=96610225",
         is_verified: true,
         expiry_date: "2026-12-31"
