@@ -11304,6 +11304,60 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2026-12-31"
       }
     ]
+  },
+  {
+    id: 648,
+    name: "Xero Shoes UK",
+    slug: "xero-shoes-uk",
+    aliases: ["xero-uk", "xeroshoes-uk", "xero-shoes-co-uk"],
+    logo: "/logos/xero-shoes.png",
+    website: "https://xeroshoes.co.uk/",
+    affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fxeroshoes.com%2F&mid=29579",
+    country: "UK",
+    description: "Official Xero Shoes UK verified voucher codes and deals. Shop minimalist barefoot running, trail, and casual footwear with Boxing Day savings up to 50% off and seasonal promo codes.",
+    coupons: [
+      {
+        id: "xero-uk-code-1",
+        code: "HOLIDAYPERK",
+        discount: "30% OFF",
+        title: "30% off select Xero Shoes UK styles & seasonal offers",
+        description: "Click Get Coupon to reveal and apply your 30% off voucher code at Xero Shoes UK.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fxeroshoes.com%2F&mid=29579",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "xero-uk-code-2",
+        code: "STEPUP20",
+        discount: "20% OFF",
+        title: "20% off qualifying Xero Shoes UK orders",
+        description: "Click Get Coupon to reveal your 20% off code for qualifying Xero Shoes UK orders.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fxeroshoes.com%2F&mid=29579",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "xero-uk-code-3",
+        code: "SOCIAL15",
+        discount: "15% OFF",
+        title: "15% off sitewide on Xero Shoes UK",
+        description: "Click Get Coupon to reveal your 15% off sitewide voucher code for Xero Shoes UK.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fxeroshoes.com%2F&mid=29579",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      },
+      {
+        id: "xero-uk-deal-4",
+        code: "",
+        is_auto_applied: true,
+        discount: "UP TO 50%",
+        title: "Up to 50% off Xero Shoes UK Boxing Day & Clearance Sale",
+        description: "Save 20% to 50% on select barefoot running, hiking, and casual shoes in the UK Clearance section.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fxeroshoes.com%2F&mid=29579",
+        is_verified: true,
+        expiry_date: "2026-12-31"
+      }
+    ]
   }
 ];
 
