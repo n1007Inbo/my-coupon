@@ -11308,6 +11308,81 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2026-12-31"
       }
     ]
+  },
+  {
+    id: 649,
+    name: "congstar",
+    slug: "congstar",
+    aliases: ["congstar-de", "congstar-gutschein", "congstar-rabattcode"],
+    logo: "/logos/congstar.png",
+    website: "https://lkmstore.com/g/cLgKPC1",
+    affiliate_url: "https://lkmstore.com/g/cLgKPC1",
+    country: "DE",
+    description: "Offizielle congstar Gutscheincodes und Aktionen für Deutschland. Spare 10% dauerhaft auf Allnet Flat & Homespot Tarife, 0 € Bereitstellungspreis und bis zu 40 € Bonus auf congstar Zuhause.",
+    coupons: [
+      {
+        id: "congstar-code-1",
+        code: "CP10PP",
+        discount: "10% OFF",
+        title: "10% dauerhafter Rabatt auf Allnet Flat & Homespot Tarife",
+        description: "Klicke auf Get Coupon, um den geprüften 10% Gutscheincode für deinen monatlichen Grundpreis bei congstar.de anzuzeigen.",
+        affiliate_url: "https://lkmstore.com/g/cLgKPC1",
+        is_verified: true,
+        expiry_date: "2027-01-12"
+      },
+      {
+        id: "congstar-code-2",
+        code: "MD10PP",
+        discount: "10% OFF",
+        title: "10% Rabatt auf den monatlichen Grundpreis (Allnet Flat & Homespot)",
+        description: "Klicke auf Get Coupon, um diesen exklusiven 10% Rabattcode im Warenkorb bei congstar.de einzulösen.",
+        affiliate_url: "https://lkmstore.com/g/cLgKPC1",
+        is_verified: true,
+        expiry_date: "2027-01-12"
+      },
+      {
+        id: "congstar-code-3",
+        code: "YOUNG10",
+        discount: "10% OFF",
+        title: "10% Young Rabatt auf Allnet Flat Tarife (18–27 Jahre)",
+        description: "Klicke auf Get Coupon für 10% Rabatt auf Allnet Flat Tarife für junge Leute (18–27 Jahre).",
+        affiliate_url: "https://lkmstore.com/g/cLgKPC1",
+        is_verified: true,
+        expiry_date: "2027-01-31"
+      },
+      {
+        id: "congstar-code-4",
+        code: "YOUNG",
+        discount: "2X DATA",
+        title: "Doppeltes Datenvolumen für junge Leute (18–27 Jahre)",
+        description: "Klicke auf Get Coupon, um doppeltes Datenvolumen (z.B. 100 GB statt 50 GB) bei congstar.de zu aktivieren.",
+        affiliate_url: "https://lkmstore.com/g/cLgKPC1",
+        is_verified: true,
+        expiry_date: "2027-01-31"
+      },
+      {
+        id: "congstar-deal-5",
+        code: "",
+        is_auto_applied: true,
+        discount: "0€ SETUP",
+        title: "0 € Bereitstellungspreis auf Allnet Flat, Homespot & Zuhause",
+        description: "Spare dir 50 € Anschlusspreis bei Buchung bis 12.01.2027 (automatisch im Angebot enthalten).",
+        affiliate_url: "https://lkmstore.com/g/cLgKPC1",
+        is_verified: true,
+        expiry_date: "2027-01-12"
+      },
+      {
+        id: "congstar-deal-6",
+        code: "",
+        is_auto_applied: true,
+        discount: "40€ BONUS",
+        title: "Bis zu 40 € Bonus + 0 € Routermiete bei congstar Zuhause",
+        description: "40 € Bonus auf Zuhause 600 Mbit/s oder 30 € Bonus auf Zuhause 100 Mbit/s plus dauerhaft 0 € Routermiete.",
+        affiliate_url: "https://lkmstore.com/g/cLgKPC1",
+        is_verified: true,
+        expiry_date: "2027-01-12"
+      }
+    ]
   }
 ];
 
