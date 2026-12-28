@@ -8771,7 +8771,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
     affiliate_url: "https://www.ronenutrition.com/Methew",
     logo: "/logos/rone-official-yellow.png",
     country: "US",
-    description: "Run On Nature's Energy (RONE Nutrition). 100% natural Supercharged Honey energy packs, raw honey with green tea caffeine, lion's mane mushroom adaptogens, and electrolyte hydration.",
+    description: "Run On Nature's Energy (RONE Nutrition). 100% natural Supercharged Honey energy packs, raw honey blends, and electrolyte hydration.",
     coupons: [
       {
         id: "rone-deal-1",
@@ -8779,21 +8779,21 @@ export const STORE_REGISTRY: RegistryStore[] = [
         is_auto_applied: true,
         discount: "20% OFF",
         title: "Exclusive 20% Off Entire RONE Order",
-        description: "Save an exclusive 20% on all natural Supercharged Honey endurance packs and clean adaptogen mixes using verified code METHEW.",
+        description: "Save an exclusive 20% on all natural Supercharged Honey packs and hydration mixes using verified code METHEW.",
         affiliate_url: "https://www.ronenutrition.com/Methew",
         is_verified: true,
-        expiry_date: "2026-11-19"
+        expiry_date: "2027-01-31"
       },
       {
         id: "rone-deal-2",
         code: "",
         is_auto_applied: true,
         discount: "UP TO 55%",
-        title: "Up to 55% Off Seasonal Vitality & Energy Bundles",
-        description: "Save up to 55% with limited-time seasonal savings on multipack Supercharged Honey supplies and workout nutrition.",
+        title: "Up to 55% Off Seasonal Energy Bundles",
+        description: "Save up to 55% with limited-time seasonal savings on multipack Supercharged Honey supplies.",
         affiliate_url: "https://www.ronenutrition.com/Methew",
         is_verified: true,
-        expiry_date: "2026-11-14"
+        expiry_date: "2027-01-31"
       },
       {
         id: "rone-deal-3",
@@ -8804,7 +8804,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         description: "Apply active promo code METHEW at checkout to receive an instant 15% discount across all energy honey pouches.",
         affiliate_url: "https://www.ronenutrition.com/Methew",
         is_verified: true,
-        expiry_date: "2026-11-16"
+        expiry_date: "2027-01-31"
       },
       {
         id: "rone-deal-4",
@@ -8812,10 +8812,10 @@ export const STORE_REGISTRY: RegistryStore[] = [
         is_auto_applied: true,
         discount: "$49.95 ONLY",
         title: "Supercharged Honey 30-Day Pouch Just $49.95",
-        description: "Grab the flagship single 30-serving pouch of raw honey infused with green tea caffeine & lion's mane for only $49.95.",
+        description: "Grab the flagship single 30-serving pouch of raw Supercharged Honey for only $49.95.",
         affiliate_url: "https://www.ronenutrition.com/Methew",
         is_verified: true,
-        expiry_date: "2026-11-16"
+        expiry_date: "2027-01-31"
       },
       {
         id: "rone-deal-5",
