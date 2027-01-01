@@ -11383,6 +11383,107 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2027-01-12"
       }
     ]
+  },
+  {
+    id: 650,
+    name: "Wildflower Cases",
+    slug: "wildflower-cases",
+    aliases: ["wildflowercases", "wildflower", "wildflower-cases-us"],
+    logo: "/logos/wildflower-cases.png",
+    website: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.wildflowercases.com%2F&mid=67199",
+    affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.wildflowercases.com%2F&mid=67199",
+    country: "US",
+    description: "Official Wildflower Cases verified promo codes and deals. Shop limited-edition iPhone & Samsung cases, MagSafe accessories, and bundles with 20% off sitewide codes and up to 75% off Sale items.",
+    coupons: [
+      {
+        id: "wf-code-1",
+        code: "CNWILD20",
+        is_auto_applied: false,
+        discount: "20% OFF",
+        title: "20% Off Sitewide Verified Wildflower Cases Promo Code",
+        description: "Click Get Coupon to reveal and apply your verified 20% off sitewide discount code on full-price Wildflower cases.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.wildflowercases.com%2F&mid=67199",
+        is_verified: true,
+        expiry_date: "2027-01-31"
+      },
+      {
+        id: "wf-code-2",
+        code: "SAVANNAHA15",
+        is_auto_applied: false,
+        discount: "15% OFF",
+        title: "15% Off Storewide iPhone & Samsung Cases Code",
+        description: "Click Get Coupon to reveal and apply 15% off your Wildflower Cases order at checkout.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.wildflowercases.com%2F&mid=67199",
+        is_verified: true,
+        expiry_date: "2027-01-31"
+      },
+      {
+        id: "wf-code-3",
+        code: "FATIMA15",
+        is_auto_applied: false,
+        discount: "15% OFF",
+        title: "15% Off Entire Order Verified Discount Code",
+        description: "Click Get Coupon to reveal and apply 15% off sitewide on phone cases and accessories.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.wildflowercases.com%2F&mid=67199",
+        is_verified: true,
+        expiry_date: "2027-01-31"
+      },
+      {
+        id: "wf-code-4",
+        code: "WTFAB15",
+        is_auto_applied: false,
+        discount: "15% OFF",
+        title: "15% Off All Regular-Priced Wildflower Cases",
+        description: "Click Get Coupon to reveal your verified 15% off promo code for checkout.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.wildflowercases.com%2F&mid=67199",
+        is_verified: true,
+        expiry_date: "2027-01-31"
+      },
+      {
+        id: "wf-code-5",
+        code: "WFBR10",
+        is_auto_applied: false,
+        discount: "10% OFF",
+        title: "10% Off Storewide Wildflower Cases Code",
+        description: "Click Get Coupon to reveal and apply 10% off your order at wildflowercases.com.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.wildflowercases.com%2F&mid=67199",
+        is_verified: true,
+        expiry_date: "2027-01-31"
+      },
+      {
+        id: "wf-deal-6",
+        code: "",
+        is_auto_applied: true,
+        discount: "UP TO 75%",
+        title: "Up to 75% Off Wildflower Cases Sale & Retired Styles",
+        description: "Save up to 75% on select limited-edition and retired phone cases in the Sale collection.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.wildflowercases.com%2F&mid=67199",
+        is_verified: true,
+        expiry_date: "2027-01-31"
+      },
+      {
+        id: "wf-deal-7",
+        code: "",
+        is_auto_applied: true,
+        discount: "UP TO 20%",
+        title: "Complete the Set Bundle: Save Up to 20% on Accessories",
+        description: "Add 1 accessory for 10% off, 2 for 15% off, or 3+ accessories for 20% off with any case.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.wildflowercases.com%2F&mid=67199",
+        is_verified: true,
+        expiry_date: "2027-01-31"
+      },
+      {
+        id: "wf-deal-8",
+        code: "",
+        is_auto_applied: true,
+        discount: "FREE SHIP",
+        title: "Free US Shipping on Orders Over $65",
+        description: "Enjoy free domestic US shipping automatically applied on orders over $65.",
+        affiliate_url: "https://rdr.fatcoupon.com/go?cid=575&pid=579&url=https%3A%2F%2Fwww.wildflowercases.com%2F&mid=67199",
+        is_verified: true,
+        expiry_date: "2027-01-31"
+      }
+    ]
   }
 ];
 
