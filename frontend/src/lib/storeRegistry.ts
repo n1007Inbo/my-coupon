@@ -11484,6 +11484,175 @@ export const STORE_REGISTRY: RegistryStore[] = [
         expiry_date: "2027-01-31"
       }
     ]
+  },
+  {
+    "id": 91515238,
+    "name": "Retro Stage",
+    "slug": "retro-stage",
+    "aliases": [
+      "retrostage",
+      "retro-stage-us"
+    ],
+    "logo": "https://static.fatcoupon.com/images/20260831/2306aaa1-96d7-421b-8b12-fbeb4234d41b.png",
+    "website": "https://rdr.fatcoupon.com/go?cid=575&mid=22156&url=https%3A%2F%2Fwww.retro-stage.com",
+    "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=22156&url=https%3A%2F%2Fwww.retro-stage.com",
+    "country": "US",
+    "description": "Vintage-inspired 1950s dresses, retro swimwear, accessories, and classic pin-up fashion.",
+    "coupons": [
+      {
+        "id": "rs-code-1",
+        "code": "RSALE20",
+        "discount": "20% OFF",
+        "title": "20% Off Sitewide on Retro Stage Dresses & Apparel",
+        "description": "Apply code RSALE20 at checkout for 20% off your Retro Stage order.",
+        "is_verified": true,
+        "is_auto_applied": false,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=22156&url=https%3A%2F%2Fwww.retro-stage.com",
+        "expiry_date": "2027-03-31"
+      },
+      {
+        "id": "rs-code-2",
+        "code": "RSALE11",
+        "discount": "11% OFF",
+        "title": "11% Off Retro Stage Vintage Styles",
+        "description": "Use code RSALE11 at checkout to save 11% on eligible dresses and outfits.",
+        "is_verified": true,
+        "is_auto_applied": false,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=22156&url=https%3A%2F%2Fwww.retro-stage.com",
+        "expiry_date": "2027-03-31"
+      },
+      {
+        "id": "rs-code-3",
+        "code": "RSALE6",
+        "discount": "6% OFF",
+        "title": "6% Off Storewide at Retro Stage",
+        "description": "Enter promo code RSALE6 at checkout for 6% instant savings.",
+        "is_verified": true,
+        "is_auto_applied": false,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=22156&url=https%3A%2F%2Fwww.retro-stage.com",
+        "expiry_date": "2027-03-31"
+      },
+      {
+        "id": "rs-deal-4",
+        "code": "",
+        "discount": "10% OFF",
+        "title": "10% Off Your First Retro Stage Order",
+        "description": "Unlock 10% off your first purchase—no promo code required.",
+        "is_verified": true,
+        "is_auto_applied": true,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=22156&url=https%3A%2F%2Fwww.retro-stage.com",
+        "expiry_date": "2027-03-31"
+      }
+    ]
+  },
+  {
+    "id": 91515239,
+    "name": "Moen",
+    "slug": "moen",
+    "aliases": [
+      "shop-moen",
+      "moen-us"
+    ],
+    "logo": "https://static.fatcoupon.com/images/20250512/7f9ecd4a-a752-4fd6-873a-ff3178ad49d7.png",
+    "website": "https://rdr.fatcoupon.com/go?cid=575&mid=32952&url=https%3A%2F%2Fshop.moen.com",
+    "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=32952&url=https%3A%2F%2Fshop.moen.com",
+    "country": "US",
+    "description": "Kitchen and bathroom faucets, smart shower systems, sinks, and Flo by Moen smart home water monitors.",
+    "coupons": [
+      {
+        "id": "moen-code-1",
+        "code": "CNMOEN20",
+        "discount": "20% OFF",
+        "title": "20% Off Eligible Moen Faucets & Fixtures",
+        "description": "Apply coupon code CNMOEN20 at shop.moen.com checkout for 20% off qualifying items.",
+        "is_verified": true,
+        "is_auto_applied": false,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=32952&url=https%3A%2F%2Fshop.moen.com",
+        "expiry_date": "2027-03-31"
+      },
+      {
+        "id": "moen-code-2",
+        "code": "FLSWSTU15",
+        "discount": "15% OFF",
+        "title": "15% Off Moen Kitchen & Bath Fixtures",
+        "description": "Use code FLSWSTU15 at checkout to save 15% on eligible Moen products.",
+        "is_verified": true,
+        "is_auto_applied": false,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=32952&url=https%3A%2F%2Fshop.moen.com",
+        "expiry_date": "2027-03-31"
+      },
+      {
+        "id": "moen-code-3",
+        "code": "BRAV15",
+        "discount": "15% OFF",
+        "title": "15% Off Select Moen Faucets & Showers",
+        "description": "Enter promo code BRAV15 in checkout for 15% instant savings.",
+        "is_verified": true,
+        "is_auto_applied": false,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=32952&url=https%3A%2F%2Fshop.moen.com",
+        "expiry_date": "2027-03-31"
+      },
+      {
+        "id": "moen-code-4",
+        "code": "FREESHIPPING",
+        "discount": "FREE SHIPPING",
+        "title": "Free Shipping on Moen Online Orders",
+        "description": "Apply code FREESHIPPING at checkout for complimentary US shipping.",
+        "is_verified": true,
+        "is_auto_applied": false,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=32952&url=https%3A%2F%2Fshop.moen.com",
+        "expiry_date": "2027-03-31"
+      }
+    ]
+  },
+  {
+    "id": 91515240,
+    "name": "GlassesShop",
+    "slug": "glassesshop",
+    "aliases": [
+      "glasses-shop",
+      "glassesshop-us"
+    ],
+    "logo": "https://d3itvsmwj0r86k.cloudfront.net/images/8df0adc7-af7b-4627-b6fd-c58a284a5c98.jpg",
+    "website": "https://rdr.fatcoupon.com/go?cid=575&mid=22744&url=http%3A%2F%2Fwww.glassesshop.com",
+    "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=22744&url=http%3A%2F%2Fwww.glassesshop.com",
+    "country": "US",
+    "description": "Affordable prescription eyeglasses, blue-light glasses, sunglasses, and BOGO eyewear deals online.",
+    "coupons": [
+      {
+        "id": "gs-code-1",
+        "code": "firstfree",
+        "discount": "FIRST PAIR FREE",
+        "title": "Get Your First Pair of Glasses Free at GlassesShop",
+        "description": "Apply code firstfree at checkout for a free first pair of qualifying frames & lenses.",
+        "is_verified": true,
+        "is_auto_applied": false,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=22744&url=http%3A%2F%2Fwww.glassesshop.com",
+        "expiry_date": "2027-03-31"
+      },
+      {
+        "id": "gs-code-2",
+        "code": "GSBOGO",
+        "discount": "BOGO FREE",
+        "title": "Buy One Get One Free Eyeglasses & Sunglasses",
+        "description": "Use promo code GSBOGO at checkout to claim Buy One Get One Free eyewear.",
+        "is_verified": true,
+        "is_auto_applied": false,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=22744&url=http%3A%2F%2Fwww.glassesshop.com",
+        "expiry_date": "2027-03-31"
+      },
+      {
+        "id": "gs-deal-3",
+        "code": "",
+        "discount": "UP TO 50% OFF",
+        "title": "Up to 50% Off Clearance Frames & Lenses",
+        "description": "Save up to 50% on select prescription glasses and sunglasses—no code needed.",
+        "is_verified": true,
+        "is_auto_applied": true,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=22744&url=http%3A%2F%2Fwww.glassesshop.com",
+        "expiry_date": "2027-03-31"
+      }
+    ]
   }
 ];
 

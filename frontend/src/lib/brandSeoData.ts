@@ -10133,6 +10133,167 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
     "faqs": [
       { "question": "Does Xero Shoes offer a first-order discount?", "answer": "Yes, new email subscribers can unlock 10% to 15% off their first Xero Shoes order." }
     ]
+  },
+
+  "retro-stage": {
+    "slug": "retro-stage",
+    "aliases": [
+      "retrostage",
+      "retro-stage-us"
+    ],
+    "brandName": "Retro Stage",
+    "category": "Vintage Fashion & Retro Dresses",
+    "h1": "Retro Stage Discount Codes, Promo Codes & Vintage Dress Deals (2027)",
+    "metaTitle": "Up to 20% Off Retro Stage Discount Codes & Coupons (Jan 2027)",
+    "metaDescription": "Save up to 20% on Retro Stage 1950s vintage dresses and swimwear with verified promo codes RSALE20, RSALE11, and first-order deals.",
+    "keywords": [
+      "retro stage discount code",
+      "retro stage promo code",
+      "retro stage coupon code",
+      "retro stage coupon"
+    ],
+    "ratingValue": 4.85,
+    "reviewCount": 640,
+    "overview": [
+      "Vintage-inspired 1950s dresses, retro swimwear, accessories, and classic pin-up fashion.",
+      "Save up to 20% on Retro Stage 1950s vintage dresses and swimwear with verified promo codes RSALE20, RSALE11, and first-order deals."
+    ],
+    "savingsTips": [
+      "20% OFF: 20% Off Sitewide on Retro Stage Dresses & Apparel",
+      "11% OFF: 11% Off Retro Stage Vintage Styles",
+      "6% OFF: 6% Off Storewide at Retro Stage",
+      "10% OFF: 10% Off Your First Retro Stage Order"
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Reveal Retro Stage Code",
+        "description": "Click 'Get Code' on the top Retro Stage offer above to copy your code and open the official store."
+      },
+      {
+        "step": 2,
+        "title": "Add Items to Cart",
+        "description": "Select your items on Retro Stage and proceed to checkout."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Paste the promo code into the discount box before payment."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Retro Stage coupon code?",
+        "answer": "20% Off Sitewide on Retro Stage Dresses & Apparel (RSALE20) is currently our top verified offer."
+      }
+    ]
+  },
+
+  "moen": {
+    "slug": "moen",
+    "aliases": [
+      "shop-moen",
+      "moen-us"
+    ],
+    "brandName": "Moen",
+    "category": "Kitchen, Bath & Smart Home Plumbing",
+    "h1": "Moen Coupon Codes, Promo Codes & Faucet Deals (2027)",
+    "metaTitle": "Up to 20% Off Moen Coupon Codes & Faucet Deals (Jan 2027)",
+    "metaDescription": "Save 15% to 20% on Moen kitchen faucets, bathroom fixtures, and smart water systems with verified promo codes and free shipping offers.",
+    "keywords": [
+      "moen coupon code",
+      "moen promo code",
+      "moen discount code",
+      "shop moen promo code"
+    ],
+    "ratingValue": 4.85,
+    "reviewCount": 640,
+    "overview": [
+      "Kitchen and bathroom faucets, smart shower systems, sinks, and Flo by Moen smart home water monitors.",
+      "Save 15% to 20% on Moen kitchen faucets, bathroom fixtures, and smart water systems with verified promo codes and free shipping offers."
+    ],
+    "savingsTips": [
+      "20% OFF: 20% Off Eligible Moen Faucets & Fixtures",
+      "15% OFF: 15% Off Moen Kitchen & Bath Fixtures",
+      "15% OFF: 15% Off Select Moen Faucets & Showers",
+      "FREE SHIPPING: Free Shipping on Moen Online Orders"
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Reveal Moen Code",
+        "description": "Click 'Get Code' on the top Moen offer above to copy your code and open the official store."
+      },
+      {
+        "step": 2,
+        "title": "Add Items to Cart",
+        "description": "Select your items on Moen and proceed to checkout."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Paste the promo code into the discount box before payment."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Moen coupon code?",
+        "answer": "20% Off Eligible Moen Faucets & Fixtures (CNMOEN20) is currently our top verified offer."
+      }
+    ]
+  },
+
+  "glassesshop": {
+    "slug": "glassesshop",
+    "aliases": [
+      "glasses-shop",
+      "glassesshop-us"
+    ],
+    "brandName": "GlassesShop",
+    "category": "Prescription Eyeglasses & Sunglasses",
+    "h1": "GlassesShop Coupon Codes, First Pair Free & BOGO Deals (2027)",
+    "metaTitle": "GlassesShop Coupon Codes: First Pair Free & BOGO Deals (Jan 2027)",
+    "metaDescription": "Save on prescription eyeglasses and sunglasses at GlassesShop with verified codes firstfree (First Pair Free) and GSBOGO (Buy One Get One Free).",
+    "keywords": [
+      "glassesshop coupon code",
+      "glassesshop promo code",
+      "glassesshop discount code",
+      "glasses shop coupon code"
+    ],
+    "ratingValue": 4.85,
+    "reviewCount": 640,
+    "overview": [
+      "Affordable prescription eyeglasses, blue-light glasses, sunglasses, and BOGO eyewear deals online.",
+      "Save on prescription eyeglasses and sunglasses at GlassesShop with verified codes firstfree (First Pair Free) and GSBOGO (Buy One Get One Free)."
+    ],
+    "savingsTips": [
+      "FIRST PAIR FREE: Get Your First Pair of Glasses Free at GlassesShop",
+      "BOGO FREE: Buy One Get One Free Eyeglasses & Sunglasses",
+      "UP TO 50% OFF: Up to 50% Off Clearance Frames & Lenses"
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Reveal GlassesShop Code",
+        "description": "Click 'Get Code' on the top GlassesShop offer above to copy your code and open the official store."
+      },
+      {
+        "step": 2,
+        "title": "Add Items to Cart",
+        "description": "Select your items on GlassesShop and proceed to checkout."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Paste the promo code into the discount box before payment."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best GlassesShop coupon code?",
+        "answer": "Get Your First Pair of Glasses Free at GlassesShop (firstfree) is currently our top verified offer."
+      }
+    ]
   }
 };
 
