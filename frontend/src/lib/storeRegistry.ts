@@ -51,7 +51,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         id: "dtpl-reg-1",
         code: "DESKDEAL",
         is_auto_applied: false,
-        discount: "20% OFF",
+        discount: "UP TO 50% OFF",
         title: "20% Off Kod Rabatowy na Biurka i Fotele Desktronic",
         description: "Zweryfikowany kod rabatowy 20% na biurka regulowane i akcesoria.",
         is_verified: true,
@@ -11662,23 +11662,12 @@ export const STORE_REGISTRY: RegistryStore[] = [
       "sons-uk",
       "sons-hair"
     ],
-    "logo": "https://www.google.com/s2/favicons?domain=sons.co.uk&sz=128",
+    "logo": "https://sons.co.uk/cdn/shop/t/89/assets/Sons_Logo_Charcoal.svg?v=19015645069357919311751367007",
     "website": "https://rdr.fatcoupon.com/go?cid=575&mid=15948&url=https%3A%2F%2Fsons.co.uk%2F",
     "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=15948&url=https%3A%2F%2Fsons.co.uk%2F",
     "country": "UK",
     "description": "UK men’s hair loss treatments, minoxidil, finasteride plans, and hair growth bundles delivered discreetly.",
     "coupons": [
-      {
-        "id": "sons-code-1",
-        "code": "JOE40",
-        "discount": "40% OFF",
-        "title": "40% Off All Sons Hair Loss Products & Plans",
-        "description": "Apply code JOE40 at checkout on sons.co.uk for 40% off all products.",
-        "is_verified": true,
-        "is_auto_applied": false,
-        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=15948&url=https%3A%2F%2Fsons.co.uk%2F",
-        "expiry_date": "2027-03-31"
-      },
       {
         "id": "sons-code-2",
         "code": "NEW35",
@@ -11693,8 +11682,8 @@ export const STORE_REGISTRY: RegistryStore[] = [
       {
         "id": "sons-deal-3",
         "code": "",
-        "discount": "40% OFF + FREE PACK",
-        "title": "40% Off Selected 6-Month Plan + Free Welcome Pack",
+        "discount": "40% OFF + FREE BUNDLE",
+        "title": "Save 40% + Free Starter Bundle (Worth £100+) on 6-Month Plans",
         "description": "New customers save 40% on selected 6-month plans plus a free welcome pack and free UK delivery over £40.",
         "is_verified": true,
         "is_auto_applied": true,
@@ -11711,7 +11700,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
       "flashforge-3d",
       "flashforge-us"
     ],
-    "logo": "https://www.google.com/s2/favicons?domain=flashforge.com&sz=128",
+    "logo": "https://www.flashforge.com/cdn/shop/files/Flashforge.svg?v=1798594131&width=360",
     "website": "https://rdr.fatcoupon.com/go?cid=575&mid=11440&url=https%3A%2F%2Fflashforge.com%2F",
     "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=11440&url=https%3A%2F%2Fflashforge.com%2F",
     "country": "US",
@@ -11743,7 +11732,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
         "id": "ff-deal-3",
         "code": "",
         "discount": "20% OFF",
-        "title": "20% Off Flashforge Filaments and Accessories",
+        "title": "Up to 50% Off 3D Accessories & Filament Clearance",
         "description": "Automatic 20% discount on eligible filaments and 3D printer accessories.",
         "is_verified": true,
         "is_auto_applied": true,
@@ -11761,7 +11750,7 @@ export const STORE_REGISTRY: RegistryStore[] = [
       "theframery",
       "liingo-eyewear"
     ],
-    "logo": "https://www.google.com/s2/favicons?domain=theframery.com&sz=128",
+    "logo": "https://www.theframery.com/assets/logos/the-framery-18c-logo.svg",
     "website": "https://rdr.fatcoupon.com/go?cid=575&mid=21121&url=https%3A%2F%2Fwww.theframery.com%2F",
     "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=21121&url=https%3A%2F%2Fwww.theframery.com%2F",
     "country": "US",

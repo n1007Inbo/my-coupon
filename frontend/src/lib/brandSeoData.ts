@@ -10306,7 +10306,7 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
     "category": "Men’s Hair Loss & Wellness (UK)",
     "h1": "Sons Discount Codes, Voucher Codes & Hair Treatment Deals (2027)",
     "metaTitle": "Up to 40% Off Sons Discount Codes UK (Jan 2027)",
-    "metaDescription": "Save up to 40% on Sons UK hair loss treatment plans with verified discount codes JOE40 and NEW35 plus 6-month bundle deals.",
+    "metaDescription": "Save 35% on Sons UK hair loss plans with verified code NEW35 plus 40% off + Free Starter Bundle on select 6-month plans.",
     "keywords": [
       "sons discount code",
       "sons promo code",
@@ -10320,7 +10320,7 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
       "Save up to 40% on Sons UK hair loss treatment plans with verified discount codes JOE40 and NEW35 plus 6-month bundle deals."
     ],
     "savingsTips": [
-      "40% OFF: 40% Off All Sons Hair Loss Products & Plans",
+      "40% OFF + FREE BUNDLE: Save 40% + Free Starter Bundle (Worth £100+) on 6-Month Plans",
       "35% OFF: 35% Off Any Sons Treatment Plan",
       "40% OFF + FREE PACK: 40% Off Selected 6-Month Plan + Free Welcome Pack"
     ],
@@ -10344,7 +10344,7 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
     "faqs": [
       {
         "question": "What is the best Sons discount code?",
-        "answer": "40% Off All Sons Hair Loss Products & Plans (JOE40) is currently our top verified offer."
+        "answer": "35% Off Any Sons Treatment Plan (NEW35) is currently our top verified offer."
       }
     ]
   },
