@@ -10294,6 +10294,167 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
         "answer": "Get Your First Pair of Glasses Free at GlassesShop (firstfree) is currently our top verified offer."
       }
     ]
+  },
+
+  "sons": {
+    "slug": "sons",
+    "aliases": [
+      "sons-uk",
+      "sons-hair"
+    ],
+    "brandName": "Sons",
+    "category": "Men’s Hair Loss & Wellness (UK)",
+    "h1": "Sons Discount Codes, Voucher Codes & Hair Treatment Deals (2027)",
+    "metaTitle": "Up to 40% Off Sons Discount Codes UK (Jan 2027)",
+    "metaDescription": "Save up to 40% on Sons UK hair loss treatment plans with verified discount codes JOE40 and NEW35 plus 6-month bundle deals.",
+    "keywords": [
+      "sons discount code",
+      "sons promo code",
+      "sons hair discount code",
+      "sons coupon code"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 780,
+    "overview": [
+      "UK men’s hair loss treatments, minoxidil, finasteride plans, and hair growth bundles delivered discreetly.",
+      "Save up to 40% on Sons UK hair loss treatment plans with verified discount codes JOE40 and NEW35 plus 6-month bundle deals."
+    ],
+    "savingsTips": [
+      "40% OFF: 40% Off All Sons Hair Loss Products & Plans",
+      "35% OFF: 35% Off Any Sons Treatment Plan",
+      "40% OFF + FREE PACK: 40% Off Selected 6-Month Plan + Free Welcome Pack"
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Reveal Sons Code",
+        "description": "Click 'Get Code' on the top Sons offer above to copy your code and open the official store."
+      },
+      {
+        "step": 2,
+        "title": "Add Items to Cart",
+        "description": "Select your items on Sons and proceed to checkout."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Paste the promo code into the discount box before payment."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Sons discount code?",
+        "answer": "40% Off All Sons Hair Loss Products & Plans (JOE40) is currently our top verified offer."
+      }
+    ]
+  },
+
+  "flashforge": {
+    "slug": "flashforge",
+    "aliases": [
+      "flashforge-3d",
+      "flashforge-us"
+    ],
+    "brandName": "Flashforge",
+    "category": "3D Printers & Filaments",
+    "h1": "Flashforge Discount Codes, Coupon Codes & 3D Printer Deals (2027)",
+    "metaTitle": "Flashforge Discount Codes & Up to $300 Off 3D Printers (Jan 2027)",
+    "metaDescription": "Save on Flashforge Adventurer 5M, 5M Pro, Creator 5, and filaments with verified promo code VIPSALE5 and New Year Clearance deals.",
+    "keywords": [
+      "flashforge discount code",
+      "flashforge coupon",
+      "flashforge coupon code",
+      "flashforge promo code"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 780,
+    "overview": [
+      "High-speed 3D printers including Adventurer 5M, 5M Pro, Creator 5, filaments, and smart drying systems.",
+      "Save on Flashforge Adventurer 5M, 5M Pro, Creator 5, and filaments with verified promo code VIPSALE5 and New Year Clearance deals."
+    ],
+    "savingsTips": [
+      "$5 OFF: $5 Off Sitewide on Flashforge 3D Printers & Accessories",
+      "UP TO $300 OFF: New Year Clearance Sale: Up to $300 Off 3D Printers",
+      "20% OFF: 20% Off Flashforge Filaments and Accessories"
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Reveal Flashforge Code",
+        "description": "Click 'Get Code' on the top Flashforge offer above to copy your code and open the official store."
+      },
+      {
+        "step": 2,
+        "title": "Add Items to Cart",
+        "description": "Select your items on Flashforge and proceed to checkout."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Paste the promo code into the discount box before payment."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Flashforge discount code?",
+        "answer": "$5 Off Sitewide on Flashforge 3D Printers & Accessories (VIPSALE5) is currently our top verified offer."
+      }
+    ]
+  },
+
+  "the-framery": {
+    "slug": "the-framery",
+    "aliases": [
+      "framery",
+      "theframery",
+      "liingo-eyewear"
+    ],
+    "brandName": "The Framery",
+    "category": "Prescription Eyeglasses & Designer Frames",
+    "h1": "The Framery Promo Codes, Coupon Codes & Eyeglass Deals (2027)",
+    "metaTitle": "30% Off The Framery Promo Codes & Eyeglass Deals (Jan 2027)",
+    "metaDescription": "Save 30% sitewide on prescription eyeglasses and designer frames at The Framery with verified codes WELCOME30, save30, and 30-OFF-GLASSES.",
+    "keywords": [
+      "the framery promo code",
+      "the framery coupon code",
+      "the framery discount code",
+      "the framery coupon"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 780,
+    "overview": [
+      "Prescription eyeglasses, designer frames, blue-light lenses, and free in-home try-on eyewear.",
+      "Save 30% sitewide on prescription eyeglasses and designer frames at The Framery with verified codes WELCOME30, save30, and 30-OFF-GLASSES."
+    ],
+    "savingsTips": [
+      "30% OFF: 30% Off Sitewide on The Framery Eyeglasses",
+      "30% OFF: 30% Off Storewide at The Framery",
+      "30% OFF: 30% Off Your Eyeglasses Order",
+      "FREE TRY-ON: Free In-Home Try-On Eyewear Box"
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Reveal The Framery Code",
+        "description": "Click 'Get Code' on the top The Framery offer above to copy your code and open the official store."
+      },
+      {
+        "step": 2,
+        "title": "Add Items to Cart",
+        "description": "Select your items on The Framery and proceed to checkout."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Paste the promo code into the discount box before payment."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best The Framery discount code?",
+        "answer": "30% Off Sitewide on The Framery Eyeglasses (WELCOME30) is currently our top verified offer."
+      }
+    ]
   }
 };
 

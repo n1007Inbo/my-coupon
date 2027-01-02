@@ -11653,6 +11653,165 @@ export const STORE_REGISTRY: RegistryStore[] = [
         "expiry_date": "2027-03-31"
       }
     ]
+  },
+  {
+    "id": 91515241,
+    "name": "Sons",
+    "slug": "sons",
+    "aliases": [
+      "sons-uk",
+      "sons-hair"
+    ],
+    "logo": "https://www.google.com/s2/favicons?domain=sons.co.uk&sz=128",
+    "website": "https://rdr.fatcoupon.com/go?cid=575&mid=15948&url=https%3A%2F%2Fsons.co.uk%2F",
+    "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=15948&url=https%3A%2F%2Fsons.co.uk%2F",
+    "country": "UK",
+    "description": "UK men’s hair loss treatments, minoxidil, finasteride plans, and hair growth bundles delivered discreetly.",
+    "coupons": [
+      {
+        "id": "sons-code-1",
+        "code": "JOE40",
+        "discount": "40% OFF",
+        "title": "40% Off All Sons Hair Loss Products & Plans",
+        "description": "Apply code JOE40 at checkout on sons.co.uk for 40% off all products.",
+        "is_verified": true,
+        "is_auto_applied": false,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=15948&url=https%3A%2F%2Fsons.co.uk%2F",
+        "expiry_date": "2027-03-31"
+      },
+      {
+        "id": "sons-code-2",
+        "code": "NEW35",
+        "discount": "35% OFF",
+        "title": "35% Off Any Sons Treatment Plan",
+        "description": "Use promo code NEW35 at checkout to save 35% on any Sons plan.",
+        "is_verified": true,
+        "is_auto_applied": false,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=15948&url=https%3A%2F%2Fsons.co.uk%2F",
+        "expiry_date": "2027-03-31"
+      },
+      {
+        "id": "sons-deal-3",
+        "code": "",
+        "discount": "40% OFF + FREE PACK",
+        "title": "40% Off Selected 6-Month Plan + Free Welcome Pack",
+        "description": "New customers save 40% on selected 6-month plans plus a free welcome pack and free UK delivery over £40.",
+        "is_verified": true,
+        "is_auto_applied": true,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=15948&url=https%3A%2F%2Fsons.co.uk%2F",
+        "expiry_date": "2027-03-31"
+      }
+    ]
+  },
+  {
+    "id": 91515242,
+    "name": "Flashforge",
+    "slug": "flashforge",
+    "aliases": [
+      "flashforge-3d",
+      "flashforge-us"
+    ],
+    "logo": "https://www.google.com/s2/favicons?domain=flashforge.com&sz=128",
+    "website": "https://rdr.fatcoupon.com/go?cid=575&mid=11440&url=https%3A%2F%2Fflashforge.com%2F",
+    "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=11440&url=https%3A%2F%2Fflashforge.com%2F",
+    "country": "US",
+    "description": "High-speed 3D printers including Adventurer 5M, 5M Pro, Creator 5, filaments, and smart drying systems.",
+    "coupons": [
+      {
+        "id": "ff-code-1",
+        "code": "VIPSALE5",
+        "discount": "$5 OFF",
+        "title": "$5 Off Sitewide on Flashforge 3D Printers & Accessories",
+        "description": "Apply code VIPSALE5 at checkout for $5 off your Flashforge order.",
+        "is_verified": true,
+        "is_auto_applied": false,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=11440&url=https%3A%2F%2Fflashforge.com%2F",
+        "expiry_date": "2027-03-31"
+      },
+      {
+        "id": "ff-deal-2",
+        "code": "",
+        "discount": "UP TO $300 OFF",
+        "title": "New Year Clearance Sale: Up to $300 Off 3D Printers",
+        "description": "Save up to $300 on Adventurer 5M, 5M Pro, 5X, and Creator 5 series (Dec 26 – Jan 10).",
+        "is_verified": true,
+        "is_auto_applied": true,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=11440&url=https%3A%2F%2Fflashforge.com%2F",
+        "expiry_date": "2027-03-31"
+      },
+      {
+        "id": "ff-deal-3",
+        "code": "",
+        "discount": "20% OFF",
+        "title": "20% Off Flashforge Filaments and Accessories",
+        "description": "Automatic 20% discount on eligible filaments and 3D printer accessories.",
+        "is_verified": true,
+        "is_auto_applied": true,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=11440&url=https%3A%2F%2Fflashforge.com%2F",
+        "expiry_date": "2027-03-31"
+      }
+    ]
+  },
+  {
+    "id": 91515243,
+    "name": "The Framery",
+    "slug": "the-framery",
+    "aliases": [
+      "framery",
+      "theframery",
+      "liingo-eyewear"
+    ],
+    "logo": "https://www.google.com/s2/favicons?domain=theframery.com&sz=128",
+    "website": "https://rdr.fatcoupon.com/go?cid=575&mid=21121&url=https%3A%2F%2Fwww.theframery.com%2F",
+    "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=21121&url=https%3A%2F%2Fwww.theframery.com%2F",
+    "country": "US",
+    "description": "Prescription eyeglasses, designer frames, blue-light lenses, and free in-home try-on eyewear.",
+    "coupons": [
+      {
+        "id": "tf-code-1",
+        "code": "WELCOME30",
+        "discount": "30% OFF",
+        "title": "30% Off Sitewide on The Framery Eyeglasses",
+        "description": "Apply promo code WELCOME30 at checkout for 30% off sitewide.",
+        "is_verified": true,
+        "is_auto_applied": false,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=21121&url=https%3A%2F%2Fwww.theframery.com%2F",
+        "expiry_date": "2027-03-31"
+      },
+      {
+        "id": "tf-code-2",
+        "code": "save30",
+        "discount": "30% OFF",
+        "title": "30% Off Storewide at The Framery",
+        "description": "Use discount code save30 at checkout to save 30% on prescription frames.",
+        "is_verified": true,
+        "is_auto_applied": false,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=21121&url=https%3A%2F%2Fwww.theframery.com%2F",
+        "expiry_date": "2027-03-31"
+      },
+      {
+        "id": "tf-code-3",
+        "code": "30-OFF-GLASSES",
+        "discount": "30% OFF",
+        "title": "30% Off Your Eyeglasses Order",
+        "description": "Enter code 30-OFF-GLASSES at checkout for 30% instant savings.",
+        "is_verified": true,
+        "is_auto_applied": false,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=21121&url=https%3A%2F%2Fwww.theframery.com%2F",
+        "expiry_date": "2027-03-31"
+      },
+      {
+        "id": "tf-deal-4",
+        "code": "",
+        "discount": "FREE TRY-ON",
+        "title": "Free In-Home Try-On Eyewear Box",
+        "description": "Order a free in-home try-on box to test frames before you buy.",
+        "is_verified": true,
+        "is_auto_applied": true,
+        "affiliate_url": "https://rdr.fatcoupon.com/go?cid=575&mid=21121&url=https%3A%2F%2Fwww.theframery.com%2F",
+        "expiry_date": "2027-03-31"
+      }
+    ]
   }
 ];
 
